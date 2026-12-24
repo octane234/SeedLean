@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "baseline_examples": 1431,
+    "baseline_theorems": 150,
+    "new_examples": 175,
+    "new_theorem_candidates": 25
+  },
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "UNPROVEN",
+  "historical_v083_receipt_sha256": "f82534c719048b3afc98e2643c235e8783f0d623641a54ccea3eb47ddcb05ce0",
+  "native_reduction_specification": "UNVERIFIED",
+  "python_implementation_soundness": "UNPROVEN",
+  "restricted_subject_reduction": "NATIVE_PENDING",
+  "source_bytes": 885827,
+  "source_sha256": "e7f3d2c3bd5709b8c2384a29d3c441155e7b022216595e6c1d498ca089a2e171",
+  "stage_count": 36,
+  "version": "0.8.4"
+}

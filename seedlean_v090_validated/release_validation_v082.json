@@ -1,0 +1,116 @@
+{
+  "all_fingerprints_match": true,
+  "benchmarks": {
+    "repeated_256": {
+      "fused": {
+        "intermediate_canonical_pair_bytes": 936,
+        "logical_work": 43587,
+        "result_bytes": 239104,
+        "result_sha256": "a4f760253798cd0f13c396940ffc34c1bcace9aca30ba72c3a915930d18dbc18"
+      },
+      "sequential": {
+        "intermediate_canonical_pair_bytes": 121344,
+        "logical_work": 86602,
+        "result_bytes": 239104,
+        "result_sha256": "a4f760253798cd0f13c396940ffc34c1bcace9aca30ba72c3a915930d18dbc18"
+      }
+    },
+    "repeated_32": {
+      "fused": {
+        "intermediate_canonical_pair_bytes": 568,
+        "logical_work": 3555,
+        "result_bytes": 18112,
+        "result_sha256": "fd448ea39bd51714e79dec65e30d4a5186b8ba394c3d780025af3eafc53d952d"
+      },
+      "sequential": {
+        "intermediate_canonical_pair_bytes": 9280,
+        "logical_work": 6762,
+        "result_bytes": 18112,
+        "result_sha256": "fd448ea39bd51714e79dec65e30d4a5186b8ba394c3d780025af3eafc53d952d"
+      }
+    },
+    "under_binder_64": {
+      "fused": {
+        "intermediate_canonical_pair_bytes": 568,
+        "logical_work": 10059,
+        "result_bytes": 36242,
+        "result_sha256": "43fb73a88e88cf2298e963a2f8039bdec51dfdaba2a5e8dfac67f8c3117aca31"
+      },
+      "sequential": {
+        "intermediate_canonical_pair_bytes": 18578,
+        "logical_work": 16698,
+        "result_bytes": 36242,
+        "result_sha256": "43fb73a88e88cf2298e963a2f8039bdec51dfdaba2a5e8dfac67f8c3117aca31"
+      }
+    },
+    "unused_32": {
+      "fused": {
+        "intermediate_canonical_pair_bytes": 29704,
+        "logical_work": 9197,
+        "result_bytes": 23,
+        "result_sha256": "adaeb6a64815835bb5b201860df3f532a97db457affbccbac18301caed60cb43"
+      },
+      "sequential": {
+        "intermediate_canonical_pair_bytes": 23,
+        "logical_work": 1361,
+        "result_bytes": 23,
+        "result_sha256": "adaeb6a64815835bb5b201860df3f532a97db457affbccbac18301caed60cb43"
+      }
+    }
+  },
+  "controls": {
+    "cases_per_seed": 32,
+    "independent_named_model": "ACCEPT",
+    "negative_cases": {
+      "bad_middle_context": "Abstain",
+      "bad_second_image_unused": "Failure",
+      "bad_second_typed_image": "Abstain",
+      "bad_unused_typed_image": "Abstain",
+      "beta_free_argument": "Failure",
+      "beta_free_binder": "Failure",
+      "missing_image": "Failure",
+      "rename_not_variable": "Failure",
+      "unformed_source": "Abstain",
+      "unused_bad_scope": "Failure",
+      "wrong_dependent_image": "Abstain",
+      "wrong_type": "Abstain"
+    },
+    "positive_counts": {
+      "beta": 290,
+      "compose": 290,
+      "rename": 181,
+      "typed_compose": 5
+    },
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ]
+  },
+  "exact_abstentions": 29,
+  "exact_supported": 2,
+  "fingerprints_replayed": 31,
+  "general_typed_substitution": "UNPROVEN",
+  "historical_axiom_audits": 79,
+  "historical_native_receipt_consistency": "ACCEPT",
+  "inherited_files_byte_identical": 259,
+  "inherited_tests": 643,
+  "native_execution": "ABSTAIN: Lean unavailable on packaging host",
+  "native_naturality_specification": "UNVERIFIED",
+  "new_lean_examples": 365,
+  "new_tests": 46,
+  "new_theorem_candidates": 36,
+  "python_implementation_soundness": "UNPROVEN",
+  "regression_result": "OK",
+  "regression_tests": 689,
+  "release_state": "CANDIDATE_NATIVE_PENDING",
+  "source_bytes": 514777,
+  "source_sha256": "7da378c6381744aef771a1885fcd71e397bdcf8d48225ae3e6a7f9506bbc5196",
+  "version": "0.8.2"
+}

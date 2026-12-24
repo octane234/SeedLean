@@ -1,0 +1,209 @@
+{
+  "benchmark_evidence": {
+    "consistency": "ACCEPT",
+    "fixtures": {
+      "depth_1": {
+        "fields": {
+          "depth": 1,
+          "deterministic": {
+            "direct": {
+              "image_table_bytes": 4496,
+              "image_table_sha256": "7bcde34abb7bad43689eb804eea096270bc3d37b01b32fc988a4f8752a72646a",
+              "logical_work": 1570
+            },
+            "iterated": {
+              "image_table_bytes": 4496,
+              "image_table_sha256": "7bcde34abb7bad43689eb804eea096270bc3d37b01b32fc988a4f8752a72646a",
+              "logical_work": 1569
+            }
+          },
+          "input_bytes": 4489,
+          "source_entries": 8,
+          "target_entries": 1
+        },
+        "median_ms": {
+          "direct": 3.6997,
+          "iterated": 3.3752
+        },
+        "median_peak_B": {
+          "direct": 16894,
+          "iterated": 16790
+        }
+      },
+      "depth_24": {
+        "fields": {
+          "depth": 24,
+          "deterministic": {
+            "direct": {
+              "image_table_bytes": 4702,
+              "image_table_sha256": "2b0463d981151288fbf36d465fe7e3161ae5089f464966011904de0b8253acc8",
+              "logical_work": 1616
+            },
+            "iterated": {
+              "image_table_bytes": 4702,
+              "image_table_sha256": "2b0463d981151288fbf36d465fe7e3161ae5089f464966011904de0b8253acc8",
+              "logical_work": 38760
+            }
+          },
+          "input_bytes": 4490,
+          "source_entries": 8,
+          "target_entries": 1
+        },
+        "median_ms": {
+          "direct": 3.3186,
+          "iterated": 79.0998
+        },
+        "median_peak_B": {
+          "direct": 18390,
+          "iterated": 38262
+        }
+      },
+      "depth_8": {
+        "fields": {
+          "depth": 8,
+          "deterministic": {
+            "direct": {
+              "image_table_bytes": 4552,
+              "image_table_sha256": "ccb41c741c1e766dae9bac167114bebbee65a3ec7b484a67dbc7463c3e89e1cf",
+              "logical_work": 1584
+            },
+            "iterated": {
+              "image_table_bytes": 4552,
+              "image_table_sha256": "ccb41c741c1e766dae9bac167114bebbee65a3ec7b484a67dbc7463c3e89e1cf",
+              "logical_work": 12664
+            }
+          },
+          "input_bytes": 4489,
+          "source_entries": 8,
+          "target_entries": 1
+        },
+        "median_ms": {
+          "direct": 3.9443,
+          "iterated": 25.4505
+        },
+        "median_peak_B": {
+          "direct": 17350,
+          "iterated": 33870
+        }
+      },
+      "empty_24": {
+        "fields": {
+          "depth": 24,
+          "deterministic": {
+            "direct": {
+              "image_table_bytes": 214,
+              "image_table_sha256": "c575dea373f2e62045ac364ea4a313e324fa423df9e9c66909d582537e5bd6fb",
+              "logical_work": 48
+            },
+            "iterated": {
+              "image_table_bytes": 214,
+              "image_table_sha256": "c575dea373f2e62045ac364ea4a313e324fa423df9e9c66909d582537e5bd6fb",
+              "logical_work": 1128
+            }
+          },
+          "input_bytes": 11,
+          "source_entries": 0,
+          "target_entries": 1
+        },
+        "median_ms": {
+          "direct": 0.2075,
+          "iterated": 2.8744
+        },
+        "median_peak_B": {
+          "direct": 2616,
+          "iterated": 9440
+        }
+      },
+      "typed_64": {
+        "fields": {
+          "compact_report_bytes": 770,
+          "full_report_bytes": 22901,
+          "input_bytes": 4468,
+          "kernel_work": 6525,
+          "logical_work": 26841,
+          "oracle_work": 41724,
+          "result_bytes": 21717,
+          "result_sha256": "3e8a3aa021df5fdd8ec8b381c8444cfc41ca4095fe09c871537837a3970c0080"
+        },
+        "median_ms": {
+          "compact": 108.7978,
+          "full": 114.3869
+        },
+        "median_peak_B": {
+          "compact": 93195,
+          "full": 128117
+        }
+      },
+      "typed_8": {
+        "fields": {
+          "compact_report_bytes": 766,
+          "full_report_bytes": 2615,
+          "input_bytes": 746,
+          "kernel_work": 625,
+          "logical_work": 2623,
+          "oracle_work": 1986,
+          "result_bytes": 1573,
+          "result_sha256": "193e23c05e60e030864f0863f02fdd410811f0d8a8e535f5c0f3ab65715ce4bb"
+        },
+        "median_ms": {
+          "compact": 9.6414,
+          "full": 9.7388
+        },
+        "median_peak_B": {
+          "compact": 33718,
+          "full": 36804
+        }
+      }
+    },
+    "native": "UNMEASURED",
+    "sha256": "02ce7f5f73eedabaf678cffbd9b3ccc2a2d761a209a204dde068744f432845b6",
+    "windows_measurement_repeated_here": false
+  },
+  "external_meaning": "UNVERIFIED",
+  "native_evidence": {
+    "axiom_free_theorems": 9,
+    "completed_stages": 25,
+    "core_olean_sha256_reported": "a97b22b06795005c9fe2b99debd5550fc6a0a84def950b17489e01c1dbc6def8",
+    "counts": {
+      "baseline_examples": 907,
+      "baseline_theorems": 115,
+      "new_examples": 524,
+      "new_theorem_candidates": 35
+    },
+    "declarative_typed_substitution": "ACCEPT_IN_FROZEN_CALCULUS",
+    "external_meaning": "UNVERIFIED",
+    "historical_native_binder_specification": "ACCEPT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_execution_repeated_here": false,
+    "native_measurements_repeated_here": false,
+    "new_axiom_free_names": [
+      "SeedLeanFormal.Binder083.unshifted_image_counterexample"
+    ],
+    "new_axiom_free_theorems": 1,
+    "python_implementation_soundness": "UNPROVEN",
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "f82534c719048b3afc98e2643c235e8783f0d623641a54ccea3eb47ddcb05ce0",
+    "sorryAx_dependent_theorems": 0,
+    "source_bytes": 681523,
+    "source_sha256": "71b6b28774b63519f1403e6d73d39c82852f3549a4285f9021a0e5f5eaca3286",
+    "successful_stage_elapsed_s_reported": 560.9400689001195,
+    "total_axiom_audits": 150,
+    "total_formal_examples": 1431
+  },
+  "native_execution_repeated_here": false,
+  "original_failed_probe": {
+    "errors": [
+      "BinderProofProbe.lean:3339:4: error: Type mismatch: After simplification, term"
+    ],
+    "native_status": "REJECT",
+    "sha256": "0939adaf3b12ec8d06f8400d36b8ad986b96f2145a74a6c0a14c90db5ad16d51",
+    "sorryAx_affected": [
+      "typedSub_head",
+      "head_substitution",
+      "typed_root_beta"
+    ]
+  },
+  "python_implementation_soundness": "UNPROVEN",
+  "version": "0.8.3"
+}

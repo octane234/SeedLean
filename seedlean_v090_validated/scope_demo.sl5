@@ -1,0 +1,3 @@
+theorem first (P : Prop) (h : P) : P := h
+theorem second (P : Prop) (h : P) : P := h
+theorem chosen : forall (P : Prop), P -> P := by assumption

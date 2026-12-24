@@ -1,0 +1,7 @@
+----------------------------------------------------------------------
+Ran 390 tests in 19.648s
+
+OK
+REJECT: unexpected object fields
+ACCEPT SeedLean: 17 declarations; 12 theorems; native Lean UNVERIFIED
+REJECT: receipt header

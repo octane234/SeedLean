@@ -1,0 +1,11 @@
+{
+  "kind": "user-reported validation, not a machine-captured transcript",
+  "lean_version": "4.36.0 (Windows)",
+  "raw_audit_source_sha256": "7dc60b932b2b4b7f1e469f0044a0a73514c97ea891e69b756e239809bddc76b5",
+  "arithmetic_certificate_sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+  "declarations": 45,
+  "theorems": 31,
+  "reported_result": "User confirmed expected output matched after running RawArithmeticAudit_v2.lean",
+  "new_v061_wrapper_native_status": "UNVERIFIED",
+  "new_v061_shared_native_status": "UNVERIFIED"
+}

@@ -1,0 +1,40 @@
+{
+  "additional_files_before_delta": [
+    "README_VALIDATED_v080.md",
+    "SHA256SUMS_v080_formalfix.txt",
+    "audit_native_receipt_controls_v080.py",
+    "dependent_replay_v080_validated.json",
+    "native_receipt_adversarial_v080.json",
+    "native_receipt_consistency_v080.json",
+    "regression_v080_validated.txt",
+    "verify_native_receipt_v080.py",
+    "windows_dependent_v080_typeprobe.json"
+  ],
+  "formalfix_files_unchanged_before_manifest_regeneration": 210,
+  "inherited_hotfix_files_unchanged": 192,
+  "modified_before_manifest_regeneration": {
+    "DependentSoundness_v080.lean": {
+      "after": "e0c05262c0ed048170f9ebddea324c45832fe2db6e0438ff69d2b44ed5561989",
+      "before": "e0d6d38f35b0f92034df01b95add215c0b340537e164e7267fd25e0b61d14725"
+    },
+    "README_v080.md": {
+      "after": "7f0189fa15be045b5a4bdf895f3e5eb59438a188328e92caed175707949bf265",
+      "before": "8d79ee17cba1b04d1b233a193211b219f5372ecf2af06e5d8940afbd7c061099"
+    },
+    "SeedLean080_DependentAudit.lean": {
+      "after": "4e43ed9cff96157aa809ebbc72bbd254819f93ff26d7f8813ca412795fb6d317",
+      "before": "561b8c3979094240dc6036cdb2b1292f34575ba13ec8c371bb880cce2f6c58aa"
+    },
+    "dependent_contract_v080.json": {
+      "after": "f51edbdcb2c79a2d6258375a514a3eceaf30c760be4807b4319455c04384a846",
+      "before": "c3fe8aef7bdbc646adabf2c45c1da83b6e8b23c525c47203e57c04898ec2f924"
+    },
+    "dependent_controls_v080.json": {
+      "after": "2b7c7e15649209cc144026aaf9387c74421c190be70c29c863ec6f22cbb45a49",
+      "before": "df51993783d7176773650519fcafadc9361e397074443192c6f5a69e72fe10b0"
+    }
+  },
+  "previous_payloads_removed": [],
+  "prior_archive_sha256": "ce69b71949663e022887e841145f1e96f2acdd95191b4710bef788eb70a08c44",
+  "top_level_manifest_regenerated": true
+}

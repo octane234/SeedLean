@@ -1,0 +1,19 @@
+{
+  "deterministic": true,
+  "fresh_processes": 2,
+  "native": "UNVERIFIED",
+  "seed_range": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "vector_sha256": "aeadab7c79e0adc2ebc4d1827f16c0a78b1ad447f583f42f1f47864876cfd607",
+  "vectors": 36,
+  "version": "0.9.0"
+}

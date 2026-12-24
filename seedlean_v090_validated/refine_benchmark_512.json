@@ -1,0 +1,73 @@
+{
+  "fixtures": {
+    "repeat_512": {
+      "gzip_json_bytes": 2751,
+      "parent_bytes": 6123,
+      "pruned_rows": 5632,
+      "raw_json_bytes": 158698,
+      "replay_work": 31232,
+      "selected_certificate_bytes": 6123,
+      "slr_bytes": 2775,
+      "stages": {
+        "compare": {
+          "median_ms": 69.615618,
+          "median_peak_B": 3235166,
+          "peak_trials_B": [
+            3235166
+          ],
+          "time_trials_ms": [
+            69.615618
+          ]
+        },
+        "dual": {
+          "median_ms": 80.938544,
+          "median_peak_B": 3430078,
+          "peak_trials_B": [
+            3430078
+          ],
+          "time_trials_ms": [
+            80.938544
+          ]
+        },
+        "generation": {
+          "median_ms": 109.026969,
+          "median_peak_B": 4925986,
+          "peak_trials_B": [
+            4925986
+          ],
+          "time_trials_ms": [
+            109.026969
+          ]
+        },
+        "kernel": {
+          "median_ms": 5.547462,
+          "median_peak_B": 159310,
+          "peak_trials_B": [
+            159310
+          ],
+          "time_trials_ms": [
+            5.547462
+          ]
+        },
+        "replay": {
+          "median_ms": 54.263013,
+          "median_peak_B": 3235214,
+          "peak_trials_B": [
+            3235214
+          ],
+          "time_trials_ms": [
+            54.263013
+          ]
+        }
+      },
+      "unique_terms": 8,
+      "unpruned_rows": 6656,
+      "unpruned_slr_bytes": 2797
+    }
+  },
+  "method": "separate untraced timing and tracemalloc trials; prebuilt input bytes excluded; process high-water not stage-exclusive",
+  "native": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "repeats": 1
+}

@@ -1,0 +1,53 @@
+test_all_images_checked_even_unused (test_context081.Context081Tests.test_all_images_checked_even_unused) ... ok
+test_bad_tail_relative_context (test_context081.Context081Tests.test_bad_tail_relative_context) ... ok
+test_bool_index (test_context081.Context081Tests.test_bool_index) ... ok
+test_capture_avoiding (test_context081.Context081Tests.test_capture_avoiding) ... ok
+test_compact_digest (test_context081.Context081Tests.test_compact_digest) ... ok
+test_context_bound (test_context081.Context081Tests.test_context_bound) ... ok
+test_context_collision (test_context081.Context081Tests.test_context_collision) ... ok
+test_conversion_only_boundary (test_context081.Context081Tests.test_conversion_only_boundary) ... ok
+test_dependent_close (test_context081.Context081Tests.test_dependent_close) ... ok
+test_dependent_weakening (test_context081.Context081Tests.test_dependent_weakening) ... ok
+test_depth_bound (test_context081.Context081Tests.test_depth_bound) ... ok
+test_duplicate_json (test_context081.Context081Tests.test_duplicate_json) ... ok
+test_extra_fields (test_context081.Context081Tests.test_extra_fields) ... ok
+test_extra_image (test_context081.Context081Tests.test_extra_image) ... ok
+test_fixture_controls (test_context081.Context081Tests.test_fixture_controls) ... ok
+test_head_substitution_independent (test_context081.Context081Tests.test_head_substitution_independent) ... ok
+test_identity_reuses_unchanged_nodes (test_context081.Context081Tests.test_identity_reuses_unchanged_nodes) ... ok
+test_independent_budget_exhaustion (test_context081.Context081Tests.test_independent_budget_exhaustion) ... ok
+test_independent_kernel_disagreement (test_context081.Context081Tests.test_independent_kernel_disagreement) ... ok
+test_input_bound (test_context081.Context081Tests.test_input_bound) ... ok
+test_missing_image (test_context081.Context081Tests.test_missing_image) ... ok
+test_native_baseline_axiom_drift (test_context081.Context081Tests.test_native_baseline_axiom_drift) ... ok
+test_native_duplicate (test_context081.Context081Tests.test_native_duplicate) ... ok
+test_native_extra_axiom (test_context081.Context081Tests.test_native_extra_axiom) ... ok
+test_native_forged_markers (test_context081.Context081Tests.test_native_forged_markers) ... ok
+test_native_missing (test_context081.Context081Tests.test_native_missing) ... ok
+test_native_nonzero (test_context081.Context081Tests.test_native_nonzero) ... ok
+test_native_omission (test_context081.Context081Tests.test_native_omission) ... ok
+test_native_reorder (test_context081.Context081Tests.test_native_reorder) ... ok
+test_native_resource_exhaustion (test_context081.Context081Tests.test_native_resource_exhaustion) ... ok
+test_native_sorryAx (test_context081.Context081Tests.test_native_sorryAx) ... ok
+test_native_success_simulated (test_context081.Context081Tests.test_native_success_simulated) ... ok
+test_native_warning (test_context081.Context081Tests.test_native_warning) ... ok
+test_native_wrong_version (test_context081.Context081Tests.test_native_wrong_version) ... ok
+test_nonfinite_json (test_context081.Context081Tests.test_nonfinite_json) ... ok
+test_output_hash_work_limit (test_context081.Context081Tests.test_output_hash_work_limit) ... ok
+test_parallel_not_sequential (test_context081.Context081Tests.test_parallel_not_sequential) ... ok
+test_protected_binder_detected (test_context081.Context081Tests.test_protected_binder_detected) ... ok
+test_scope_only_context_fails (test_context081.Context081Tests.test_scope_only_context_fails) ... ok
+test_source_baseline_identity (test_context081.Context081Tests.test_source_baseline_identity) ... ok
+test_tail_lift_cancel (test_context081.Context081Tests.test_tail_lift_cancel) ... ok
+test_unknown_constant (test_context081.Context081Tests.test_unknown_constant) ... ok
+test_unmapped_free_variable (test_context081.Context081Tests.test_unmapped_free_variable) ... ok
+test_work_abstain (test_context081.Context081Tests.test_work_abstain) ... ok
+test_wrong_beta_argument (test_context081.Context081Tests.test_wrong_beta_argument) ... ok
+test_wrong_dependent_image (test_context081.Context081Tests.test_wrong_dependent_image) ... ok
+test_wrong_lift_detected (test_context081.Context081Tests.test_wrong_lift_detected) ... ok
+test_wrong_welltyped_map_detected (test_context081.Context081Tests.test_wrong_welltyped_map_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 0.200s
+
+OK

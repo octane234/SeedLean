@@ -1,0 +1,39 @@
+{
+  "all_31_fingerprints_match": true,
+  "all_tests_passed": true,
+  "audit": {
+    "audit_revision": "iota-1-namespace-hotfix-1",
+    "changed_stages": [
+      "BinderCore"
+    ],
+    "counts": {
+      "baseline_examples": 1968,
+      "baseline_theorems": 289,
+      "new_examples": 175,
+      "new_theorem_candidates": 35
+    },
+    "external_meaning": "UNVERIFIED",
+    "general_raw_subject_reduction": "UNPROVEN",
+    "native_iota_specification": "UNVERIFIED",
+    "pi_injectivity": "NATIVE_PENDING_CLOSED_VALUES",
+    "python_implementation_soundness": "UNPROVEN",
+    "raw_confluence": "NATIVE_PENDING_CLOSED_VALUES",
+    "repair": "fully-qualified references only",
+    "root_beta_preservation": "NATIVE_PENDING",
+    "source_bytes": 1234716,
+    "source_sha256": "cee4200b4d1655602a12c876e83dbb809ece2997fd54d66eee161747004ade67",
+    "stage_count": 71,
+    "theorem_statements_semantically_changed": 0,
+    "typing_uniqueness": "NATIVE_PENDING",
+    "unchanged_stage_sources": 70,
+    "version": "0.8.8"
+  },
+  "first_observed_diagnostic": "BinderCore.lean:5004:18: error: ambiguous identifier 'ClosedValues'",
+  "native_execution_repeated_here": false,
+  "new_hotfix_tests": 6,
+  "original_candidate_native_status": "REJECT",
+  "original_files_preserved": 559,
+  "python_tests": 912,
+  "status": "NAMESPACE_HOTFIX_NATIVE_PENDING",
+  "version": "0.8.8"
+}

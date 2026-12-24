@@ -1,0 +1,77 @@
+{
+  "beta_delta_iota_confluence": "NATIVE_PENDING_CLOSED_VALUES",
+  "developed": [
+    "a",
+    [
+      "a",
+      [
+        "l",
+        [
+          "c",
+          "Nat"
+        ],
+        [
+          "v",
+          0
+        ]
+      ],
+      [
+        "v",
+        0
+      ]
+    ],
+    [
+      "a",
+      [
+        "a",
+        [
+          "a",
+          [
+            "a",
+            [
+              "c",
+              "Nat.rec.2"
+            ],
+            [
+              "c",
+              "Nat"
+            ]
+          ],
+          [
+            "c",
+            "Nat.zero"
+          ]
+        ],
+        [
+          "l",
+          [
+            "c",
+            "Nat"
+          ],
+          [
+            "v",
+            0
+          ]
+        ]
+      ],
+      [
+        "v",
+        0
+      ]
+    ]
+  ],
+  "development": "DUAL_ACCEPT",
+  "external_meaning": "UNVERIFIED",
+  "finite_triangle": "ACCEPT",
+  "full_pi_injectivity": "NATIVE_PENDING_CLOSED_VALUES",
+  "full_raw_confluence": "NATIVE_PENDING_CLOSED_VALUES",
+  "input_sha256": "c63fbfe9926553214ce0b4fa9642fce69930cea7cd4c54da622a906436ab6752",
+  "logical_work": 12863,
+  "mode": "triangle",
+  "native_parallel_specification": "NATIVE_PENDING",
+  "outcomes": 16,
+  "python_implementation_soundness": "UNPROVEN",
+  "result_bytes": 150,
+  "result_sha256": "76a5efca3a6f0aaaef27e82818658f8e1dd58795151a616d4b079ca6a3bfd251",
+  "version": "0.8.8"
+}

@@ -1,0 +1,95 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing_repeats": 1,
+  "memory_repeats": 1,
+  "process_repeats": 1,
+  "method": "Separate warm timing and tracemalloc trials; receipt compression excludes prebuilt legacy receipt; warm revision excludes resident parent allocation unless explicitly labeled including parent; cold revision includes parent compilation/replay and all new admissions; process peaks include interpreter/imports; native allocations not traced; gzip is storage-only comparator; canonical JSON excludes final newline; no stage peaks are additive.",
+  "fixtures": {
+    "repeat_512": {
+      "declarations": 512,
+      "dag_bytes": 5209,
+      "canonical_receipt_bytes": 281959,
+      "gzip_legacy_bytes": 89842,
+      "compact_uncompressed_bytes": 128253,
+      "compact_receipt_bytes": 66217,
+      "decision_blocks": 1,
+      "revision": {
+        "removed": [],
+        "reused": 511,
+        "reelaborated": 1,
+        "elaboration_work_avoided": 8176,
+        "kernel_admission_work": 16384,
+        "charged_total_work": 24575
+      },
+      "measurements": {
+        "encode_prebuilt": {
+          "median_ms": 13.571,
+          "median_traced_peak_B": 500897,
+          "median_traced_retained_B": 72258
+        },
+        "decode": {
+          "median_ms": 18.083,
+          "median_traced_peak_B": 1483633,
+          "median_traced_retained_B": 623399
+        },
+        "legacy_json_parse": {
+          "median_ms": 2.564,
+          "median_traced_peak_B": 1111432,
+          "median_traced_retained_B": 826952
+        },
+        "fresh_revision": {
+          "median_ms": 68.163,
+          "median_traced_peak_B": 2346817,
+          "median_traced_retained_B": 1103024
+        },
+        "warm_revision": {
+          "median_ms": 78.205,
+          "median_traced_peak_B": 2091464,
+          "median_traced_retained_B": 1060400
+        },
+        "cold_revision_parent_replay": {
+          "median_ms": 153.584,
+          "median_traced_peak_B": 2484048,
+          "median_traced_retained_B": 1197208
+        },
+        "compact_compile": {
+          "median_ms": 80.936,
+          "median_traced_peak_B": 2347043,
+          "median_traced_retained_B": 409957
+        },
+        "compact_verify_replay": {
+          "median_ms": 96.769,
+          "median_traced_peak_B": 2964194,
+          "median_traced_retained_B": 1062199
+        }
+      },
+      "live_parent_profile": {
+        "parent_traced_resident_B": 1310832,
+        "parent_construction_peak_B": 2347603,
+        "revision_peak_including_parent_B": 3304400,
+        "revision_retained_including_parent_B": 2204216
+      },
+      "process_trials": {
+        "fresh": [
+          {
+            "startup_peak_B": 100216832,
+            "process_peak_B": 102973440
+          }
+        ],
+        "cold_revision": [
+          {
+            "startup_peak_B": 100196352,
+            "process_peak_B": 104030208
+          }
+        ],
+        "compact_compile": [
+          {
+            "startup_peak_B": 100233216,
+            "process_peak_B": 103084032
+          }
+        ]
+      }
+    }
+  }
+}

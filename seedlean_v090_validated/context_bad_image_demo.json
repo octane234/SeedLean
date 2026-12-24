@@ -1,0 +1,25 @@
+{
+  "version": "0.8.1",
+  "mode": "map",
+  "source": [
+    [
+      "c",
+      "Nat"
+    ]
+  ],
+  "target": [],
+  "images": [
+    [
+      "c",
+      "Nat"
+    ]
+  ],
+  "term": [
+    "c",
+    "Nat.zero"
+  ],
+  "type": [
+    "c",
+    "Nat"
+  ]
+}

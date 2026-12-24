@@ -1,0 +1,26 @@
+{
+  "all_theorem_statements_preserved": true,
+  "benchmark_sha256": "75770ac318c381aa8590563632c51afa39e5e77d2fe66506c7d52df4ef4216ba",
+  "changed_stage": "BinderCore",
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "UNPROVEN",
+  "native_execution_repeated_here": false,
+  "new_hotfix_tests": 5,
+  "original_files_byte_identical": 410,
+  "original_native_status": "REJECT",
+  "original_sorryAx_affected": [
+    "head_has_type",
+    "generation_reconstruct"
+  ],
+  "other_new_theorem_reports_permitted_axioms": 25,
+  "pi_injectivity": "UNPROVEN",
+  "python_implementation_soundness": "UNPROVEN",
+  "receipt_available": false,
+  "regression_result": "OK",
+  "regression_tests": 814,
+  "release_state": "HOTFIX_CANDIDATE_NATIVE_PENDING",
+  "typing_regularity": "NATIVE_PENDING",
+  "unchanged_stage_sources": 43,
+  "version": "0.8.5",
+  "windows_benchmark_consistency": "ACCEPT"
+}

@@ -1,0 +1,224 @@
+{
+  "all_evidence_mutations_rejected_or_abstained": true,
+  "all_fingerprints_match": true,
+  "benchmark_evidence": {
+    "benchmark_consistency": "ACCEPT",
+    "benchmark_sha256": "b740001b5fb3e26e8497a59a7d35b82186d46c09465792af8766804b6b84f173",
+    "fixtures": {
+      "repeated_256": {
+        "certificate_median_ms_reported": {
+          "compact": 438.1592,
+          "full": 448.9555
+        },
+        "certificate_median_peak_B_reported": {
+          "compact": 478934,
+          "full": 687953
+        },
+        "deterministic_leaf_fields_matched": 12,
+        "fields": {
+          "compact_report_bytes": 655,
+          "deterministic": {
+            "fused": {
+              "intermediate_canonical_pair_bytes": 936,
+              "logical_work": 43587,
+              "result_bytes": 239104,
+              "result_sha256": "a4f760253798cd0f13c396940ffc34c1bcace9aca30ba72c3a915930d18dbc18"
+            },
+            "sequential": {
+              "intermediate_canonical_pair_bytes": 121344,
+              "logical_work": 86602,
+              "result_bytes": 239104,
+              "result_sha256": "a4f760253798cd0f13c396940ffc34c1bcace9aca30ba72c3a915930d18dbc18"
+            }
+          },
+          "end_to_end_work": 225450,
+          "full_report_bytes": 240711,
+          "input_bytes": 4593
+        },
+        "process_peak_B_reported": {
+          "fused": 25542656,
+          "sequential": 26050560
+        },
+        "stage_median_ms_reported": {
+          "fused": 70.4956,
+          "sequential": 140.2347
+        },
+        "stage_median_peak_B_reported": {
+          "fused": 22438,
+          "sequential": 407886
+        }
+      },
+      "repeated_32": {
+        "certificate_median_ms_reported": {
+          "compact": 27.2284,
+          "full": 28.5031
+        },
+        "certificate_median_peak_B_reported": {
+          "compact": 79821,
+          "full": 101417
+        },
+        "deterministic_leaf_fields_matched": 12,
+        "fields": {
+          "compact_report_bytes": 653,
+          "deterministic": {
+            "fused": {
+              "intermediate_canonical_pair_bytes": 568,
+              "logical_work": 3555,
+              "result_bytes": 18112,
+              "result_sha256": "fd448ea39bd51714e79dec65e30d4a5186b8ba394c3d780025af3eafc53d952d"
+            },
+            "sequential": {
+              "intermediate_canonical_pair_bytes": 9280,
+              "logical_work": 6762,
+              "result_bytes": 18112,
+              "result_sha256": "fd448ea39bd51714e79dec65e30d4a5186b8ba394c3d780025af3eafc53d952d"
+            }
+          },
+          "end_to_end_work": 17754,
+          "full_report_bytes": 19349,
+          "input_bytes": 1089
+        },
+        "process_peak_B_reported": {
+          "fused": 25624576,
+          "sequential": 25702400
+        },
+        "stage_median_ms_reported": {
+          "fused": 5.0044,
+          "sequential": 9.9444
+        },
+        "stage_median_peak_B_reported": {
+          "fused": 5582,
+          "sequential": 34534
+        }
+      },
+      "under_binder_64": {
+        "certificate_median_ms_reported": {
+          "compact": 88.7481,
+          "full": 77.6205
+        },
+        "certificate_median_peak_B_reported": {
+          "compact": 326856,
+          "full": 373403
+        },
+        "deterministic_leaf_fields_matched": 12,
+        "fields": {
+          "compact_report_bytes": 653,
+          "deterministic": {
+            "fused": {
+              "intermediate_canonical_pair_bytes": 568,
+              "logical_work": 10059,
+              "result_bytes": 36242,
+              "result_sha256": "43fb73a88e88cf2298e963a2f8039bdec51dfdaba2a5e8dfac67f8c3117aca31"
+            },
+            "sequential": {
+              "intermediate_canonical_pair_bytes": 18578,
+              "logical_work": 16698,
+              "result_bytes": 36242,
+              "result_sha256": "43fb73a88e88cf2298e963a2f8039bdec51dfdaba2a5e8dfac67f8c3117aca31"
+            }
+          },
+          "end_to_end_work": 41469,
+          "full_report_bytes": 37479,
+          "input_bytes": 1555
+        },
+        "process_peak_B_reported": {
+          "fused": 25989120,
+          "sequential": 26013696
+        },
+        "stage_median_ms_reported": {
+          "fused": 13.6436,
+          "sequential": 30.2209
+        },
+        "stage_median_peak_B_reported": {
+          "fused": 122590,
+          "sequential": 185614
+        }
+      },
+      "unused_32": {
+        "certificate_median_ms_reported": {
+          "compact": 49.2136,
+          "full": 50.4067
+        },
+        "certificate_median_peak_B_reported": {
+          "compact": 244287,
+          "full": 249324
+        },
+        "deterministic_leaf_fields_matched": 12,
+        "fields": {
+          "compact_report_bytes": 653,
+          "deterministic": {
+            "fused": {
+              "intermediate_canonical_pair_bytes": 29704,
+              "logical_work": 9197,
+              "result_bytes": 23,
+              "result_sha256": "adaeb6a64815835bb5b201860df3f532a97db457affbccbac18301caed60cb43"
+            },
+            "sequential": {
+              "intermediate_canonical_pair_bytes": 23,
+              "logical_work": 1361,
+              "result_bytes": 23,
+              "result_sha256": "adaeb6a64815835bb5b201860df3f532a97db457affbccbac18301caed60cb43"
+            }
+          },
+          "end_to_end_work": 19658,
+          "full_report_bytes": 30396,
+          "input_bytes": 15541
+        },
+        "process_peak_B_reported": {
+          "fused": 25702400,
+          "sequential": 25980928
+        },
+        "stage_median_ms_reported": {
+          "fused": 15.6998,
+          "sequential": 3.1296
+        },
+        "stage_median_peak_B_reported": {
+          "fused": 48726,
+          "sequential": 1766
+        }
+      }
+    },
+    "note": "Regenerated deterministic fields, compared frozen local output, checked timing/allocation medians and process memory consistency. Not independent Windows timing/RSS attestation.",
+    "platform_reported": "Windows-11-10.0.26200-SP0",
+    "python_reported": "3.14.3",
+    "repeats_reported": 3,
+    "windows_measurement_repeated_here": false
+  },
+  "evidence_adversarial_controls": 16,
+  "exact_abstentions": 29,
+  "exact_supported_closures": 2,
+  "external_meaning": "UNVERIFIED",
+  "fingerprints": 31,
+  "general_typed_substitution": "UNPROVEN",
+  "native_evidence": {
+    "axiom_free_theorems": 8,
+    "counts": {
+      "baseline_examples": 542,
+      "baseline_theorems": 79,
+      "new_examples": 365,
+      "new_theorem_candidates": 36
+    },
+    "elapsed_s_reported": 77.39521620003507,
+    "external_meaning": "UNVERIFIED",
+    "general_typed_substitution": "UNPROVEN",
+    "historical_native_naturality_specification": "ACCEPT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_execution_repeated_here": false,
+    "new_axiom_free_theorems": 2,
+    "python_implementation_soundness": "UNPROVEN",
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "a637e5e8f49e4793bf5978a5db9c8ab3ed14e1f5cad6a7ad572e13561eb90cc2",
+    "sorryAx_dependent_theorems": 0,
+    "source_bytes": 514777,
+    "source_sha256": "7da378c6381744aef771a1885fcd71e397bdcf8d48225ae3e6a7f9506bbc5196",
+    "total_axiom_audits": 115
+  },
+  "original_candidate_files_preserved": 280,
+  "prior_validated_files_preserved": 259,
+  "python_implementation_soundness": "UNPROVEN",
+  "regression_result": "OK",
+  "regression_tests": 689,
+  "release_status": "VALIDATED_HISTORICAL_WINDOWS_NATIVE",
+  "version": "0.8.2"
+}

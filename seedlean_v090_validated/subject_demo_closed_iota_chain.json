@@ -1,0 +1,1 @@
+{"context":[],"mode":"reduce","paths":[[],[0],[1],[]],"term":["a",["a",["a",["a",["c","Nat.rec.1"],["l",["c","Nat"],["c","Nat"]]],["c","Nat.zero"]],["l",["c","Nat"],["l",["c","Nat"],["a",["c","Nat.succ"],["v",0]]]]],["a",["c","Nat.succ"],["c","Nat.zero"]]],"type":["c","Nat"],"version":"0.8.9"}

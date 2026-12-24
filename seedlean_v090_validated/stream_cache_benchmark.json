@@ -1,0 +1,103 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "rows": [
+    {
+      "capacity": 0,
+      "median_ms": 274.531237,
+      "median_peak_B": 476526,
+      "peak_entries": 0,
+      "peak_trials_B": [
+        476526
+      ],
+      "stats": {
+        "evictions": 0,
+        "expired": 0,
+        "hits": 0,
+        "reloads": 5409
+      },
+      "time_trials_ms": [
+        274.531237
+      ],
+      "work": 123537
+    },
+    {
+      "capacity": 4,
+      "median_ms": 275.540782,
+      "median_peak_B": 382930,
+      "peak_entries": 4,
+      "peak_trials_B": [
+        382930
+      ],
+      "stats": {
+        "evictions": 1053,
+        "expired": 4569,
+        "hits": 4356,
+        "reloads": 1053
+      },
+      "time_trials_ms": [
+        275.540782
+      ],
+      "work": 123537
+    },
+    {
+      "capacity": 16,
+      "median_ms": 270.724845,
+      "median_peak_B": 360670,
+      "peak_entries": 16,
+      "peak_trials_B": [
+        360670
+      ],
+      "stats": {
+        "evictions": 161,
+        "expired": 4569,
+        "hits": 5248,
+        "reloads": 161
+      },
+      "time_trials_ms": [
+        270.724845
+      ],
+      "work": 123537
+    },
+    {
+      "capacity": 32,
+      "median_ms": 269.000752,
+      "median_peak_B": 366686,
+      "peak_entries": 32,
+      "peak_trials_B": [
+        366686
+      ],
+      "stats": {
+        "evictions": 8,
+        "expired": 4569,
+        "hits": 5401,
+        "reloads": 8
+      },
+      "time_trials_ms": [
+        269.000752
+      ],
+      "work": 123537
+    },
+    {
+      "capacity": 64,
+      "median_ms": 274.84399,
+      "median_peak_B": 365221,
+      "peak_entries": 38,
+      "peak_trials_B": [
+        365221
+      ],
+      "stats": {
+        "evictions": 0,
+        "expired": 4569,
+        "hits": 5409,
+        "reloads": 0
+      },
+      "time_trials_ms": [
+        274.84399
+      ],
+      "work": 123537
+    }
+  ],
+  "stream_sha256": "dc377927bf384453bca6bc077405c746823c2d706c8ccb15c161f9358a7cad67",
+  "trials": 1
+}

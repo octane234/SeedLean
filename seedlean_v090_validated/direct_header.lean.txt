@@ -1,0 +1,59 @@
+import Lean
+open Lean Elab Command
+set_option autoImplicit false
+set_option debug.skipKernelTC false
+set_option maxRecDepth 4096
+set_option maxHeartbeats 2000000
+set_option linter.unusedVariables false
+
+-- Compare core expressions; binder names and source metadata are nonsemantic.
+-- Binder annotations, universe levels, constant names and proof bodies are checked.
+private def slSame : Nat → Expr → Expr → Bool
+  | 0, _, _ => false
+  | Nat.succ f, .mdata _ a, b => slSame f a b
+  | Nat.succ f, a, .mdata _ b => slSame f a b
+  | Nat.succ _, .bvar a, .bvar b => a == b
+  | Nat.succ _, .sort a, .sort b => a == b
+  | Nat.succ _, .const a u, .const b v => a == b && u == v
+  | Nat.succ f, .app a b, .app c d => slSame f a c && slSame f b d
+  | Nat.succ f, .lam _ a b i, .lam _ c d j => i == j && slSame f a c && slSame f b d
+  | Nat.succ f, .forallE _ a b i, .forallE _ c d j => i == j && slSame f a c && slSame f b d
+  | _, _, _ => false
+
+-- Lean 4.36.0: use the synchronous, checked kernel environment API.
+-- No provisional elaborator declarations or error-recovery axioms are involved.
+private def slAudit (env : Kernel.Environment) (n : Name) (isThm : Bool) (t v : Expr) : CommandElabM Unit := do
+  let some ci := env.find? n | throwError m!"missing bridge declaration: {n}"
+  if !ci.levelParams.isEmpty || !slSame 512 ci.type t then
+    throwError m!"bridge statement mismatch: {n}"
+  match ci with
+  | .thmInfo x =>
+    if !isThm || !slSame 512 x.value v then throwError m!"bridge theorem body mismatch: {n}"
+  | .defnInfo x =>
+    if isThm || !slSame 512 x.value v then throwError m!"bridge definition body mismatch: {n}"
+  | _ => throwError m!"bridge declaration kind mismatch: {n}"
+
+private def slAdmit (env : Kernel.Environment) (n : Name) (isThm : Bool) (t v : Expr) : CommandElabM Kernel.Environment := do
+  let decl : Declaration := if isThm then
+    .thmDecl { name := n, levelParams := [], type := t, value := v, all := [n] }
+  else
+    .defnDecl { name := n, levelParams := [], type := t, value := v, hints := .abbrev, safety := .safe, all := [n] }
+  let opts ← getOptions
+  match env.addDeclCore (Core.getMaxHeartbeats opts).toUSize 4096 decl none with
+  | .ok next =>
+    slAudit next n isThm t v
+    logInfo m!"RAW AUDIT OK: {n}"
+    pure next
+  | .error ex =>
+    throwError m!"RAW KERNEL FAILED at {n}: {ex.toMessageData opts}"
+
+private def slNegative (env : Kernel.Environment) : CommandElabM Unit := do
+  let n := `SeedLean06.bad_control
+  if (env.find? n).isSome then throwError "negative control name already present"
+  let bad : Declaration := .defnDecl { name := n, levelParams := [], type := .const `Nat [], value := .sort .zero, hints := .abbrev, safety := .safe, all := [n] }
+  let opts ← getOptions
+  match env.addDeclCore (Core.getMaxHeartbeats opts).toUSize 4096 bad none with
+  | .ok _ => throwError "invalid negative control was admitted"
+  | .error (.declTypeMismatch _ _ _) => logInfo "RAW NEGATIVE CONTROL REJECTED: declaration type mismatch"
+  | .error ex => throwError m!"unexpected negative control failure: {ex.toMessageData opts}"
+

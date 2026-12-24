@@ -1,0 +1,27 @@
+{
+  "additional_standalone_evidence_controls": 13,
+  "all_prior_payloads_unchanged": true,
+  "byte_identical_v080_files": 225,
+  "candidate_counts": {
+    "baseline_examples": 338,
+    "baseline_theorems": 51,
+    "new_examples": 204,
+    "new_theorem_candidates": 28
+  },
+  "candidate_source_sha256": "97e87d0934c9f3db6bae5e3b041447e9a329c8ff0186c7d5bfecf4e3e8ce30be",
+  "fingerprints_replayed": 31,
+  "historical_native_audits": 51,
+  "inherited_regressions": 595,
+  "local_final_regression_seconds": 29.604,
+  "native_attempt": "ABSTAIN: Lean unavailable",
+  "new_native_status": "HISTORICAL_ACCEPT",
+  "new_regressions": 48,
+  "prior_native_receipt_status": "ACCEPT",
+  "regression_passed": 643,
+  "source_sha256": "ecb66f8a594f2eb28de25bc477f291fe59f86fad0d804eb8c3a313dd4965415c",
+  "version": "0.8.1",
+  "windows_benchmark_consistency": "ACCEPT",
+  "windows_native_receipt_consistency": "ACCEPT",
+  "windows_regression_seconds_reported": 138.595,
+  "windows_regressions_reported": 643
+}

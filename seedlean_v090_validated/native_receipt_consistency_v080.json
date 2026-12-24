@@ -1,0 +1,23 @@
+{
+  "axiom_free_theorems": 6,
+  "baseline_examples": 233,
+  "baseline_theorems": 27,
+  "dependent_examples": 105,
+  "dependent_theorems": 24,
+  "elapsed_s_reported": 34.44923729985021,
+  "external_meaning": "UNVERIFIED",
+  "general_dependent_soundness": "UNPROVEN",
+  "historical_native_dependent_specification": "ACCEPT",
+  "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "native_execution_repeated_here": false,
+  "new_axiom_free_theorems": 3,
+  "python_implementation_soundness": "UNPROVEN",
+  "receipt_consistency": "ACCEPT",
+  "receipt_is_cryptographic_attestation": false,
+  "receipt_sha256": "389c398c9f13fd0fa316056f21a7b2908a0d45721217f573adbf90a47548d419",
+  "sorryAx_dependent_theorems": 0,
+  "source_bytes": 156055,
+  "source_sha256": "4e43ed9cff96157aa809ebbc72bbd254819f93ff26d7f8813ca412795fb6d317",
+  "total_axiom_audits": 51,
+  "version": "0.8"
+}

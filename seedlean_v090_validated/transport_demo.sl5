@@ -1,0 +1,10 @@
+-- These names designate formal propositions, not externally verified intentions.
+def IH : Prop := forall (P : Prop), P -> P
+def FH : Prop := forall (P : Prop) (Q : Prop), (P -> Q) -> P -> Q
+def FC : Prop := forall (P : Prop), P -> P
+def IC : Prop := forall (P : Prop), P -> P
+ theorem fwd (h : IH) : FH := by intro P Q f p; exact f p
+ theorem formal_step (h : FH) : FC := by intro P p; exact p
+ theorem back (h : FC) : IC := h
+ theorem alternate (h : FH) : FC := by intro P p; exact p
+ theorem dependent_alt (h : FH) : FC := formal_step h

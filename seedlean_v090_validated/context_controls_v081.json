@@ -1,0 +1,656 @@
+{
+  "cases": [
+    {
+      "fixture": "dependent_close",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "dependent_open",
+      "mapped_sha256": "1c2aa660c2e864311f618829ee636ee9bc82c9c18b85d87dc8b775fe8984a877",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "dependent_weakening",
+      "mapped_sha256": "1943c4099b0480cad995b03f8b03be338c55083b85de1f2370787eead0e387af",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "exchange",
+      "mapped_sha256": "d46184ee8ab0692e38ce8b953bb066d404cf18225d8cb7b549e17f68fe0e42bb",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "contraction",
+      "mapped_sha256": "d7dd85613202142cc38ff1d60aa3bac7658389595198c674fc1e7236e8bfa431",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "identity_map",
+      "mapped_sha256": "ef9b3fd3aeb1e1b6dd3c6b89f91c7c2acf72ee61a9777f6c38913c7a6c27930e",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "dependent_pi",
+      "mapped_sha256": "a781d7e43d6d48bfe8c3ea79820fecec424646806f577f0abcea44f8815ec36b",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "dependent_app",
+      "mapped_sha256": "b4184a8df0ad8a62cc4d88021b9b74720aefaeedf616ed0209de426856f56145",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "primitive_recursor",
+      "mapped_sha256": "bc54ffcab92e4568047121b225fd3af50f9487a1c0394159c753b267070fec37",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "beta_nat",
+      "mapped_sha256": "3ea52016bd4436b1967ca98d3c96c1a055417fffe183434c41b19cee4789771a",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "beta_dependent_type",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "beta_open_capture",
+      "mapped_sha256": "1c2aa660c2e864311f618829ee636ee9bc82c9c18b85d87dc8b775fe8984a877",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "beta_nested_capture",
+      "mapped_sha256": "dd2dc4eec5a3e498640f8c2c7c61c48e5cf5aa989827dd07e6f4432ff3aa8969",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "beta_dependent_open",
+      "status": "Failure"
+    },
+    {
+      "fixture": "bad_scoped_context",
+      "status": "Abstain"
+    },
+    {
+      "fixture": "bad_image_type",
+      "status": "Abstain"
+    },
+    {
+      "fixture": "wrong_dependent_image",
+      "status": "Abstain"
+    },
+    {
+      "fixture": "unused_bad_image",
+      "status": "Abstain"
+    },
+    {
+      "fixture": "wrong_image_count",
+      "status": "Failure"
+    },
+    {
+      "fixture": "extra_image",
+      "status": "Failure"
+    },
+    {
+      "fixture": "wrong_source_type",
+      "status": "Abstain"
+    },
+    {
+      "fixture": "conversion_boundary",
+      "status": "Abstain"
+    },
+    {
+      "fixture": "wrong_beta_argument",
+      "status": "Abstain"
+    },
+    {
+      "fixture": "wrong_beta_type",
+      "status": "Abstain"
+    },
+    {
+      "fixture": "seed_beta_101_0",
+      "mapped_sha256": "4e8bad99769b2cd5cf319323e7480a807868022fb3a829d1d91dcb4ca7938223",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_101_0",
+      "mapped_sha256": "f3d5d1725302c6507030bfe1c01c3d0bf3d4665f8180e6b0c95b366e4faa168b",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_101_1",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_101_1",
+      "mapped_sha256": "e9b0e3693aaf17de53e6c045b273680911673bae8cd69311843bf084e631f260",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_101_2",
+      "mapped_sha256": "9741daafb9167f120e490e0a0cc8f5ec55fdac125afd020aca65eb0c5c45a657",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_101_2",
+      "mapped_sha256": "585338bb27e4e3a428bb43d9d590e21d7897a6debed206c6c04071224da74363",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_101_3",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_101_3",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_101_4",
+      "mapped_sha256": "66ffd60f3cbc11f8723e7ef8b0ef8dc94b7d8082361083ba648898969f93e21d",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_101_4",
+      "mapped_sha256": "c11d7531ceeef5b621038486671f28d8b11180737514e5183d3006c6b7e7f15c",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_101_5",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_101_5",
+      "mapped_sha256": "2137616a154b159e2cb24b172818198c2d07158602fae9c524d0100748f3102f",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_102_0",
+      "mapped_sha256": "b5f0675e49d401bdfe2bd44d290dddc855d552e6b4104836dc2b07cca8efd16a",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_102_0",
+      "mapped_sha256": "a5b7a2abad11523ced510ddd66805a4f5e342c345350840a8883f591ba329f47",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_102_1",
+      "mapped_sha256": "e6f2e065091a385a7152ea7b3e801c37f9e24a40f5798096281c693b7497b8a4",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_102_1",
+      "mapped_sha256": "6dfd05cc190fe79d0a68e93aa1b4a1d647c45dddb3ef94d56963608f32afdcce",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_102_2",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_102_2",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_102_3",
+      "mapped_sha256": "66a41afe01858a30f568dddf5d2f39923c7a3d4b3dfebf8c0c9f9cb1933934ae",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_102_3",
+      "mapped_sha256": "682fdd46ce135fd9080ddac6f32636521435160fdd72e279510aed3c62eba21d",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_102_4",
+      "mapped_sha256": "43d6c7f0bc672885b75f8c9c8cf2cbe82555c317d1502aeef7f9a1adbae5e371",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_102_4",
+      "mapped_sha256": "0ab72d74d31493180a1267673bc062006270bb8af5e216218d7399e4e5dd5732",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_102_5",
+      "mapped_sha256": "6b8b42656c3cc77dace77e696ea942260a5f5e2b58c639c00e3c6090dc745650",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_102_5",
+      "mapped_sha256": "34ff106082c1c9352f8a5443c6cc671bfd3c8a3d07a786ae8786fe95e899246c",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_103_0",
+      "mapped_sha256": "9741daafb9167f120e490e0a0cc8f5ec55fdac125afd020aca65eb0c5c45a657",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_103_0",
+      "mapped_sha256": "1e49dfe2abd0fe97419178a01f7616f29dcc5301d7cea8af40a0bf6344058493",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_103_1",
+      "mapped_sha256": "9741daafb9167f120e490e0a0cc8f5ec55fdac125afd020aca65eb0c5c45a657",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_103_1",
+      "mapped_sha256": "8ee04ba0da4e01b93bc2ba09e3abbe0c85c8ff47b7ec369bb057b85f40065869",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_103_2",
+      "mapped_sha256": "66ffd60f3cbc11f8723e7ef8b0ef8dc94b7d8082361083ba648898969f93e21d",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_103_2",
+      "mapped_sha256": "edd4904ac8926194645df2773f48a009fcdd22a3f21974239b64691700f2ecf2",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_103_3",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_103_3",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_103_4",
+      "mapped_sha256": "8d52b28c7942e9de39e010ae4219daf0fb0faac29480415d9a2d513957114883",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_103_4",
+      "mapped_sha256": "315cf2a53935e7a5dbfebbd12031fe53798a9a8c3c91bc271f4508692cd311c8",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_103_5",
+      "mapped_sha256": "7d0847699444455dd9a64ef2302228d7104e9b85e836843ff8904e15d591c916",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_103_5",
+      "mapped_sha256": "67e8f5ff209d887fd1ca752b4010e20e5140a685948d16876835b593339a1752",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_104_0",
+      "mapped_sha256": "36e68d9a90b93f196592fda285d730c5a1262064e1b210e8e442b3c3726e24bb",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_104_0",
+      "mapped_sha256": "ce2b161a8db59d0838eaa409e999d5c1ef984579c262e68f226be550f83e9029",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_104_1",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_104_1",
+      "mapped_sha256": "b6c980af9bafa72fea976ae99e1567a9ccf3052956164207ccf3595361b84312",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_104_2",
+      "mapped_sha256": "b5f0675e49d401bdfe2bd44d290dddc855d552e6b4104836dc2b07cca8efd16a",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_104_2",
+      "mapped_sha256": "32d25f23f835f47080cf972bef7e34755bf2e6b6b66a55e4fd19a5ac371732c3",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_104_3",
+      "mapped_sha256": "66a41afe01858a30f568dddf5d2f39923c7a3d4b3dfebf8c0c9f9cb1933934ae",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_104_3",
+      "mapped_sha256": "b9fe1d2268ec822e9adf8167b543513d48ee9a7a89711782e618368a62334ad5",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_104_4",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_104_4",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_104_5",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_104_5",
+      "mapped_sha256": "3de741b79a89e52c645ea142ef94ed37cc238c6a16fff8d809f6ecf94370c462",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_105_0",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_105_0",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_105_1",
+      "mapped_sha256": "aed1bc460a7b2203ab3ee42445820ae249126c76f95aad2efae026251b15b280",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_105_1",
+      "mapped_sha256": "550bc0a7ca6733f29c201fd0e0614d67bf72c139c1112583cc07804d0e538e1b",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_105_2",
+      "mapped_sha256": "8d52b28c7942e9de39e010ae4219daf0fb0faac29480415d9a2d513957114883",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_105_2",
+      "mapped_sha256": "7dc9d856750a292575a25b567e33476a96f87b88aac4b93b860da0d80e7e0e1c",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_105_3",
+      "mapped_sha256": "cc4cc1d7347e40a48c68ebf9d15657ce227069b9fd534370b74c1fd6447fdcb0",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_105_3",
+      "mapped_sha256": "49ae55b08382b87e81282d492543192b8ff96f485a74869c76250d248c6607b2",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_105_4",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_105_4",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_105_5",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_105_5",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_106_0",
+      "mapped_sha256": "f6627750e1899b4a72b019be01bf00c94de51b8d3f191f4ff66ad476234fa659",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_106_0",
+      "mapped_sha256": "1a973a3caa33f59ec0922cf0a37488f3be6f20e770f95f538665288c06eb4260",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_106_1",
+      "mapped_sha256": "cc4cc1d7347e40a48c68ebf9d15657ce227069b9fd534370b74c1fd6447fdcb0",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_106_1",
+      "mapped_sha256": "7c71119bc2515b9373d2c4238779b5e0e6fc89e9f69e59815debec5b0371c86c",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_106_2",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_106_2",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_106_3",
+      "mapped_sha256": "8d52b28c7942e9de39e010ae4219daf0fb0faac29480415d9a2d513957114883",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_106_3",
+      "mapped_sha256": "7dc9d856750a292575a25b567e33476a96f87b88aac4b93b860da0d80e7e0e1c",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_106_4",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_106_4",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_106_5",
+      "mapped_sha256": "aed1bc460a7b2203ab3ee42445820ae249126c76f95aad2efae026251b15b280",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_106_5",
+      "mapped_sha256": "9a96ad9ebcf1d14e96d32187bbdab1643b62261e8b58dddb9bb32fe53292f43b",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_107_0",
+      "mapped_sha256": "0e3056331cba1f32d80f17b304fa4ef543720dfbc2f306fa8f8ae8a011c3f7d0",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_107_0",
+      "mapped_sha256": "48fd168150a736cb136b791819bd6abaca17dd5f1f043c2837c5f62e57201dc5",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_107_1",
+      "mapped_sha256": "71bd3e79735f96b5119fc21c03b5870e90e316497ec51d58fc30bcf0980c9978",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_107_1",
+      "mapped_sha256": "a042d44b8711c727f559b8440f444d10f2cc0fc198742fc9519052543b069508",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_107_2",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_107_2",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_107_3",
+      "mapped_sha256": "5d2f2f805d7c9bdec4015ba64592e6b23ef04e01ef7b35973db26b88b09d8fe5",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_107_3",
+      "mapped_sha256": "fead71d2dae2d9d98e3c3d2e82de7f3cd70cfb22569045d615673eb5c3d0a820",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_107_4",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_107_4",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_107_5",
+      "mapped_sha256": "66ffd60f3cbc11f8723e7ef8b0ef8dc94b7d8082361083ba648898969f93e21d",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_107_5",
+      "mapped_sha256": "f75311f4edbcc6f79bdc9d3737bdc4dda762421a99738a9a592b5e3a667c73d6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_108_0",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_108_0",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_108_1",
+      "mapped_sha256": "727a2b9b66913f050462d9fb64abb3e24213cc0c877665d5e0ccf6d4b504968f",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_108_1",
+      "mapped_sha256": "765f826423d0eb5672a1a9d6be517d5ce41c4b1f2d47eb31e35fb59bfbded3e7",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_108_2",
+      "mapped_sha256": "682fdd46ce135fd9080ddac6f32636521435160fdd72e279510aed3c62eba21d",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_108_2",
+      "mapped_sha256": "216a2617e8fc3a69d1b50940b576f989bb94e481f6862e79a552db843045d0ba",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_108_3",
+      "mapped_sha256": "cc4cc1d7347e40a48c68ebf9d15657ce227069b9fd534370b74c1fd6447fdcb0",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_108_3",
+      "mapped_sha256": "49ae55b08382b87e81282d492543192b8ff96f485a74869c76250d248c6607b2",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_108_4",
+      "mapped_sha256": "d62153ebe87ad40dcf4e9b076488c2289f766760b361eab1334016ace9991c10",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_108_4",
+      "mapped_sha256": "deb3926fe2c9eb0f47790bc363aad0f1215056fbb8a6f10f316312acf03157c5",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_108_5",
+      "mapped_sha256": "43d6c7f0bc672885b75f8c9c8cf2cbe82555c317d1502aeef7f9a1adbae5e371",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_108_5",
+      "mapped_sha256": "c4a3a1bbc9f5f935b62ae5f598212bbf3fbf81d455939b7b6abc67bc5e3d65cd",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_109_0",
+      "mapped_sha256": "d62153ebe87ad40dcf4e9b076488c2289f766760b361eab1334016ace9991c10",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_109_0",
+      "mapped_sha256": "f71c252819b720eb9943765c7a74302649819efd7e9104a61e962d88900166c7",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_109_1",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_109_1",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_109_2",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_109_2",
+      "mapped_sha256": "e0c0a4824cff78eff1c18cc142eb9cc6f89ec35560c7e8a7f6e2522fd0fa1d60",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_109_3",
+      "mapped_sha256": "4f7068dbde923829ae5dc9af0d2f4916f670d664570fcd6ec365ad33492493e6",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_109_3",
+      "mapped_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_109_4",
+      "mapped_sha256": "682fdd46ce135fd9080ddac6f32636521435160fdd72e279510aed3c62eba21d",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_109_4",
+      "mapped_sha256": "ef6ed615175f205726928a24bea8da13125ab87fb9e26f0643aff46b9e656e7b",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_beta_109_5",
+      "mapped_sha256": "0e3056331cba1f32d80f17b304fa4ef543720dfbc2f306fa8f8ae8a011c3f7d0",
+      "status": "DUAL_ACCEPT"
+    },
+    {
+      "fixture": "seed_map_109_5",
+      "mapped_sha256": "f3523c572e0dd3b0012e0c9b3f687a0d84aff4cd0e58a4d031bcad3b094117b4",
+      "status": "DUAL_ACCEPT"
+    }
+  ],
+  "named_syntax_cases": 288,
+  "negative_cases": 11,
+  "positive_cases": 121
+}

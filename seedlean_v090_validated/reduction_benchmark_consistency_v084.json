@@ -1,0 +1,47 @@
+{
+  "benchmark_consistency": "ACCEPT",
+  "fixtures": {
+    "24": {
+      "deterministic_fields_matched": true,
+      "median_ms_reported": {
+        "syntax_retained": 8.083644,
+        "syntax_stream": 6.244903,
+        "typed_compact": 16.082279
+      },
+      "median_peak_B_reported": {
+        "syntax_retained": 97055,
+        "syntax_stream": 69457,
+        "typed_compact": 101624
+      }
+    },
+    "48": {
+      "deterministic_fields_matched": true,
+      "median_ms_reported": {
+        "syntax_retained": 27.025755,
+        "syntax_stream": 33.928779,
+        "typed_compact": 85.723835
+      },
+      "median_peak_B_reported": {
+        "syntax_retained": 279033,
+        "syntax_stream": 147105,
+        "typed_compact": 156214
+      }
+    },
+    "8": {
+      "deterministic_fields_matched": true,
+      "median_ms_reported": {
+        "syntax_retained": 1.652411,
+        "syntax_stream": 0.89607,
+        "typed_compact": 1.911131
+      },
+      "median_peak_B_reported": {
+        "syntax_retained": 34161,
+        "syntax_stream": 32785,
+        "typed_compact": 43288
+      }
+    }
+  },
+  "measurement_repeated_here": false,
+  "platform_reported": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "version": "0.8.4"
+}

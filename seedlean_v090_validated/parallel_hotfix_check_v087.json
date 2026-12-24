@@ -1,0 +1,30 @@
+{
+  "audit_revision": "parallel-1-closure-bridge-hotfix-1",
+  "beta_delta_confluence": "NATIVE_PENDING_CLOSED_VALUES",
+  "beta_delta_pi_injectivity": "NATIVE_PENDING_CLOSED_VALUES",
+  "changed_proof_bodies": [
+    "bd_reduces_raw",
+    "bd_reduces_conv"
+  ],
+  "changed_stages": [
+    "BinderCore"
+  ],
+  "counts": {
+    "baseline_examples": 1832,
+    "baseline_theorems": 239,
+    "new_examples": 136,
+    "new_theorem_candidates": 50
+  },
+  "external_meaning": "UNVERIFIED",
+  "native_parallel_specification": "UNVERIFIED",
+  "pi_injectivity": "UNPROVEN",
+  "previous_plan_sha256": "843657aa05c249cfe482a6481ae5c439c0de4d4a37801b25e3bb3e8b9b46ebab",
+  "python_implementation_soundness": "UNPROVEN",
+  "raw_confluence": "UNPROVEN",
+  "source_bytes": 1118315,
+  "source_sha256": "0e39f20a41995bad9d65266044faf13cc0cf66edf092e13cc8a65d7c6ff46100",
+  "stage_count": 60,
+  "theorem_statements_changed": 0,
+  "unchanged_stage_sources": 59,
+  "version": "0.8.7"
+}

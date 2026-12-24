@@ -1,0 +1,6 @@
+{
+  "exit_code": 2,
+  "stdout": "ABSTAIN: Lean unavailable; formal proofs UNVERIFIED\n",
+  "stderr": "",
+  "formal_specification": "UNVERIFIED"
+}

@@ -1,0 +1,156 @@
+{
+  "fixture": "repeat_512",
+  "method": "separate timing and tracemalloc trials, include file read/index/replay; SQLite native allocations not traced; stage profile retains index; cache sweeps single trial",
+  "native_lean": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "repeats": 3,
+  "result": {
+    "cache_sweep": [],
+    "fresh_process": {
+      "full": {
+        "after": {
+          "peak_B": 103321600,
+          "resident_B": 102498304
+        },
+        "before": {
+          "peak_B": 99901440,
+          "resident_B": 99901440
+        },
+        "note": "process high-water includes imports and allocator overhead"
+      },
+      "stream": {
+        "after": {
+          "peak_B": 101380096,
+          "resident_B": 101380096
+        },
+        "before": {
+          "peak_B": 99880960,
+          "resident_B": 99880960
+        },
+        "note": "process high-water includes imports and allocator overhead"
+      }
+    },
+    "lean_source_bytes": 971418,
+    "lean_source_sha256": "3fdac6f1f73072419b938f538e76b71029583475149a20ec8ed6b880fad345b8",
+    "legacy_bytes": 2775,
+    "legacy_raw_bytes": 158698,
+    "plan_profile": {
+      "checking_peak_including_index_B": 481667,
+      "preflight_peak_B": 191060,
+      "resident_after_check_B": 249984,
+      "resident_after_index_B": 33339
+    },
+    "selected_bytes": 6123,
+    "stages": {
+      "full_replay": {
+        "median_ms": 57.406137,
+        "median_peak_B": 3241314,
+        "peak_trials_B": [
+          3241394,
+          3241142,
+          3241314
+        ],
+        "time_trials_ms": [
+          50.099917,
+          57.406137,
+          81.681536
+        ]
+      },
+      "full_source": {
+        "median_ms": 67.471548,
+        "median_peak_B": 8447941,
+        "peak_trials_B": [
+          8447973,
+          8447941,
+          8447901
+        ],
+        "time_trials_ms": [
+          109.566638,
+          67.471548,
+          64.981565
+        ]
+      },
+      "pack_legacy_to_stream": {
+        "median_ms": 71.477182,
+        "median_peak_B": 3241418,
+        "peak_trials_B": [
+          3241450,
+          3241418,
+          3241386
+        ],
+        "time_trials_ms": [
+          74.674617,
+          70.673825,
+          71.477182
+        ]
+      },
+      "stream_replay": {
+        "median_ms": 186.26765,
+        "median_peak_B": 489165,
+        "peak_trials_B": [
+          489165,
+          489261,
+          489005
+        ],
+        "time_trials_ms": [
+          201.66413,
+          142.110163,
+          186.26765
+        ]
+      },
+      "stream_source": {
+        "median_ms": 184.985841,
+        "median_peak_B": 488966,
+        "peak_trials_B": [
+          489057,
+          488849,
+          488966
+        ],
+        "time_trials_ms": [
+          174.019996,
+          215.931315,
+          184.985841
+        ]
+      }
+    },
+    "stats": {
+      "context_record_reads": 3,
+      "contract_sha256": "9125a06ad92e9fb1417ff5f40c0fa6ef4c256f6237cb5fbec1b11f059da37d7a",
+      "declarations": 512,
+      "dual_check": false,
+      "external_meaning": "UNVERIFIED",
+      "index_bytes": 139264,
+      "kernel_work": null,
+      "local_derivation_replay": "ACCEPT",
+      "metadata_reads": 16392,
+      "native_formal_replay": "UNVERIFIED",
+      "oracle_work": null,
+      "parent_sha256": "f218c4d3a99f600bb7993863194684bbb5cad55c734ff8da04625751d1fcae55",
+      "premise_cache": {
+        "evictions": 0,
+        "expired": 4608,
+        "hits": 6656,
+        "reloads": 0
+      },
+      "premise_cache_peak": 4,
+      "python_implementation_soundness": "UNPROVEN",
+      "replay_work": 31232,
+      "rows": 5632,
+      "selected_sha256": "f218c4d3a99f600bb7993863194684bbb5cad55c734ff8da04625751d1fcae55",
+      "stream_implementation_sha256": "deee46f3216c39a3f0372eed7de3d24bef6744852545651406ae8626001aa971",
+      "stream_sha256": "757fff50a64a81cb6fde2bb94c119bd4424f1d35bbf1a084471d49d697197909",
+      "syntactic_live_peak": 5,
+      "template_record_reads": 11,
+      "term_record_reads": 8,
+      "theorems": 512,
+      "unique_contexts": 3,
+      "unique_templates": 11,
+      "unique_terms": 8,
+      "version": "0.7.2"
+    },
+    "stream_bytes": 2033,
+    "stream_raw_bytes": 16920
+  },
+  "version": "0.7.2"
+}

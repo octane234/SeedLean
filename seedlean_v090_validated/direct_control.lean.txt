@@ -1,0 +1,6 @@
+run_cmd do
+  let mut kenv := (← getEnv).toKernelEnv
+  slNegative kenv
+  let positiveEnv ← slAdmit kenv `SeedLean06.good_control false (.const `Nat []) (.const `Nat.zero [])
+  if (positiveEnv.find? `SeedLean06.good_control).isNone then throwError "positive control missing"
+  logInfo "RAW POSITIVE CONTROL ACCEPTED"

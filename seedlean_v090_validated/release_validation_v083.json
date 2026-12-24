@@ -1,0 +1,110 @@
+{
+  "all_fingerprints_match": true,
+  "controls": {
+    "independent_named_model": "ACCEPT",
+    "named_extension_cases": 216,
+    "negative_cases": {
+      "bad_body_scope": "Failure",
+      "bad_body_type": "Abstain",
+      "bad_dependency": "Failure",
+      "bad_domain": "Abstain",
+      "bad_rename_count": "Failure",
+      "bad_rename_scope": "Failure",
+      "bad_unused_image": "Abstain",
+      "illformed_domain": "Abstain",
+      "nonvariable": "Failure",
+      "unformed_context": "Failure",
+      "unshifted_head": "Failure",
+      "wrong_beta_argument": "Abstain",
+      "wrong_beta_type": "Abstain",
+      "wrong_source_type": "Abstain"
+    },
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "typed_positive_counts": {
+      "beta": 39,
+      "extend": 39,
+      "renaming": 40,
+      "weakening": 40
+    }
+  },
+  "declarative_typed_substitution": "NATIVE_PENDING",
+  "exact_abstentions": 29,
+  "exact_supported": 2,
+  "external_meaning": "UNVERIFIED",
+  "fingerprints_replayed": 31,
+  "historical_axiom_audits": 115,
+  "historical_native_receipt_consistency": "ACCEPT",
+  "inherited_files_byte_identical": 293,
+  "native_binder_specification": "UNVERIFIED",
+  "native_execution": "ABSTAIN: Lean unavailable on packaging host",
+  "new_lean_examples": 524,
+  "new_tests": 54,
+  "new_theorem_candidates": 35,
+  "python_implementation_soundness": "UNPROVEN",
+  "regression_result": "OK",
+  "regression_tests": 743,
+  "release_state": "CANDIDATE_NATIVE_PENDING",
+  "source_bytes": 681479,
+  "source_sha256": "8fcba673d477d87c2b80f9e2d45f4066ae17c6bb45a0e3da4df8c0dc7ec0d122",
+  "syntax_benchmarks": {
+    "depth_1": {
+      "direct": {
+        "image_table_bytes": 4496,
+        "image_table_sha256": "7bcde34abb7bad43689eb804eea096270bc3d37b01b32fc988a4f8752a72646a",
+        "logical_work": 1570
+      },
+      "iterated": {
+        "image_table_bytes": 4496,
+        "image_table_sha256": "7bcde34abb7bad43689eb804eea096270bc3d37b01b32fc988a4f8752a72646a",
+        "logical_work": 1569
+      }
+    },
+    "depth_24": {
+      "direct": {
+        "image_table_bytes": 4702,
+        "image_table_sha256": "2b0463d981151288fbf36d465fe7e3161ae5089f464966011904de0b8253acc8",
+        "logical_work": 1616
+      },
+      "iterated": {
+        "image_table_bytes": 4702,
+        "image_table_sha256": "2b0463d981151288fbf36d465fe7e3161ae5089f464966011904de0b8253acc8",
+        "logical_work": 38760
+      }
+    },
+    "depth_8": {
+      "direct": {
+        "image_table_bytes": 4552,
+        "image_table_sha256": "ccb41c741c1e766dae9bac167114bebbee65a3ec7b484a67dbc7463c3e89e1cf",
+        "logical_work": 1584
+      },
+      "iterated": {
+        "image_table_bytes": 4552,
+        "image_table_sha256": "ccb41c741c1e766dae9bac167114bebbee65a3ec7b484a67dbc7463c3e89e1cf",
+        "logical_work": 12664
+      }
+    },
+    "empty_24": {
+      "direct": {
+        "image_table_bytes": 214,
+        "image_table_sha256": "c575dea373f2e62045ac364ea4a313e324fa423df9e9c66909d582537e5bd6fb",
+        "logical_work": 48
+      },
+      "iterated": {
+        "image_table_bytes": 214,
+        "image_table_sha256": "c575dea373f2e62045ac364ea4a313e324fa423df9e9c66909d582537e5bd6fb",
+        "logical_work": 1128
+      }
+    }
+  },
+  "version": "0.8.3"
+}

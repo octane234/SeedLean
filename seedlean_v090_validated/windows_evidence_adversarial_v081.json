@@ -1,0 +1,70 @@
+{
+  "tests": [
+    {
+      "control": "source digest",
+      "result": "REJECT",
+      "reason": "receipt source identity"
+    },
+    {
+      "control": "status overclaim",
+      "result": "REJECT",
+      "reason": "status contract"
+    },
+    {
+      "control": "version drift",
+      "result": "REJECT",
+      "reason": "version identity"
+    },
+    {
+      "control": "missing theorem",
+      "result": "REJECT",
+      "reason": "theorem/example identities"
+    },
+    {
+      "control": "wrong axiom map",
+      "result": "REJECT",
+      "reason": "axiom map"
+    },
+    {
+      "control": "transcript hash",
+      "result": "REJECT",
+      "reason": "transcript digest"
+    },
+    {
+      "control": "invalid time",
+      "result": "REJECT",
+      "reason": "native time contract"
+    },
+    {
+      "control": "missing marker",
+      "result": "REJECT",
+      "reason": "missing, repeated, unexpected or misordered audits"
+    },
+    {
+      "control": "sorryAx",
+      "result": "REJECT",
+      "reason": "untrusted sorryAx"
+    },
+    {
+      "control": "warning",
+      "result": "REJECT",
+      "reason": "native diagnostics:\n'SeedLeanFormal.scoped_reflect' depends on axioms: [propext]\n'SeedLeanFormal.scope_mono' depends on axioms: [propext, Quot.sound]\n'SeedLeanF"
+    },
+    {
+      "control": "benchmark counter",
+      "result": "REJECT",
+      "reason": "deterministic benchmark fields large"
+    },
+    {
+      "control": "benchmark median",
+      "result": "REJECT",
+      "reason": "benchmark median"
+    },
+    {
+      "control": "benchmark RSS",
+      "result": "REJECT",
+      "reason": "process memory values"
+    }
+  ],
+  "all_rejected": true
+}

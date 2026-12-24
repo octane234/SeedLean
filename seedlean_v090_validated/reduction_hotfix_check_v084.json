@@ -1,0 +1,19 @@
+{
+  "audit_revision": "reduction-1-fixture-hotfix-1",
+  "counts": {
+    "baseline_examples": 1431,
+    "baseline_theorems": 150,
+    "new_examples": 175,
+    "new_theorem_candidates": 25
+  },
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "UNPROVEN",
+  "identical_stages": 35,
+  "native_reduction_specification": "UNVERIFIED",
+  "python_implementation_soundness": "UNPROVEN",
+  "restricted_subject_reduction": "NATIVE_PENDING",
+  "source_bytes": 885919,
+  "source_sha256": "d3573c4eb60ed2237c0477f6ea53deeb8ebb1f2c277d3b248fed535d8531ce30",
+  "stage_count": 36,
+  "version": "0.8.4"
+}

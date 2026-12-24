@@ -1,0 +1,35 @@
+{
+  "base_zip_sha256": "7ab212728234d64001d20c3282a6f8b8234f7e17c6950ea3e3165edda907e79e",
+  "bounds": {
+    "context_entries": 64,
+    "input_bytes": 262144,
+    "work": 3000000
+  },
+  "files": {
+    "SeedLean082_NaturalityAudit.lean": "7da378c6381744aef771a1885fcd71e397bdcf8d48225ae3e6a7f9506bbc5196",
+    "TypedBinderAlgebra_v083.lean": "0d19ab80a0342c24412e46181d18b1c8363ba661aa6a7cca71d29fb8c997a2ff",
+    "binder_audit.py": "1e086d2edd231b471373c4cbddceb751356586746f3bae3d86de4b8c5921d5a5",
+    "binder_fixtures.py": "22d9c38457f1656756ebad0cadde54cf6d40359cbb4c5020b88cddc5514d00dc",
+    "seedlean_binder.py": "6a0cf87e3ed1df997b1053ef5c2cf55be6da6cdac2d0837d9afaff69ba8e32bd",
+    "seedlean_context.py": "8d906e14fdb8df0c58fcf241de7ad26dd301bc5366f0febd33782f27bddf9ece",
+    "seedlean_naturality.py": "6a612ec880b9f0687c2fed4d65bb8f5f0b45ce6bea3fb58f85ebbd5bcc3ad181"
+  },
+  "guarantees": {
+    "declarative_typed_substitution": "NATIVE_PENDING",
+    "external_meaning": "UNVERIFIED",
+    "python_implementation_soundness": "UNPROVEN",
+    "runtime": "LOCAL_DUAL_CERTIFICATE"
+  },
+  "native_source_sha256": "8fcba673d477d87c2b80f9e2d45f4066ae17c6bb45a0e3da4df8c0dc7ec0d122",
+  "new_counts": {
+    "baseline_examples": 907,
+    "baseline_theorems": 115,
+    "new_examples": 524,
+    "new_theorem_candidates": 35
+  },
+  "prior_fingerprints": 31,
+  "prior_formal_audits": 115,
+  "prior_tests": 689,
+  "status": "CANDIDATE_NATIVE_PENDING",
+  "version": "0.8.3"
+}

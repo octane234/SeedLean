@@ -1,0 +1,127 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "method": "final heuristic 512*unique nodes + 32*wire bytes; 512 KiB hint, not a memory guarantee; calibrated on the same workload families, not held-out validation; single timing and memory trial",
+  "fixtures": {
+    "demo": {
+      "route": "full",
+      "estimate_B": 131136,
+      "measurement": {
+        "median_ms": 2.316,
+        "median_traced_peak_B": 75587,
+        "median_traced_retained_B": 29216
+      },
+      "work_units": 2871
+    },
+    "arithmetic": {
+      "route": "full",
+      "estimate_B": 386208,
+      "measurement": {
+        "median_ms": 9.063,
+        "median_traced_peak_B": 242704,
+        "median_traced_retained_B": 77488
+      },
+      "work_units": 21596
+    },
+    "add_comm": {
+      "route": "full",
+      "estimate_B": 146016,
+      "measurement": {
+        "median_ms": 4.431,
+        "median_traced_peak_B": 80178,
+        "median_traced_retained_B": 33016
+      },
+      "work_units": 7772
+    },
+    "repeat_128": {
+      "route": "full",
+      "estimate_B": 47392,
+      "measurement": {
+        "median_ms": 3.646,
+        "median_traced_peak_B": 44292,
+        "median_traced_retained_B": 10696
+      },
+      "work_units": 4096
+    },
+    "chain_128": {
+      "route": "full",
+      "estimate_B": 142784,
+      "measurement": {
+        "median_ms": 2.163,
+        "median_traced_peak_B": 86776,
+        "median_traced_retained_B": 17096
+      },
+      "work_units": 897
+    },
+    "fanout_128": {
+      "route": "full",
+      "estimate_B": 69888,
+      "measurement": {
+        "median_ms": 1.817,
+        "median_traced_peak_B": 53411,
+        "median_traced_retained_B": 11776
+      },
+      "work_units": 1056
+    },
+    "repeat_512": {
+      "route": "full",
+      "estimate_B": 170272,
+      "measurement": {
+        "median_ms": 9.473,
+        "median_traced_peak_B": 162820,
+        "median_traced_retained_B": 32264
+      },
+      "work_units": 16384
+    },
+    "chain_512": {
+      "route": "disk",
+      "estimate_B": 572864,
+      "measurement": {
+        "median_ms": 105.787,
+        "median_traced_peak_B": 116948,
+        "median_traced_retained_B": 12324
+      },
+      "work_units": 3585
+    },
+    "fanout_512": {
+      "route": "full",
+      "estimate_B": 266816,
+      "measurement": {
+        "median_ms": 5.269,
+        "median_traced_peak_B": 205591,
+        "median_traced_retained_B": 38752
+      },
+      "work_units": 4224
+    },
+    "repeat_2048": {
+      "route": "disk",
+      "estimate_B": 661792,
+      "measurement": {
+        "median_ms": 394.451,
+        "median_traced_peak_B": 205162,
+        "median_traced_retained_B": 4916
+      },
+      "work_units": 65536
+    },
+    "chain_2048": {
+      "route": "disk",
+      "estimate_B": 2293184,
+      "measurement": {
+        "median_ms": 493.691,
+        "median_traced_peak_B": 311524,
+        "median_traced_retained_B": 12164
+      },
+      "work_units": 14337
+    },
+    "fanout_2048": {
+      "route": "disk",
+      "estimate_B": 1090112,
+      "measurement": {
+        "median_ms": 456.731,
+        "median_traced_peak_B": 233093,
+        "median_traced_retained_B": 12140
+      },
+      "work_units": 16896
+    }
+  }
+}

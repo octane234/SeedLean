@@ -1,0 +1,22 @@
+{
+  "benchmark_consistency": "ACCEPT",
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "NATIVE_PENDING_CHECKED_ENV_WF_CONTEXT",
+  "historical_formal_examples": 2143,
+  "historical_formal_theorems": 324,
+  "native_executed_here": false,
+  "native_subject_specification": "UNVERIFIED",
+  "negative_requests": 15,
+  "new_formal_examples": 80,
+  "new_theorem_candidates": 28,
+  "normalization": "UNPROVEN",
+  "plan_sha256": "07847af2c40e96c4de6c084993b18e8ba21c1c8d01361825281d7ac033e30a14",
+  "positive_requests": 54,
+  "post_refinement_new_tests": 12,
+  "prior_payloads": 581,
+  "python_implementation_soundness": "UNPROVEN",
+  "regression_tests": 924,
+  "release_status": "CANDIDATE",
+  "theorem_fingerprints": 31,
+  "version": "0.8.9"
+}

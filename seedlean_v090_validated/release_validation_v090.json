@@ -1,0 +1,20 @@
+{
+  "baseline_archive_sha256": "41f3b2304a7b7082e04e1895e077efd1db449a2821c0d45d864e7a5f56bad8f0",
+  "baseline_members": 646,
+  "candidate_theorems": 28,
+  "external_meaning": "UNVERIFIED",
+  "fresh_process_replay": "PASS",
+  "full_calculus_canonicity": "UNPROVEN",
+  "full_regressions_passed": 949,
+  "general_normalization": "UNPROVEN",
+  "local_new_tests_passed": 14,
+  "native_canonical_specification": "UNVERIFIED",
+  "native_lean_available_here": false,
+  "new_formal_examples": 148,
+  "new_native_stages": 11,
+  "python_implementation_soundness": "UNPROVEN",
+  "seeded_vectors": 36,
+  "status": "CANDIDATE_NATIVE_PENDING",
+  "strong_normalization": "UNPROVEN",
+  "version": "0.9.0"
+}

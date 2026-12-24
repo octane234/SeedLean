@@ -1,0 +1,351 @@
+{
+  "fixtures": {
+    "add_comm": {
+      "baseline_report_bytes": 1777,
+      "canonical_report_bytes": 2263,
+      "certificate_bytes": 12796,
+      "fresh_process": {
+        "dependent_audit": {
+          "after": {
+            "peak_B": 18628608,
+            "resident_B": 18628608
+          },
+          "before": {
+            "peak_B": 17362944,
+            "resident_B": 17362944
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        },
+        "frozen_replay": {
+          "after": {
+            "peak_B": 18575360,
+            "resident_B": 18575360
+          },
+          "before": {
+            "peak_B": 17358848,
+            "resident_B": 17358848
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        }
+      },
+      "index_bytes": 200704,
+      "parent_bytes": 3157,
+      "refinement_work": 41336,
+      "rows": 1490,
+      "scope_counts": {
+        "application_substitution": 228,
+        "closed_declarations": 9,
+        "constant_prefix": 109,
+        "context_entries": 1821,
+        "delta_prefix": 10,
+        "typing_judgments": 568,
+        "untyped_non_judgment": 922,
+        "variable_lift": 100
+      },
+      "scope_work": 23873,
+      "stages": {
+        "dependent_audit": {
+          "median_ms": 155.37250999999998,
+          "median_peak_B": 361905.5,
+          "peak_trials_B": [
+            361906,
+            361905
+          ],
+          "time_trials_ms": [
+            167.45065,
+            143.29437
+          ]
+        },
+        "frozen_replay": {
+          "median_ms": 130.5522125,
+          "median_peak_B": 285212.0,
+          "peak_trials_B": [
+            285346,
+            285078
+          ],
+          "time_trials_ms": [
+            119.268973,
+            141.835452
+          ]
+        }
+      },
+      "syntactic_live_peak": 34,
+      "theorems": 7
+    },
+    "arithmetic": {
+      "baseline_report_bytes": 3707,
+      "canonical_report_bytes": 4196,
+      "certificate_bytes": 34313,
+      "fresh_process": {
+        "dependent_audit": {
+          "after": {
+            "peak_B": 18743296,
+            "resident_B": 18743296
+          },
+          "before": {
+            "peak_B": 17362944,
+            "resident_B": 17362944
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        },
+        "frozen_replay": {
+          "after": {
+            "peak_B": 18677760,
+            "resident_B": 18677760
+          },
+          "before": {
+            "peak_B": 17362944,
+            "resident_B": 17362944
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        }
+      },
+      "index_bytes": 475136,
+      "parent_bytes": 3157,
+      "refinement_work": 123537,
+      "rows": 4659,
+      "scope_counts": {
+        "application_substitution": 579,
+        "closed_declarations": 45,
+        "constant_prefix": 356,
+        "context_entries": 4104,
+        "delta_prefix": 62,
+        "typing_judgments": 1638,
+        "untyped_non_judgment": 3021,
+        "variable_lift": 256
+      },
+      "scope_work": 56325,
+      "stages": {
+        "dependent_audit": {
+          "median_ms": 408.5093665,
+          "median_peak_B": 434213.0,
+          "peak_trials_B": [
+            434077,
+            434349
+          ],
+          "time_trials_ms": [
+            429.948475,
+            387.070258
+          ]
+        },
+        "frozen_replay": {
+          "median_ms": 396.9521825,
+          "median_peak_B": 369618.0,
+          "peak_trials_B": [
+            369520,
+            369716
+          ],
+          "time_trials_ms": [
+            296.254613,
+            497.649752
+          ]
+        }
+      },
+      "syntactic_live_peak": 39,
+      "theorems": 31
+    },
+    "identity": {
+      "baseline_report_bytes": 1147,
+      "canonical_report_bytes": 1550,
+      "certificate_bytes": 805,
+      "fresh_process": {
+        "dependent_audit": {
+          "after": {
+            "peak_B": 18403328,
+            "resident_B": 18403328
+          },
+          "before": {
+            "peak_B": 17358848,
+            "resident_B": 17358848
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        },
+        "exact_fragment": {
+          "after": {
+            "peak_B": 17432576,
+            "resident_B": 17432576
+          },
+          "before": {
+            "peak_B": 17358848,
+            "resident_B": 17358848
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        },
+        "frozen_replay": {
+          "after": {
+            "peak_B": 18391040,
+            "resident_B": 18391040
+          },
+          "before": {
+            "peak_B": 17354752,
+            "resident_B": 17354752
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        }
+      },
+      "index_bytes": 36864,
+      "parent_bytes": 946,
+      "refinement_work": 61,
+      "rows": 11,
+      "scope_counts": {
+        "closed_declarations": 1,
+        "context_entries": 7,
+        "typing_judgments": 8,
+        "untyped_non_judgment": 3,
+        "variable_lift": 3
+      },
+      "scope_work": 68,
+      "stages": {
+        "dependent_audit": {
+          "median_ms": 4.3169725,
+          "median_peak_B": 145767.0,
+          "peak_trials_B": [
+            145791,
+            145743
+          ],
+          "time_trials_ms": [
+            4.318665,
+            4.31528
+          ]
+        },
+        "exact_fragment": {
+          "median_ms": 1.0577055,
+          "median_peak_B": 75267.0,
+          "peak_trials_B": [
+            75283,
+            75251
+          ],
+          "time_trials_ms": [
+            1.021491,
+            1.09392
+          ]
+        },
+        "frozen_replay": {
+          "median_ms": 3.695234,
+          "median_peak_B": 145887.0,
+          "peak_trials_B": [
+            145911,
+            145863
+          ],
+          "time_trials_ms": [
+            4.028597,
+            3.361871
+          ]
+        }
+      },
+      "syntactic_live_peak": 5,
+      "theorems": 1
+    },
+    "repeat_512": {
+      "baseline_report_bytes": 40927,
+      "canonical_report_bytes": 41347,
+      "certificate_bytes": 2033,
+      "fresh_process": {
+        "dependent_audit": {
+          "after": {
+            "peak_B": 18849792,
+            "resident_B": 18849792
+          },
+          "before": {
+            "peak_B": 17358848,
+            "resident_B": 17358848
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        },
+        "exact_fragment": {
+          "after": {
+            "peak_B": 17637376,
+            "resident_B": 17637376
+          },
+          "before": {
+            "peak_B": 17358848,
+            "resident_B": 17358848
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        },
+        "frozen_replay": {
+          "after": {
+            "peak_B": 18788352,
+            "resident_B": 18788352
+          },
+          "before": {
+            "peak_B": 17362944,
+            "resident_B": 17362944
+          },
+          "note": "process high water includes imports, input and allocator; not stage exclusive"
+        }
+      },
+      "index_bytes": 139264,
+      "parent_bytes": 6123,
+      "refinement_work": 31232,
+      "rows": 5632,
+      "scope_counts": {
+        "closed_declarations": 512,
+        "context_entries": 3584,
+        "typing_judgments": 4096,
+        "untyped_non_judgment": 1536,
+        "variable_lift": 1536
+      },
+      "scope_work": 34816,
+      "stages": {
+        "dependent_audit": {
+          "median_ms": 253.8967695,
+          "median_peak_B": 505688.0,
+          "peak_trials_B": [
+            505840,
+            505536
+          ],
+          "time_trials_ms": [
+            245.665049,
+            262.12849
+          ]
+        },
+        "exact_fragment": {
+          "median_ms": 33.1283315,
+          "median_peak_B": 285084.0,
+          "peak_trials_B": [
+            285084,
+            285084
+          ],
+          "time_trials_ms": [
+            31.747259,
+            34.509404
+          ]
+        },
+        "frozen_replay": {
+          "median_ms": 167.7106775,
+          "median_peak_B": 484901.0,
+          "peak_trials_B": [
+            484901,
+            484901
+          ],
+          "time_trials_ms": [
+            169.082872,
+            166.338483
+          ]
+        }
+      },
+      "syntactic_live_peak": 5,
+      "theorems": 512
+    }
+  },
+  "formal_source": {
+    "bytes": 156053,
+    "median_ms": 4.487678000000001,
+    "median_peak_B": 452635.0,
+    "peak_trials_B": [
+      452635,
+      452635
+    ],
+    "time_trials_ms": [
+      4.86028,
+      4.115076
+    ]
+  },
+  "method": "Separate untraced timing and tracemalloc trials including file reads, index planning and replay. Parent/trace file generation excluded. Tracemalloc excludes SQLite native allocations. Additional scope checker does not change certificate bytes. Exact fragment is a restricted alternative, not general replacement.",
+  "native_lean": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "repeats": 2,
+  "version": "0.8"
+}

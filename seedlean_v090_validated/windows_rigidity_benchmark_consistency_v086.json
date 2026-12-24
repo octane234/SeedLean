@@ -1,0 +1,47 @@
+{
+  "consistency": "ACCEPT",
+  "fixtures": {
+    "16": {
+      "compact_report_bytes": 595,
+      "deterministic": {
+        "common_bytes": 25,
+        "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+        "logical_work": 9383,
+        "pi_projection": "DUAL_ACCEPT",
+        "steps": 16,
+        "witness_sha256": "6d8466548cb9b8fbc1cf2e36473fe9af586dfe7106479cb995b6c2f5c2741b9c"
+      },
+      "full_report_bytes": 928,
+      "input_bytes": 706
+    },
+    "32": {
+      "compact_report_bytes": 596,
+      "deterministic": {
+        "common_bytes": 25,
+        "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+        "logical_work": 37175,
+        "pi_projection": "DUAL_ACCEPT",
+        "steps": 32,
+        "witness_sha256": "6bfb10820303d63816a5998febb1ed7adf233eefcb7293fc2e4ba9a4d9c9dce1"
+      },
+      "full_report_bytes": 977,
+      "input_bytes": 1282
+    },
+    "4": {
+      "compact_report_bytes": 593,
+      "deterministic": {
+        "common_bytes": 25,
+        "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+        "logical_work": 635,
+        "pi_projection": "DUAL_ACCEPT",
+        "steps": 4,
+        "witness_sha256": "1a9617e8d1232b4bfe9be94308596c5d0e59a647751e95142921c996de9d2129"
+      },
+      "full_report_bytes": 890,
+      "input_bytes": 274
+    }
+  },
+  "measurement_repeated_here": false,
+  "note": "Recomputed deterministic fields; reported times/allocations are not attested.",
+  "version": "0.8.6"
+}

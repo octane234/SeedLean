@@ -1,0 +1,20 @@
+{
+  "changed_source_stages": [
+    "SubjectCore"
+  ],
+  "diagnostic": "SubjectCore.lean:319:0: error: Unknown option pp.width",
+  "lift_hotfix_native": "REJECT_REPORTED_BY_USER",
+  "native_execution_repeated_here": false,
+  "new_option_tests": 5,
+  "original_python_regression_tests_historical": 924,
+  "plan_sha256": "ee6d75f1dbc075ae26bf3e3aa9ddb17e457384ef15d4b0f3fdbabae5754a40e5",
+  "previous_payloads_preserved": 623,
+  "proof_body_changes": 0,
+  "reported_no_sorryAx": true,
+  "rerun_tests": 23,
+  "revision": "subject-1-lift-hotfix-2-option-removal",
+  "status": "NATIVE_PENDING",
+  "theorem_statement_changes": 0,
+  "unchanged_fixture_stages": 8,
+  "version": "0.8.9"
+}

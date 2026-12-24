@@ -1,0 +1,131 @@
+{
+  "arithmetic": {
+    "four_verifies": "PASS",
+    "two_compiles": [
+      {
+        "certificate.sl": "bb1b41fbdfa06d035d0732d0cde1f53177ff1ba8195c5d970e9f4524ef739a16",
+        "certificate.sld": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+        "receipt.slp": "a1c4d4fb59a2e6fe2f29878d0f0d41b2ea3f8a9c7349e3a1456f9f3be5e20216"
+      },
+      {
+        "certificate.sl": "bb1b41fbdfa06d035d0732d0cde1f53177ff1ba8195c5d970e9f4524ef739a16",
+        "certificate.sld": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+        "receipt.slp": "a1c4d4fb59a2e6fe2f29878d0f0d41b2ea3f8a9c7349e3a1456f9f3be5e20216"
+      }
+    ]
+  },
+  "contracts": {
+    "alternatives": {
+      "alternatives": [
+        {
+          "dependencies": [
+            "FC",
+            "FH",
+            "alternate"
+          ],
+          "evidence_sha256": "e6f039db4e1e37cda4e30ae745d61197b0f323d31bcc2a5aef4aa40c6ef6949a",
+          "name": "alternate",
+          "status": "CHECKED"
+        },
+        {
+          "name": "back",
+          "status": "INCOMPATIBLE"
+        },
+        {
+          "name": "dependent_alt",
+          "status": "DEPENDS_ON_TARGET"
+        }
+      ],
+      "external_meaning": "UNVERIFIED",
+      "target": "formal_step",
+      "target_statement_sha256": "91b260752ce7098c600cb1827de13ff9242abca10fb0b483fd4c15c1149961a4"
+    },
+    "repair": {
+      "feasible": true,
+      "minimal_repairs": [
+        [
+          "B",
+          "D"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "model": "SUPPLIED_CONFLICT_FAMILY_ONLY",
+      "residual_edges": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "surviving_portfolio": [
+        "A"
+      ]
+    },
+    "transport": {
+      "composed_proof": "(lam _b0 IH (back (formal_step (fwd _b0))))",
+      "composed_type": "(Pi _b0 IH IC)",
+      "contract": {
+        "backward": "back",
+        "formal": "formal_step",
+        "formal_c": "FC",
+        "formal_h": "FH",
+        "forward": "fwd",
+        "intended_c": "IC",
+        "intended_h": "IH"
+      },
+      "contract_sha256": "ba85973fe8937d6c69ea726b5cf6971b4a7b09bda456c416de112f8c6f594539",
+      "dependencies": [
+        "FC",
+        "FH",
+        "IC",
+        "IH",
+        "back",
+        "formal_step",
+        "fwd"
+      ],
+      "dependency_sha256": "acaf9aeb0d290fd14c01881df4542b854cbc147ed52a52e6e2fd4a865596ba5c",
+      "external_intended_meaning": "UNVERIFIED",
+      "status": "FORMAL_TRANSPORT_CHECKED"
+    }
+  },
+  "scope": {
+    "ambiguity": "REJECT: multiple assumption witnesses; use exact",
+    "reelaborated": 1,
+    "reuse": 2,
+    "stale": "STALE: source, scope, profile or resource contract changed; re-elaborate",
+    "two_audited_repairs": [
+      {
+        "certificate.sl": "6fd64623675fae22429694c148a60dc8eb1c3fc3d239619df020e41e282a7421",
+        "certificate.sld": "59b936f4c71bcc438af19707c68a5eb3781156dad2e26f6cb67f734dab9f0fff",
+        "receipt.slp": "85f810e91f846b59dfc27e164b980a25d74955fb3ae35af6bad597ae17402525",
+        "revision.json": "4a4df437b116ec604544566ab5910d5ab462aa43c7bb5f5e20deb6697ed07d72"
+      },
+      {
+        "certificate.sl": "6fd64623675fae22429694c148a60dc8eb1c3fc3d239619df020e41e282a7421",
+        "certificate.sld": "59b936f4c71bcc438af19707c68a5eb3781156dad2e26f6cb67f734dab9f0fff",
+        "receipt.slp": "85f810e91f846b59dfc27e164b980a25d74955fb3ae35af6bad597ae17402525",
+        "revision.json": "4a4df437b116ec604544566ab5910d5ab462aa43c7bb5f5e20deb6697ed07d72"
+      }
+    ]
+  },
+  "semantic_demo": {
+    "four_verifies": "PASS",
+    "two_compiles": [
+      {
+        "certificate.sl": "76bf97423491e5d29a9ce718cc8a0873bc3ebd67334a152bdb97f71908be6629",
+        "certificate.sld": "e0d1c70d4149bf1bed10c962e88cc9e05913f7ce76e148d1c21f690805b3916f",
+        "receipt.slp": "83ea91d181499551f6212556cc5f387ba515b4386d48c5fc8971638df73b0dfd"
+      },
+      {
+        "certificate.sl": "76bf97423491e5d29a9ce718cc8a0873bc3ebd67334a152bdb97f71908be6629",
+        "certificate.sld": "e0d1c70d4149bf1bed10c962e88cc9e05913f7ce76e148d1c21f690805b3916f",
+        "receipt.slp": "83ea91d181499551f6212556cc5f387ba515b4386d48c5fc8971638df73b0dfd"
+      }
+    ]
+  }
+}

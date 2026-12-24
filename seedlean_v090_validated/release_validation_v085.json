@@ -1,0 +1,32 @@
+{
+  "all_fingerprints_match": true,
+  "controls": {
+    "converted_claim": 1,
+    "independent_named": 51,
+    "negative": 16,
+    "positive": 109
+  },
+  "exact_abstentions": 29,
+  "exact_supported": 2,
+  "external_meaning": "UNVERIFIED",
+  "fingerprints_replayed": 31,
+  "general_raw_subject_reduction": "UNPROVEN",
+  "local_benchmark_consistency": "ACCEPT",
+  "native_execution_repeated_here": false,
+  "native_inversion_specification": "UNVERIFIED",
+  "new_formal_examples": 120,
+  "new_theorem_candidates": 27,
+  "pi_injectivity": "UNPROVEN",
+  "predecessor_files_byte_identical": 387,
+  "prior_formal_audits": 175,
+  "prior_formal_examples": 1606,
+  "proposed_total_audits": 202,
+  "proposed_total_examples": 1726,
+  "python_implementation_soundness": "UNPROVEN",
+  "regression_result": "OK",
+  "regression_tests": 809,
+  "release_state": "CANDIDATE_NATIVE_PENDING",
+  "replay_matches_frozen_bytes": true,
+  "typing_regularity": "NATIVE_PENDING",
+  "version": "0.8.5"
+}

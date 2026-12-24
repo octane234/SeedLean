@@ -1,0 +1,59 @@
+{
+  "all_31_fingerprints_match": true,
+  "all_tests_passed": true,
+  "audit": {
+    "counts": {
+      "baseline_examples": 1726,
+      "baseline_theorems": 202,
+      "new_examples": 106,
+      "new_theorem_candidates": 37
+    },
+    "external_meaning": "UNVERIFIED",
+    "general_raw_subject_reduction": "UNPROVEN",
+    "historical_v085_receipt_sha256": "dac079b014e54e65bbee69e6dff618f069d4aec72764fb7a17f0f0784d55e333",
+    "join_pi_injectivity": "NATIVE_PENDING",
+    "native_rigidity_specification": "UNVERIFIED",
+    "pi_injectivity": "UNPROVEN",
+    "python_implementation_soundness": "UNPROVEN",
+    "raw_confluence": "UNPROVEN",
+    "source_bytes": 1060244,
+    "source_sha256": "85736836b414fabb50ad70910560f80df8b994b6e71a30a0c8c1d1a29050c65c",
+    "stage_count": 51,
+    "typing_uniqueness": "NATIVE_PENDING_CONDITIONAL",
+    "version": "0.8.6"
+  },
+  "baseline_archive_sha256": "2e5f3cc92fc2cff47ff6c4f6cbf3328ff6d816b8bc2735b19bba892b309ecdd8",
+  "baseline_files_preserved": 447,
+  "benchmark": {
+    "scales": {
+      "16": {
+        "compact_median_peak_B": 27086,
+        "compact_report_bytes": 595,
+        "full_median_peak_B": 27338,
+        "full_report_bytes": 928
+      },
+      "32": {
+        "compact_median_peak_B": 48411,
+        "compact_report_bytes": 596,
+        "full_median_peak_B": 48353,
+        "full_report_bytes": 977
+      },
+      "4": {
+        "compact_median_peak_B": 9937,
+        "compact_report_bytes": 593,
+        "full_median_peak_B": 9993,
+        "full_report_bytes": 890
+      }
+    }
+  },
+  "exact_abstentions": 29,
+  "exact_supported_closures": 2,
+  "historical_formal_audits": 202,
+  "historical_formal_examples": 1726,
+  "native_execution_repeated_here": false,
+  "new_beta_witnesses": 56,
+  "new_python_tests": 22,
+  "python_tests": 848,
+  "status": "CANDIDATE_NATIVE_PENDING",
+  "version": "0.8.6"
+}

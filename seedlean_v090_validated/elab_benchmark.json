@@ -1,0 +1,124 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing_repeats": 1,
+  "memory_repeats": 1,
+  "process_repeats": 0,
+  "method": "compile includes source read, parse, typed elaboration, kernel admission, binary recheck, text and receipt serialization; returns core/DAG/receipt in memory; replay re-elaborates and compares prebuilt inputs; DAG/disk verify only includes fingerprint reporting and returns summary; process high water includes interpreter/imports; traced memory omits native allocations; stages and return objects differ, not additive",
+  "fixtures": {
+    "semantic_demo": {
+      "declarations": 9,
+      "theorems": 5,
+      "surface_bytes": 585,
+      "canonical_core_bytes": 1001,
+      "dag_bytes": 385,
+      "receipt_bytes": 7716,
+      "kernel_work": 736,
+      "elaboration_work": 860,
+      "dag_sha256": "e0d1c70d4149bf1bed10c962e88cc9e05913f7ce76e148d1c21f690805b3916f",
+      "measurements": {
+        "compile": {
+          "median_ms": 2.604,
+          "median_traced_peak_B": 78158,
+          "median_traced_retained_B": 49496
+        },
+        "replay_prebuilt": {
+          "median_ms": 2.918,
+          "median_traced_peak_B": 78140,
+          "median_traced_retained_B": 48692
+        },
+        "dag_verify": {
+          "median_ms": 0.837,
+          "median_traced_peak_B": 24738,
+          "median_traced_retained_B": 11736
+        },
+        "disk_verify": {
+          "median_ms": 3.888,
+          "median_traced_peak_B": 49268,
+          "median_traced_retained_B": 11208
+        }
+      },
+      "process_trials": {
+        "compile": [],
+        "dag": [],
+        "disk": []
+      }
+    },
+    "arithmetic": {
+      "declarations": 45,
+      "theorems": 31,
+      "surface_bytes": 10690,
+      "canonical_core_bytes": 8622,
+      "dag_bytes": 3157,
+      "receipt_bytes": 38751,
+      "kernel_work": 21596,
+      "elaboration_work": 105652,
+      "dag_sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+      "measurements": {
+        "compile": {
+          "median_ms": 52.313,
+          "median_traced_peak_B": 794889,
+          "median_traced_retained_B": 290368
+        },
+        "replay_prebuilt": {
+          "median_ms": 52.889,
+          "median_traced_peak_B": 784814,
+          "median_traced_retained_B": 278771
+        },
+        "dag_verify": {
+          "median_ms": 8.665,
+          "median_traced_peak_B": 242616,
+          "median_traced_retained_B": 84657
+        },
+        "disk_verify": {
+          "median_ms": 35.355,
+          "median_traced_peak_B": 108668,
+          "median_traced_retained_B": 41937
+        }
+      },
+      "process_trials": {
+        "compile": [],
+        "dag": [],
+        "disk": []
+      }
+    },
+    "repeat_128": {
+      "declarations": 128,
+      "theorems": 128,
+      "surface_bytes": 6656,
+      "canonical_core_bytes": 10368,
+      "dag_bytes": 1369,
+      "receipt_bytes": 71273,
+      "kernel_work": 4096,
+      "elaboration_work": 2048,
+      "dag_sha256": "a63ca985721c28c69ae08ad43f4fac4d57fc5aac73a69233184c114c7e1ef306",
+      "measurements": {
+        "compile": {
+          "median_ms": 15.33,
+          "median_traced_peak_B": 612805,
+          "median_traced_retained_B": 379408
+        },
+        "replay_prebuilt": {
+          "median_ms": 17.803,
+          "median_traced_peak_B": 606764,
+          "median_traced_retained_B": 367853
+        },
+        "dag_verify": {
+          "median_ms": 3.007,
+          "median_traced_peak_B": 56888,
+          "median_traced_retained_B": 37584
+        },
+        "disk_verify": {
+          "median_ms": 49.618,
+          "median_traced_peak_B": 74331,
+          "median_traced_retained_B": 31992
+        }
+      },
+      "process_trials": {
+        "compile": [],
+        "dag": [],
+        "disk": []
+      }
+    }
+  }
+}

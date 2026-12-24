@@ -1,0 +1,24 @@
+{
+  "audited_declarations": 45,
+  "date": "2026-12-08",
+  "dictionary_nodes": 557,
+  "elapsed_s": 9.500456100000065,
+  "evidence_type": "user_supplied_screenshots_of_v061_native_receipt",
+  "expanded_nodes": 1652,
+  "external_meaning": "UNVERIFIED",
+  "full_scope": true,
+  "layout": "shared",
+  "lean_version": "4.36.0",
+  "logical_work": 21596,
+  "native_kernel": "ACCEPT",
+  "native_source_sha256": "579d1ed04b604d3436c9ec5caf5db3754c5d02f6698f6b34db249aecb73f109d",
+  "note": "Screenshot-derived attestation, not a native receipt or proof of v0.7.",
+  "oracle_units": 27235,
+  "parent_sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+  "screenshot_sha256": [
+    "a29c98ee6d4ddfad68be3bf0c4805d2dc57a5514e73d131c5f7f21dd1ec9b29e",
+    "3deeb16fe336ad7242b145f0cb3d9cdd3a9f6e98cc7caef6985f2c5bc5445e96"
+  ],
+  "theorems": 31,
+  "v07_formal_specification": "UNVERIFIED"
+}

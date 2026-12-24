@@ -1,0 +1,155 @@
+{
+  "external_meaning": "UNVERIFIED",
+  "local_benchmark": {
+    "consistency": "ACCEPT",
+    "fixtures": {
+      "16": {
+        "compact_report_bytes": 595,
+        "deterministic": {
+          "common_bytes": 25,
+          "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+          "logical_work": 9383,
+          "pi_projection": "DUAL_ACCEPT",
+          "steps": 16,
+          "witness_sha256": "6d8466548cb9b8fbc1cf2e36473fe9af586dfe7106479cb995b6c2f5c2741b9c"
+        },
+        "full_report_bytes": 928,
+        "input_bytes": 706
+      },
+      "32": {
+        "compact_report_bytes": 596,
+        "deterministic": {
+          "common_bytes": 25,
+          "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+          "logical_work": 37175,
+          "pi_projection": "DUAL_ACCEPT",
+          "steps": 32,
+          "witness_sha256": "6bfb10820303d63816a5998febb1ed7adf233eefcb7293fc2e4ba9a4d9c9dce1"
+        },
+        "full_report_bytes": 977,
+        "input_bytes": 1282
+      },
+      "4": {
+        "compact_report_bytes": 593,
+        "deterministic": {
+          "common_bytes": 25,
+          "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+          "logical_work": 635,
+          "pi_projection": "DUAL_ACCEPT",
+          "steps": 4,
+          "witness_sha256": "1a9617e8d1232b4bfe9be94308596c5d0e59a647751e95142921c996de9d2129"
+        },
+        "full_report_bytes": 890,
+        "input_bytes": 274
+      }
+    },
+    "measurement_repeated_here": false,
+    "note": "Recomputed deterministic fields; reported times/allocations are not attested.",
+    "version": "0.8.6"
+  },
+  "native_evidence": {
+    "axiom_free_theorems": 30,
+    "completed_stages": 51,
+    "core_olean_sha256_reported": "e3b7ae4af2f4140cdcb8d47200efcbb4d0cd5ae7be7e345dacdc1ae65532b397",
+    "counts": {
+      "baseline_examples": 1726,
+      "baseline_theorems": 202,
+      "new_examples": 106,
+      "new_theorem_candidates": 37
+    },
+    "external_meaning": "UNVERIFIED",
+    "general_raw_subject_reduction": "UNPROVEN",
+    "historical_native_rigidity_specification": "ACCEPT",
+    "join_pi_injectivity": "ACCEPT_FOR_COMMON_REDUCT_WITNESSES",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_execution_repeated_here": false,
+    "native_measurements_repeated_here": false,
+    "new_axiom_free_names": [
+      "SeedLeanFormal.Rigidity086.conversion_iff_join_if_confluent",
+      "SeedLeanFormal.Rigidity086.conversion_join_if_confluent",
+      "SeedLeanFormal.Rigidity086.join_app",
+      "SeedLeanFormal.Rigidity086.join_conv",
+      "SeedLeanFormal.Rigidity086.join_lam",
+      "SeedLeanFormal.Rigidity086.join_normal_eq",
+      "SeedLeanFormal.Rigidity086.join_pi",
+      "SeedLeanFormal.Rigidity086.join_refl",
+      "SeedLeanFormal.Rigidity086.join_symm",
+      "SeedLeanFormal.Rigidity086.join_trans_if_confluent",
+      "SeedLeanFormal.Rigidity086.raw_step_join",
+      "SeedLeanFormal.Rigidity086.reduces_app_arg",
+      "SeedLeanFormal.Rigidity086.reduces_app_fun",
+      "SeedLeanFormal.Rigidity086.reduces_conv",
+      "SeedLeanFormal.Rigidity086.reduces_join",
+      "SeedLeanFormal.Rigidity086.reduces_lam_body",
+      "SeedLeanFormal.Rigidity086.reduces_lam_domain",
+      "SeedLeanFormal.Rigidity086.reduces_normal_identity",
+      "SeedLeanFormal.Rigidity086.reduces_pi_body",
+      "SeedLeanFormal.Rigidity086.reduces_pi_domain"
+    ],
+    "new_axiom_free_theorems": 20,
+    "pi_injectivity": "UNPROVEN",
+    "python_implementation_soundness": "UNPROVEN",
+    "raw_confluence": "UNPROVEN",
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "17dcfcc5fd2676eafb2e32ca50dc606a8a22f0e5d8bcfdcdb79e64af27c95896",
+    "sorryAx_dependent_theorems": 0,
+    "source_bytes": 1060244,
+    "source_sha256": "85736836b414fabb50ad70910560f80df8b994b6e71a30a0c8c1d1a29050c65c",
+    "successful_stage_elapsed_s_reported": 438.60299609974027,
+    "total_axiom_audits": 239,
+    "total_formal_examples": 1832,
+    "typing_uniqueness": "CONDITIONAL_ON_RIGIDITY"
+  },
+  "native_execution_repeated_here": false,
+  "python_implementation_soundness": "UNPROVEN",
+  "version": "0.8.6",
+  "windows_benchmark": {
+    "consistency": "ACCEPT",
+    "fixtures": {
+      "16": {
+        "compact_report_bytes": 595,
+        "deterministic": {
+          "common_bytes": 25,
+          "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+          "logical_work": 9383,
+          "pi_projection": "DUAL_ACCEPT",
+          "steps": 16,
+          "witness_sha256": "6d8466548cb9b8fbc1cf2e36473fe9af586dfe7106479cb995b6c2f5c2741b9c"
+        },
+        "full_report_bytes": 928,
+        "input_bytes": 706
+      },
+      "32": {
+        "compact_report_bytes": 596,
+        "deterministic": {
+          "common_bytes": 25,
+          "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+          "logical_work": 37175,
+          "pi_projection": "DUAL_ACCEPT",
+          "steps": 32,
+          "witness_sha256": "6bfb10820303d63816a5998febb1ed7adf233eefcb7293fc2e4ba9a4d9c9dce1"
+        },
+        "full_report_bytes": 977,
+        "input_bytes": 1282
+      },
+      "4": {
+        "compact_report_bytes": 593,
+        "deterministic": {
+          "common_bytes": 25,
+          "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+          "logical_work": 635,
+          "pi_projection": "DUAL_ACCEPT",
+          "steps": 4,
+          "witness_sha256": "1a9617e8d1232b4bfe9be94308596c5d0e59a647751e95142921c996de9d2129"
+        },
+        "full_report_bytes": 890,
+        "input_bytes": 274
+      }
+    },
+    "measurement_repeated_here": false,
+    "note": "Recomputed deterministic fields; reported times/allocations are not attested.",
+    "version": "0.8.6"
+  },
+  "windows_benchmark_status": "ACCEPT_DETERMINISTIC_CONSISTENCY"
+}

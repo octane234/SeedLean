@@ -1,0 +1,19 @@
+test_bad_grammar (test_canonical090.Arithmetic.test_bad_grammar) ... ok
+test_deep_and_large (test_canonical090.Arithmetic.test_deep_and_large) ... ok
+test_duplicate_json (test_canonical090.Arithmetic.test_duplicate_json) ... ok
+test_equal_distinct (test_canonical090.Arithmetic.test_equal_distinct) ... ok
+test_extra_fields (test_canonical090.Arithmetic.test_extra_fields) ... ok
+test_seeds (test_canonical090.Arithmetic.test_seeds) ... ok
+test_trace_reject (test_canonical090.Arithmetic.test_trace_reject) ... ok
+test_wrong_version (test_canonical090.Arithmetic.test_wrong_version) ... ok
+test_zero_and_nested (test_canonical090.Arithmetic.test_zero_and_nested) ... ok
+test_diagnostic_and_sorry (test_canonical090.Audit.test_diagnostic_and_sorry) ... ok
+test_frozen_counts (test_canonical090.Audit.test_frozen_counts) ... ok
+test_marker_only (test_canonical090.Audit.test_marker_only) ... ok
+test_mutations (test_canonical090.Audit.test_mutations) ... ok
+test_parser_positive (test_canonical090.Audit.test_parser_positive) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.126s
+
+OK

@@ -1,0 +1,139 @@
+﻿{
+  "fixtures": {
+    "16": {
+      "compact": {
+        "median_ms": 5.7193,
+        "median_peak_B": 35415,
+        "peak_trials_B": [
+          35493,
+          35303,
+          35415
+        ],
+        "time_trials_ms": [
+          5.7193,
+          5.6179,
+          5.8005
+        ]
+      },
+      "compact_report_bytes": 641,
+      "deterministic": {
+        "claimed_type_sort": 1,
+        "head_type_sort": 1,
+        "kernel_work": 283,
+        "logical_work": 1706,
+        "oracle_work": 2099,
+        "premises": 2,
+        "type_pair_bytes": 601,
+        "type_pair_sha256": "1a1dc6bee317314eed8516901cafbc3c80a40c7c45092ace44496bd006a311fb"
+      },
+      "full": {
+        "median_ms": 5.0849,
+        "median_peak_B": 35583,
+        "peak_trials_B": [
+          35823,
+          35583,
+          35451
+        ],
+        "time_trials_ms": [
+          5.0849,
+          5.0731,
+          5.4293
+        ]
+      },
+      "full_report_bytes": 1268,
+      "input_bytes": 651
+    },
+    "4": {
+      "compact": {
+        "median_ms": 1.1271,
+        "median_peak_B": 14399,
+        "peak_trials_B": [
+          14503,
+          14399,
+          14091
+        ],
+        "time_trials_ms": [
+          1.1552,
+          1.1157,
+          1.1271
+        ]
+      },
+      "compact_report_bytes": 638,
+      "deterministic": {
+        "claimed_type_sort": 1,
+        "head_type_sort": 1,
+        "kernel_work": 79,
+        "logical_work": 302,
+        "oracle_work": 251,
+        "premises": 2,
+        "type_pair_bytes": 169,
+        "type_pair_sha256": "cc9ea1c418f6896f3f3825a6681317904f4aac596c106377f6e94e7ff3207fa9"
+      },
+      "full": {
+        "median_ms": 1.245,
+        "median_peak_B": 14735,
+        "peak_trials_B": [
+          14831,
+          14735,
+          14599
+        ],
+        "time_trials_ms": [
+          1.245,
+          1.2564,
+          1.1191
+        ]
+      },
+      "full_report_bytes": 833,
+      "input_bytes": 219
+    },
+    "40": {
+      "compact": {
+        "median_ms": 21.8207,
+        "median_peak_B": 68167,
+        "peak_trials_B": [
+          68115,
+          68327,
+          68167
+        ],
+        "time_trials_ms": [
+          21.4131,
+          21.886,
+          21.8207
+        ]
+      },
+      "compact_report_bytes": 643,
+      "deterministic": {
+        "claimed_type_sort": 1,
+        "head_type_sort": 1,
+        "kernel_work": 691,
+        "logical_work": 7106,
+        "oracle_work": 10979,
+        "premises": 2,
+        "type_pair_bytes": 1465,
+        "type_pair_sha256": "c3e068e9c157b9337ba6ca58f1e7fecf3cf9258c229e018485a90369e6ec05da"
+      },
+      "full": {
+        "median_ms": 21.4487,
+        "median_peak_B": 68277,
+        "peak_trials_B": [
+          68277,
+          68167,
+          68277
+        ],
+        "time_trials_ms": [
+          21.2576,
+          21.4532,
+          21.4487
+        ]
+      },
+      "full_report_bytes": 2134,
+      "input_bytes": 1515
+    }
+  },
+  "method": "Separate untraced timing and tracemalloc trials; prebuilt inputs excluded. Verification includes exact and independent semantic checks. Compact removes output type trees only; not proof compression, not an RSS bound. Actual JSON byte sizes measured by canonical serialization.",
+  "native": "UNMEASURED",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.3",
+  "repeats": 3,
+  "version": "0.8.5"
+}

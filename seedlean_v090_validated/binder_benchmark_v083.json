@@ -1,0 +1,404 @@
+{
+  "method": "Separate untraced timing and tracemalloc trials. Prebuilt inputs excluded. Iterated path validates every intermediate vector; direct path validates input and final vector and paired lift replay. Equal final expanded output via named oracle. Syntax stages do not check typing. Typed stages independently check base and extended contexts and endpoints, hash and serialize. RSS is process high-water including interpreter and input, not stage-specific, no hard memory guarantee.",
+  "native": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "repeats": 3,
+  "syntax_fixtures": {
+    "depth_1": {
+      "depth": 1,
+      "deterministic": {
+        "direct": {
+          "image_table_bytes": 4496,
+          "image_table_sha256": "7bcde34abb7bad43689eb804eea096270bc3d37b01b32fc988a4f8752a72646a",
+          "logical_work": 1570
+        },
+        "iterated": {
+          "image_table_bytes": 4496,
+          "image_table_sha256": "7bcde34abb7bad43689eb804eea096270bc3d37b01b32fc988a4f8752a72646a",
+          "logical_work": 1569
+        }
+      },
+      "fresh_process": {
+        "direct": {
+          "after": {
+            "peak_B": 17092608,
+            "resident_B": 17092608
+          },
+          "before_stage": {
+            "peak_B": 17080320,
+            "resident_B": 17080320
+          },
+          "startup": {
+            "peak_B": 17080320,
+            "resident_B": 17080320
+          }
+        },
+        "iterated": {
+          "after": {
+            "peak_B": 17088512,
+            "resident_B": 17088512
+          },
+          "before_stage": {
+            "peak_B": 17076224,
+            "resident_B": 17076224
+          },
+          "startup": {
+            "peak_B": 17072128,
+            "resident_B": 17072128
+          }
+        }
+      },
+      "input_bytes": 4489,
+      "source_entries": 8,
+      "stages": {
+        "direct": {
+          "median_ms": 0.593644,
+          "median_peak_B": 14990,
+          "peak_trials_B": [
+            15014,
+            14990,
+            14974
+          ],
+          "time_trials_ms": [
+            0.586884,
+            0.593644,
+            0.653395
+          ]
+        },
+        "iterated": {
+          "median_ms": 0.611892,
+          "median_peak_B": 14990,
+          "peak_trials_B": [
+            15006,
+            14990,
+            14974
+          ],
+          "time_trials_ms": [
+            0.800636,
+            0.611892,
+            0.593425
+          ]
+        }
+      },
+      "target_entries": 1
+    },
+    "depth_24": {
+      "depth": 24,
+      "deterministic": {
+        "direct": {
+          "image_table_bytes": 4702,
+          "image_table_sha256": "2b0463d981151288fbf36d465fe7e3161ae5089f464966011904de0b8253acc8",
+          "logical_work": 1616
+        },
+        "iterated": {
+          "image_table_bytes": 4702,
+          "image_table_sha256": "2b0463d981151288fbf36d465fe7e3161ae5089f464966011904de0b8253acc8",
+          "logical_work": 38760
+        }
+      },
+      "fresh_process": {
+        "direct": {
+          "after": {
+            "peak_B": 17096704,
+            "resident_B": 17096704
+          },
+          "before_stage": {
+            "peak_B": 17084416,
+            "resident_B": 17084416
+          },
+          "startup": {
+            "peak_B": 17080320,
+            "resident_B": 17080320
+          }
+        },
+        "iterated": {
+          "after": {
+            "peak_B": 17113088,
+            "resident_B": 17113088
+          },
+          "before_stage": {
+            "peak_B": 17080320,
+            "resident_B": 17080320
+          },
+          "startup": {
+            "peak_B": 17076224,
+            "resident_B": 17076224
+          }
+        }
+      },
+      "input_bytes": 4490,
+      "source_entries": 8,
+      "stages": {
+        "direct": {
+          "median_ms": 0.695879,
+          "median_peak_B": 16318,
+          "peak_trials_B": [
+            16318,
+            16318,
+            16318
+          ],
+          "time_trials_ms": [
+            0.695879,
+            0.605963,
+            0.708237
+          ]
+        },
+        "iterated": {
+          "median_ms": 16.599457,
+          "median_peak_B": 34070,
+          "peak_trials_B": [
+            34070,
+            34070,
+            34070
+          ],
+          "time_trials_ms": [
+            18.26691,
+            16.196209,
+            16.599457
+          ]
+        }
+      },
+      "target_entries": 1
+    },
+    "depth_8": {
+      "depth": 8,
+      "deterministic": {
+        "direct": {
+          "image_table_bytes": 4552,
+          "image_table_sha256": "ccb41c741c1e766dae9bac167114bebbee65a3ec7b484a67dbc7463c3e89e1cf",
+          "logical_work": 1584
+        },
+        "iterated": {
+          "image_table_bytes": 4552,
+          "image_table_sha256": "ccb41c741c1e766dae9bac167114bebbee65a3ec7b484a67dbc7463c3e89e1cf",
+          "logical_work": 12664
+        }
+      },
+      "fresh_process": {
+        "direct": {
+          "after": {
+            "peak_B": 17092608,
+            "resident_B": 17092608
+          },
+          "before_stage": {
+            "peak_B": 17080320,
+            "resident_B": 17080320
+          },
+          "startup": {
+            "peak_B": 17076224,
+            "resident_B": 17076224
+          }
+        },
+        "iterated": {
+          "after": {
+            "peak_B": 17108992,
+            "resident_B": 17108992
+          },
+          "before_stage": {
+            "peak_B": 17084416,
+            "resident_B": 17084416
+          },
+          "startup": {
+            "peak_B": 17080320,
+            "resident_B": 17080320
+          }
+        }
+      },
+      "input_bytes": 4489,
+      "source_entries": 8,
+      "stages": {
+        "direct": {
+          "median_ms": 0.594265,
+          "median_peak_B": 15398,
+          "peak_trials_B": [
+            15398,
+            15398,
+            15398
+          ],
+          "time_trials_ms": [
+            0.735038,
+            0.594265,
+            0.569529
+          ]
+        },
+        "iterated": {
+          "median_ms": 5.505116,
+          "median_peak_B": 30022,
+          "peak_trials_B": [
+            30022,
+            30022,
+            30022
+          ],
+          "time_trials_ms": [
+            5.505116,
+            6.089698,
+            5.325456
+          ]
+        }
+      },
+      "target_entries": 1
+    },
+    "empty_24": {
+      "depth": 24,
+      "deterministic": {
+        "direct": {
+          "image_table_bytes": 214,
+          "image_table_sha256": "c575dea373f2e62045ac364ea4a313e324fa423df9e9c66909d582537e5bd6fb",
+          "logical_work": 48
+        },
+        "iterated": {
+          "image_table_bytes": 214,
+          "image_table_sha256": "c575dea373f2e62045ac364ea4a313e324fa423df9e9c66909d582537e5bd6fb",
+          "logical_work": 1128
+        }
+      },
+      "fresh_process": {
+        "direct": {
+          "after": {
+            "peak_B": 17084416,
+            "resident_B": 17084416
+          },
+          "before_stage": {
+            "peak_B": 17084416,
+            "resident_B": 17084416
+          },
+          "startup": {
+            "peak_B": 17080320,
+            "resident_B": 17080320
+          }
+        },
+        "iterated": {
+          "after": {
+            "peak_B": 17084416,
+            "resident_B": 17084416
+          },
+          "before_stage": {
+            "peak_B": 17080320,
+            "resident_B": 17080320
+          },
+          "startup": {
+            "peak_B": 17072128,
+            "resident_B": 17072128
+          }
+        }
+      },
+      "input_bytes": 11,
+      "source_entries": 0,
+      "stages": {
+        "direct": {
+          "median_ms": 0.02656,
+          "median_peak_B": 2368,
+          "peak_trials_B": [
+            2368,
+            2368,
+            2368
+          ],
+          "time_trials_ms": [
+            0.026409,
+            0.028663,
+            0.02656
+          ]
+        },
+        "iterated": {
+          "median_ms": 0.507114,
+          "median_peak_B": 8480,
+          "peak_trials_B": [
+            8480,
+            8480,
+            8480
+          ],
+          "time_trials_ms": [
+            0.507114,
+            0.498261,
+            0.561696
+          ]
+        }
+      },
+      "target_entries": 1
+    }
+  },
+  "typed_fixtures": {
+    "typed_64": {
+      "compact_report_bytes": 770,
+      "full_report_bytes": 22901,
+      "input_bytes": 4468,
+      "kernel_work": 6525,
+      "logical_work": 26841,
+      "oracle_work": 41724,
+      "result_bytes": 21717,
+      "result_sha256": "3e8a3aa021df5fdd8ec8b381c8444cfc41ca4095fe09c871537837a3970c0080",
+      "stages": {
+        "compact": {
+          "median_ms": 25.997621,
+          "median_peak_B": 87921,
+          "peak_trials_B": [
+            87969,
+            87921,
+            87905
+          ],
+          "time_trials_ms": [
+            25.997621,
+            26.599828,
+            23.659868
+          ]
+        },
+        "full": {
+          "median_ms": 26.334008,
+          "median_peak_B": 120565,
+          "peak_trials_B": [
+            120518,
+            120565,
+            120565
+          ],
+          "time_trials_ms": [
+            24.27807,
+            28.962174,
+            26.334008
+          ]
+        }
+      }
+    },
+    "typed_8": {
+      "compact_report_bytes": 766,
+      "full_report_bytes": 2615,
+      "input_bytes": 746,
+      "kernel_work": 625,
+      "logical_work": 2623,
+      "oracle_work": 1986,
+      "result_bytes": 1573,
+      "result_sha256": "193e23c05e60e030864f0863f02fdd410811f0d8a8e535f5c0f3ab65715ce4bb",
+      "stages": {
+        "compact": {
+          "median_ms": 2.235409,
+          "median_peak_B": 31122,
+          "peak_trials_B": [
+            31186,
+            31122,
+            31058
+          ],
+          "time_trials_ms": [
+            2.235409,
+            2.617264,
+            2.037691
+          ]
+        },
+        "full": {
+          "median_ms": 2.225374,
+          "median_peak_B": 34021,
+          "peak_trials_B": [
+            34021,
+            34021,
+            34021
+          ],
+          "time_trials_ms": [
+            2.225374,
+            2.056098,
+            2.284803
+          ]
+        }
+      }
+    }
+  },
+  "version": "0.8.3"
+}

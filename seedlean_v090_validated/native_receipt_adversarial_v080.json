@@ -1,0 +1,65 @@
+{
+  "tests": [
+    {
+      "control": "source hash",
+      "result": "REJECT",
+      "reason": "receipt source identity"
+    },
+    {
+      "control": "source byte changed",
+      "result": "REJECT",
+      "reason": "corrected source identity"
+    },
+    {
+      "control": "unproven overclaim",
+      "result": "REJECT",
+      "reason": "status contract"
+    },
+    {
+      "control": "missing theorem",
+      "result": "REJECT",
+      "reason": "ordered theorem identity"
+    },
+    {
+      "control": "example count",
+      "result": "REJECT",
+      "reason": "dependent example count"
+    },
+    {
+      "control": "wrong Lean",
+      "result": "REJECT",
+      "reason": "version binding"
+    },
+    {
+      "control": "hash mismatch",
+      "result": "REJECT",
+      "reason": "transcript hash"
+    },
+    {
+      "control": "axiom map mismatch",
+      "result": "REJECT",
+      "reason": "axiom map mismatch"
+    },
+    {
+      "control": "invalid time",
+      "result": "REJECT",
+      "reason": "elapsed time contract"
+    },
+    {
+      "control": "missing marker",
+      "result": "REJECT",
+      "reason": "missing, repeated, unexpected or misordered audit records"
+    },
+    {
+      "control": "sorryAx",
+      "result": "REJECT",
+      "reason": "untrusted sorryAx"
+    },
+    {
+      "control": "warning",
+      "result": "REJECT",
+      "reason": "native diagnostics:\n'SeedLeanFormal.scoped_reflect' depends on axioms: [propext]\n'SeedLeanFormal.scope_mono' depends on axioms: [propext, Quot.sound]\n'SeedLeanFormal.lift_zero' depends on axioms: [pro"
+    }
+  ],
+  "all_rejected": true
+}

@@ -1,0 +1,22 @@
+{
+  "beta_delta_confluence": "NATIVE_PENDING_CLOSED_VALUES",
+  "beta_delta_pi_injectivity": "NATIVE_PENDING_CLOSED_VALUES",
+  "counts": {
+    "baseline_examples": 1832,
+    "baseline_theorems": 239,
+    "new_examples": 136,
+    "new_theorem_candidates": 50
+  },
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "UNPROVEN",
+  "historical_v086_receipt_sha256": "17dcfcc5fd2676eafb2e32ca50dc606a8a22f0e5d8bcfdcdb79e64af27c95896",
+  "native_parallel_specification": "UNVERIFIED",
+  "pi_injectivity": "UNPROVEN",
+  "python_implementation_soundness": "UNPROVEN",
+  "raw_confluence": "UNPROVEN",
+  "source_bytes": 1118139,
+  "source_sha256": "03f53ba26ef2fc747d0994ade355720401b804132afa0924b020a4fc18706edd",
+  "stage_count": 60,
+  "typing_uniqueness": "CONDITIONAL_ON_FULL_RIGIDITY",
+  "version": "0.8.7"
+}

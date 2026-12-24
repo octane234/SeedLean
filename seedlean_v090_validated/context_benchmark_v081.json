@@ -1,0 +1,214 @@
+{
+  "fixtures": {
+    "large": {
+      "compact_report_bytes": 520,
+      "fresh_process": {
+        "compact_report": {
+          "after": {
+            "peak_B": 17117184,
+            "resident_B": 17117184
+          },
+          "before_stage": {
+            "peak_B": 16936960,
+            "resident_B": 16936960
+          },
+          "report_bytes": 520,
+          "startup": {
+            "peak_B": 16912384,
+            "resident_B": 16912384
+          }
+        },
+        "full_report": {
+          "after": {
+            "peak_B": 17121280,
+            "resident_B": 17121280
+          },
+          "before_stage": {
+            "peak_B": 16941056,
+            "resident_B": 16941056
+          },
+          "report_bytes": 34076,
+          "startup": {
+            "peak_B": 16916480,
+            "resident_B": 16916480
+          }
+        }
+      },
+      "full_report_bytes": 34076,
+      "hole_occurrences": 64,
+      "kernel_work": 9053,
+      "logical_work": 39815,
+      "mapped_output_pair_bytes": 33529,
+      "oracle_work": 78982,
+      "source_requests_bytes": 4659,
+      "stages": {
+        "compact_report": {
+          "median_ms": 47.711842,
+          "median_peak_B": 176960.0,
+          "peak_trials_B": [
+            176960,
+            176960
+          ],
+          "time_trials_ms": [
+            41.38961,
+            54.034074
+          ]
+        },
+        "full_report": {
+          "median_ms": 45.743265,
+          "median_peak_B": 225778.0,
+          "peak_trials_B": [
+            225778,
+            225778
+          ],
+          "time_trials_ms": [
+            45.253348,
+            46.233182
+          ]
+        }
+      }
+    },
+    "medium": {
+      "compact_report_bytes": 517,
+      "fresh_process": {
+        "compact_report": {
+          "after": {
+            "peak_B": 16998400,
+            "resident_B": 16998400
+          },
+          "before_stage": {
+            "peak_B": 16941056,
+            "resident_B": 16941056
+          },
+          "report_bytes": 517,
+          "startup": {
+            "peak_B": 16912384,
+            "resident_B": 16912384
+          }
+        },
+        "full_report": {
+          "after": {
+            "peak_B": 16998400,
+            "resident_B": 16998400
+          },
+          "before_stage": {
+            "peak_B": 16936960,
+            "resident_B": 16936960
+          },
+          "report_bytes": 5977,
+          "startup": {
+            "peak_B": 16916480,
+            "resident_B": 16916480
+          }
+        }
+      },
+      "full_report_bytes": 5977,
+      "hole_occurrences": 16,
+      "kernel_work": 1653,
+      "logical_work": 7095,
+      "mapped_output_pair_bytes": 5433,
+      "oracle_work": 8818,
+      "source_requests_bytes": 1403,
+      "stages": {
+        "compact_report": {
+          "median_ms": 7.0119925,
+          "median_peak_B": 55992.0,
+          "peak_trials_B": [
+            56032,
+            55952
+          ],
+          "time_trials_ms": [
+            6.798966,
+            7.225019
+          ]
+        },
+        "full_report": {
+          "median_ms": 6.8508545000000005,
+          "median_peak_B": 56172.0,
+          "peak_trials_B": [
+            56232,
+            56112
+          ],
+          "time_trials_ms": [
+            7.315065,
+            6.386644
+          ]
+        }
+      }
+    },
+    "small": {
+      "compact_report_bytes": 514,
+      "fresh_process": {
+        "compact_report": {
+          "after": {
+            "peak_B": 16969728,
+            "resident_B": 16969728
+          },
+          "before_stage": {
+            "peak_B": 16941056,
+            "resident_B": 16941056
+          },
+          "report_bytes": 514,
+          "startup": {
+            "peak_B": 16916480,
+            "resident_B": 16916480
+          }
+        },
+        "full_report": {
+          "after": {
+            "peak_B": 16961536,
+            "resident_B": 16961536
+          },
+          "before_stage": {
+            "peak_B": 16932864,
+            "resident_B": 16932864
+          },
+          "report_bytes": 1158,
+          "startup": {
+            "peak_B": 16912384,
+            "resident_B": 16912384
+          }
+        }
+      },
+      "full_report_bytes": 1158,
+      "hole_occurrences": 4,
+      "kernel_work": 253,
+      "logical_work": 1039,
+      "mapped_output_pair_bytes": 617,
+      "oracle_work": 598,
+      "source_requests_bytes": 451,
+      "stages": {
+        "compact_report": {
+          "median_ms": 1.529903,
+          "median_peak_B": 21960.0,
+          "peak_trials_B": [
+            22000,
+            21920
+          ],
+          "time_trials_ms": [
+            1.010104,
+            2.049702
+          ]
+        },
+        "full_report": {
+          "median_ms": 1.142053,
+          "median_peak_B": 22212.0,
+          "peak_trials_B": [
+            22280,
+            22144
+          ],
+          "time_trials_ms": [
+            1.144046,
+            1.14006
+          ]
+        }
+      }
+    }
+  },
+  "method": "Separate untraced timing and tracemalloc trials; prebuilt input bytes excluded; parsing, type formation, exact checking, two independent checkers, map replay, hashing and report serialization included. Fresh process high-water includes interpreter, imports, input and allocator; no hard RSS guarantee. Compact report drops output terms; reproduction requires input and verifier. Not equivalent to standalone proof data.",
+  "native": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "repeats": 2,
+  "version": "0.8.1"
+}

@@ -1,0 +1,56 @@
+{
+  "axiom_audit_summary": {
+    "axiom_free": 3,
+    "includes_Classical.choice": 1,
+    "observed_sorryAx": 0,
+    "standard_lean_without_choice": 23
+  },
+  "corrected_spec_sha256": "13b1d997ed1db0d6d0795e662c47a2db899496e79abd5d8e7ae74dff2dae03b7",
+  "external_meaning": "UNVERIFIED",
+  "generated_examples": 233,
+  "identifier_corrections": [
+    "scoped -> isScoped",
+    "Constant.rec -> Constant.natRec"
+  ],
+  "named_theorems": 27,
+  "native_v071_refinement": "UNVERIFIED",
+  "observed_exit_code": 0,
+  "observed_markers": [
+    "SEEDLEAN07_FORMAL_SPEC_COMPLETE",
+    "SEEDLEAN07_FORMAL_FIXTURES_COMPLETE"
+  ],
+  "provenance": "User screenshot and confirmation in chat on 2026-12-08; original full log and native receipt not supplied.",
+  "python_implementation_soundness": "UNPROVEN",
+  "source_file": "SeedLean07_FormalAudit_v2.lean",
+  "source_sha256": "165c60f0b408394f97716d5112e720fca81d55dea7e9ca358f147950805ff6f8",
+  "status": "USER_REPORTED_NATIVE_ACCEPT",
+  "theorem_names": [
+    "scoped_reflect",
+    "scope_mono",
+    "lift_zero",
+    "lift_scope",
+    "lift_above_scope",
+    "subst_scope",
+    "beta_scope",
+    "recType_scope",
+    "piLevel_prop",
+    "piLevel_type",
+    "iota_zero_scope",
+    "iota_succ_scope",
+    "admission_has_type",
+    "checked_env_scope",
+    "preflight_sound",
+    "identity_typing",
+    "ctxLookup_bound",
+    "typing_term_scope",
+    "untyped_conversion_counterexample",
+    "identity_statement_typing",
+    "identity_admissible",
+    "subst_above_scope",
+    "simpleType_closed",
+    "simpleType_sort",
+    "simpleLookup_embed",
+    "simpleInfer_sound",
+    "simpleAdmission_sound"
+  ]
+}

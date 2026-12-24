@@ -1,0 +1,34 @@
+[
+  {
+    "env_entries": 0,
+    "infer_entries": 0,
+    "fingerprints": 31,
+    "work_units": 21596,
+    "reloads": 755,
+    "stdout_sha256": "00cdcc43da5316ee43247cdb677974cf2882a4ace6ba254752dbf95fa80c8b90"
+  },
+  {
+    "env_entries": 32,
+    "infer_entries": 0,
+    "fingerprints": 31,
+    "work_units": 21596,
+    "reloads": 0,
+    "stdout_sha256": "1da26ad93e08b741f0045be035ed961968cbfa760ef3f5ed1d76f5611b084859"
+  },
+  {
+    "env_entries": 4,
+    "infer_entries": 64,
+    "fingerprints": 31,
+    "work_units": 21596,
+    "reloads": 75,
+    "stdout_sha256": "c5a952eb27481049144e4bad105baea5a5e47402bd4f9c0d0d233f93530c85e6"
+  },
+  {
+    "env_entries": 32,
+    "infer_entries": 64,
+    "fingerprints": 31,
+    "work_units": 21596,
+    "reloads": 0,
+    "stdout_sha256": "ea80eca54830fb2a3f42e6451912e4cc3e851a7432e8bcd1dbb66c6d45a8b710"
+  }
+]

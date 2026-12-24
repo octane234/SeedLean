@@ -1,0 +1,521 @@
+{
+  "audit_revision": "native-hotfix-1",
+  "counts": {
+    "baseline_examples": 907,
+    "baseline_theorems": 115,
+    "new_examples": 524,
+    "new_theorem_candidates": 35
+  },
+  "historical_v082_receipt_sha256": "a637e5e8f49e4793bf5978a5db9c8ab3ed14e1f5cad6a7ad572e13561eb90cc2",
+  "source_bytes": 681523,
+  "source_sha256": "71b6b28774b63519f1403e6d73d39c82852f3549a4285f9021a0e5f5eaca3286",
+  "stages": [
+    {
+      "examples": 907,
+      "expected": [
+        "SeedLeanFormal.scoped_reflect",
+        "SeedLeanFormal.scope_mono",
+        "SeedLeanFormal.lift_zero",
+        "SeedLeanFormal.lift_scope",
+        "SeedLeanFormal.lift_above_scope",
+        "SeedLeanFormal.subst_scope",
+        "SeedLeanFormal.beta_scope",
+        "SeedLeanFormal.recType_scope",
+        "SeedLeanFormal.piLevel_prop",
+        "SeedLeanFormal.piLevel_type",
+        "SeedLeanFormal.iota_zero_scope",
+        "SeedLeanFormal.iota_succ_scope",
+        "SeedLeanFormal.admission_has_type",
+        "SeedLeanFormal.checked_env_scope",
+        "SeedLeanFormal.preflight_sound",
+        "SeedLeanFormal.identity_typing",
+        "SeedLeanFormal.ctxLookup_bound",
+        "SeedLeanFormal.typing_term_scope",
+        "SeedLeanFormal.untyped_conversion_counterexample",
+        "SeedLeanFormal.identity_statement_typing",
+        "SeedLeanFormal.identity_admissible",
+        "SeedLeanFormal.subst_above_scope",
+        "SeedLeanFormal.simpleType_closed",
+        "SeedLeanFormal.simpleType_sort",
+        "SeedLeanFormal.simpleLookup_embed",
+        "SeedLeanFormal.simpleInfer_sound",
+        "SeedLeanFormal.simpleAdmission_sound",
+        "SEEDLEAN07_FORMAL_SPEC_COMPLETE",
+        "SEEDLEAN07_FORMAL_FIXTURES_COMPLETE",
+        "SeedLeanFormal.Dependent080.ctxLookup_tail_scope",
+        "SeedLeanFormal.Dependent080.ctxLookup_lift_scope",
+        "SeedLeanFormal.Dependent080.lookup_member",
+        "SeedLeanFormal.Dependent080.primitive_closed",
+        "SeedLeanFormal.Dependent080.checked_global_scope",
+        "SeedLeanFormal.Dependent080.typing_result_scope",
+        "SeedLeanFormal.Dependent080.checked_typing_scopes",
+        "SeedLeanFormal.Dependent080.wellformed_context_scope",
+        "SeedLeanFormal.Dependent080.checked_wellformed_typing_scopes",
+        "SeedLeanFormal.Dependent080.typed_conversion_scopes",
+        "SeedLeanFormal.Dependent080.typed_conversion_symm",
+        "SeedLeanFormal.Dependent080.typed_conversion_trans",
+        "SeedLeanFormal.Dependent080.erased_open_not_typed",
+        "SeedLeanFormal.Dependent080.extends_refl",
+        "SeedLeanFormal.Dependent080.extends_trans",
+        "SeedLeanFormal.Dependent080.fresh_extension",
+        "SeedLeanFormal.Dependent080.global_type_transport",
+        "SeedLeanFormal.Dependent080.conversion_transport",
+        "SeedLeanFormal.Dependent080.typing_transport",
+        "SeedLeanFormal.Dependent080.wellformed_context_transport",
+        "SeedLeanFormal.Dependent080.checked_member_typing",
+        "SeedLeanFormal.Dependent080.exact_infer_sound",
+        "SeedLeanFormal.Dependent080.exact_admission_sound",
+        "SeedLeanFormal.Dependent080.exact_extension_sound",
+        "SEEDLEAN080_DEPENDENT_SPEC_COMPLETE",
+        "SEEDLEAN080_DEPENDENT_FIXTURES_COMPLETE",
+        "SeedLeanFormal.Context081.map_scope",
+        "SeedLeanFormal.Context081.map_above_scope",
+        "SeedLeanFormal.Context081.map_lift",
+        "SeedLeanFormal.Context081.map_identity",
+        "SeedLeanFormal.Context081.map_head_subst",
+        "SeedLeanFormal.Context081.ctxLookup_append",
+        "SeedLeanFormal.Context081.typing_tail_weakening",
+        "SeedLeanFormal.Context081.wellformed_tail_append",
+        "SeedLeanFormal.Context081.subst_lift_cancel",
+        "SeedLeanFormal.Context081.head_variable_beta",
+        "SeedLeanFormal.Context081.map_sort",
+        "SeedLeanFormal.Context081.map_constant",
+        "SeedLeanFormal.Context081.map_pi",
+        "SeedLeanFormal.Context081.map_lam",
+        "SeedLeanFormal.Context081.map_app",
+        "SeedLeanFormal.Context081.map_conv",
+        "SeedLeanFormal.Context081.exactAt_sound",
+        "SeedLeanFormal.Context081.exactForm_sound",
+        "SeedLeanFormal.Context081.exactWF_sound",
+        "SeedLeanFormal.Context081.checkImages_sound",
+        "SeedLeanFormal.Context081.checked_image_lookup",
+        "SeedLeanFormal.Context081.mapCheck_sound",
+        "SeedLeanFormal.Context081.checked_map_variable",
+        "SeedLeanFormal.Context081.checked_map_regularity",
+        "SeedLeanFormal.Context081.checked_map_scopes",
+        "SeedLeanFormal.Context081.betaCheck_sound",
+        "SeedLeanFormal.Context081.scoped_bad_context",
+        "SeedLeanFormal.Context081.wrong_typed_image",
+        "SEEDLEAN081_CONTEXT_SPEC_COMPLETE",
+        "SEEDLEAN081_CONTEXT_FIXTURES_COMPLETE",
+        "SeedLeanFormal.Naturality082.ren_congr",
+        "SeedLeanFormal.Naturality082.psub_congr",
+        "SeedLeanFormal.Naturality082.upRen_comp",
+        "SeedLeanFormal.Naturality082.ren_comp",
+        "SeedLeanFormal.Naturality082.ren_shift_up",
+        "SeedLeanFormal.Naturality082.upSub_ren",
+        "SeedLeanFormal.Naturality082.psub_ren",
+        "SeedLeanFormal.Naturality082.upRen_sub",
+        "SeedLeanFormal.Naturality082.ren_psub",
+        "SeedLeanFormal.Naturality082.psub_shift_up",
+        "SeedLeanFormal.Naturality082.upSub_comp",
+        "SeedLeanFormal.Naturality082.psub_comp",
+        "SeedLeanFormal.Naturality082.upSub_id",
+        "SeedLeanFormal.Naturality082.psub_id",
+        "SeedLeanFormal.Naturality082.composition_assoc",
+        "SeedLeanFormal.Naturality082.upRen_at",
+        "SeedLeanFormal.Naturality082.ren_lift",
+        "SeedLeanFormal.Naturality082.ren_succ",
+        "SeedLeanFormal.Naturality082.lift_same_cutoff",
+        "SeedLeanFormal.Naturality082.upSub_at",
+        "SeedLeanFormal.Naturality082.subAt_zero",
+        "SeedLeanFormal.Naturality082.psub_at",
+        "SeedLeanFormal.Naturality082.psub_map_zero",
+        "SeedLeanFormal.Naturality082.psub_head",
+        "SeedLeanFormal.Naturality082.psub_beta_natural",
+        "SeedLeanFormal.Naturality082.map_comp_zero",
+        "SeedLeanFormal.Naturality082.subAt_comp",
+        "SeedLeanFormal.Naturality082.map_comp",
+        "SeedLeanFormal.Naturality082.map_app_naturality",
+        "SeedLeanFormal.Naturality082.map_app_transport",
+        "SeedLeanFormal.Naturality082.map_conversion",
+        "SeedLeanFormal.Naturality082.checked_map_conversion",
+        "SeedLeanFormal.Naturality082.map_conv_transport",
+        "SeedLeanFormal.Naturality082.typed_composition_transport",
+        "SeedLeanFormal.Naturality082.capture_counterexample",
+        "SeedLeanFormal.Naturality082.sequential_counterexample",
+        "SEEDLEAN082_NATURALITY_SPEC_COMPLETE",
+        "SEEDLEAN082_NATURALITY_FIXTURES_COMPLETE",
+        "SeedLeanFormal.Binder083.lift_succ",
+        "SeedLeanFormal.Binder083.upSub_vars",
+        "SeedLeanFormal.Binder083.psub_vars",
+        "SeedLeanFormal.Binder083.ren_map",
+        "SeedLeanFormal.Binder083.ren_id",
+        "SeedLeanFormal.Binder083.psub_closed",
+        "SeedLeanFormal.Binder083.ren_closed",
+        "SeedLeanFormal.Binder083.ren_up_lift",
+        "SeedLeanFormal.Binder083.psub_up_lift",
+        "SeedLeanFormal.Binder083.psub_subst0",
+        "SeedLeanFormal.Binder083.ren_subst0",
+        "SeedLeanFormal.Binder083.psub_conversion",
+        "SeedLeanFormal.Binder083.ren_conversion",
+        "SeedLeanFormal.Binder083.renaming_id",
+        "SeedLeanFormal.Binder083.renaming_head",
+        "SeedLeanFormal.Binder083.renaming_up",
+        "SeedLeanFormal.Binder083.renaming_comp",
+        "SeedLeanFormal.Binder083.ren_typing",
+        "SeedLeanFormal.Binder083.head_weakening",
+        "SeedLeanFormal.Binder083.wellformed_head_weakening",
+        "SeedLeanFormal.Binder083.typedSub_id",
+        "SeedLeanFormal.Binder083.typedSub_of_renaming",
+        "SeedLeanFormal.Binder083.typedSub_up",
+        "SeedLeanFormal.Binder083.psub_typing",
+        "SeedLeanFormal.Binder083.typedSub_comp",
+        "SeedLeanFormal.Binder083.wellformed_binder_extension",
+        "SeedLeanFormal.Binder083.typedSub_head",
+        "SeedLeanFormal.Binder083.head_substitution",
+        "SeedLeanFormal.Binder083.typed_root_beta",
+        "SeedLeanFormal.Binder083.ctxLookup_exists",
+        "SeedLeanFormal.Binder083.finite_images_typed",
+        "SeedLeanFormal.Binder083.finite_map_transport",
+        "SeedLeanFormal.Binder083.unshifted_head_counterexample",
+        "SeedLeanFormal.Binder083.unshifted_image_counterexample",
+        "SeedLeanFormal.Binder083.illformed_extension_counterexample",
+        "SEEDLEAN083_BINDER_SPEC_COMPLETE"
+      ],
+      "name": "BinderCore",
+      "source_bytes": 529767,
+      "source_sha256": "8c66c13dd7641a488f01bc107486c5f69d4e94d9c11fcd15721f7bfc0adf2234"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_001_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_001_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_001_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_001_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_001_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_001_COMPLETE"
+      ],
+      "name": "BinderBatch001",
+      "source_bytes": 4365,
+      "source_sha256": "92f12ee3ad69cc73f1903b71a0bf983bd81d36bba8ff04c959a5ceff8001161c"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_002_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_002_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_002_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_002_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_002_COMPLETE"
+      ],
+      "name": "BinderBatch002",
+      "source_bytes": 3963,
+      "source_sha256": "16d8105f4880d521c3b5eb7384933d83c78ad2967c494548a2ee12fc1dfe7227"
+    },
+    {
+      "examples": 21,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_003_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_003_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_003_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_003_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_003_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_003_COMPLETE"
+      ],
+      "name": "BinderBatch003",
+      "source_bytes": 5137,
+      "source_sha256": "b9cb2e6cacf6fb83b0cedad7b667246af08d075712366ca8fd8a82e1167be22e"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_004_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_004_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_004_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_004_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_004_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_004_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_004_COMPLETE"
+      ],
+      "name": "BinderBatch004",
+      "source_bytes": 4262,
+      "source_sha256": "724f3121756cf71dbd91a08b5f2220b1782b8ddffc98de5667a2df7d67e26271"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_005_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_005_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_005_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_005_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_005_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_005_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_005_COMPLETE"
+      ],
+      "name": "BinderBatch005",
+      "source_bytes": 6275,
+      "source_sha256": "f122bd4561030a8eacac5a081527af1f64e5726dd9306e30ae4313e65a0bde05"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_006_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_006_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_006_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_006_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_006_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_006_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_006_COMPLETE"
+      ],
+      "name": "BinderBatch006",
+      "source_bytes": 7666,
+      "source_sha256": "6393bc35f41b0aa819c2ac3d97be3b4d9ec5736d11fc113d57fcc8078ad2d8d8"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_007_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_007_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_007_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_007_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_007_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_007_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_007_COMPLETE"
+      ],
+      "name": "BinderBatch007",
+      "source_bytes": 7707,
+      "source_sha256": "d59e0b3c71e215e114419f39d8fe70e2267624b2bfccdd5819eb7f7cdad5a0e6"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_008_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_008_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_008_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_008_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_008_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_008_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_008_COMPLETE"
+      ],
+      "name": "BinderBatch008",
+      "source_bytes": 5142,
+      "source_sha256": "12a9b12e27ed079afa3d854e61a90cc3fb7552cd0a200083c6147f6e3ea85f91"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_009_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_009_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_009_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_009_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_009_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_009_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_009_COMPLETE"
+      ],
+      "name": "BinderBatch009",
+      "source_bytes": 3831,
+      "source_sha256": "bba34f66d1b20d81a06b96ef420b9e86853ac2dd81118453cac1a01c5b4b3415"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_010_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_010_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_010_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_010_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_010_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_010_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_010_COMPLETE"
+      ],
+      "name": "BinderBatch010",
+      "source_bytes": 6250,
+      "source_sha256": "4c54ec279ab6bdd5978fb0e96ed5ca78ea948b1101c5414c732370e37b53ddc3"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_011_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_011_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_011_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_011_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_011_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_011_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_011_COMPLETE"
+      ],
+      "name": "BinderBatch011",
+      "source_bytes": 8223,
+      "source_sha256": "724e0f10c116eb1c886660184a230b7ecad49c305fa651a05f8905536bae3970"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_012_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_012_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_012_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_012_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_012_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_012_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_012_COMPLETE"
+      ],
+      "name": "BinderBatch012",
+      "source_bytes": 5402,
+      "source_sha256": "ab195bf3496865c9f8474a2308d8abc3e95a6463abc22cf3097260466a279216"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_013_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_013_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_013_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_013_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_013_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_013_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_013_COMPLETE"
+      ],
+      "name": "BinderBatch013",
+      "source_bytes": 3947,
+      "source_sha256": "e93e999d23cd44386bfcd4e42550224961ecc97d1ee76422d20df80c75042fcb"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_014_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_014_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_014_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_014_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_014_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_014_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_014_COMPLETE"
+      ],
+      "name": "BinderBatch014",
+      "source_bytes": 4798,
+      "source_sha256": "557503af4627815d6c13dcaed288c9ac7d465d60865389c34b41e49d3e9af579"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_015_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_015_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_015_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_015_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_015_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_015_GROUP_006",
+        "SEEDLEAN083_HOTFIX_BATCH_015_COMPLETE"
+      ],
+      "name": "BinderBatch015",
+      "source_bytes": 4747,
+      "source_sha256": "fd63db6853886286ddad8f8d6ec0d9cd56bf81b83ba66761581eb57cb4dd5cbb"
+    },
+    {
+      "examples": 20,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_016_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_016_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_016_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_016_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_016_COMPLETE"
+      ],
+      "name": "BinderBatch016",
+      "source_bytes": 9441,
+      "source_sha256": "d00f0c7786155840da16de422e80552434ecf549b94f4d1b9506e5f281220cd9"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_017_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_017_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_017_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_017_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_017_COMPLETE"
+      ],
+      "name": "BinderBatch017",
+      "source_bytes": 10140,
+      "source_sha256": "197eabcc84f609cdb2c0b6b7e05323f277b6e034c81a09bdcbed953c304907ad"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_018_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_018_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_018_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_018_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_018_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_018_COMPLETE"
+      ],
+      "name": "BinderBatch018",
+      "source_bytes": 9088,
+      "source_sha256": "fe839b07a69b6d98a5821f55aeaf2b8e2d4fa230952a1b34ea026619944c70c3"
+    },
+    {
+      "examples": 23,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_019_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_019_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_019_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_019_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_019_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_019_COMPLETE"
+      ],
+      "name": "BinderBatch019",
+      "source_bytes": 8299,
+      "source_sha256": "8ac9d5b98d488744dea1066923c8550e122948d4bcdd797026b7223d8ec3f562"
+    },
+    {
+      "examples": 20,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_020_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_020_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_020_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_020_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_020_COMPLETE"
+      ],
+      "name": "BinderBatch020",
+      "source_bytes": 9151,
+      "source_sha256": "aed18cc562b8c1ab8639fe21e7c1c35abb6d942b7c8c8e433966f6bc3522d829"
+    },
+    {
+      "examples": 19,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_021_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_021_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_021_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_021_COMPLETE"
+      ],
+      "name": "BinderBatch021",
+      "source_bytes": 12266,
+      "source_sha256": "2cf708638f18331bd7d1c26d4c12067041cabdf0be896bff8b616f0d4bdfc3a2"
+    },
+    {
+      "examples": 24,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_022_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_022_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_022_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_022_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_022_COMPLETE"
+      ],
+      "name": "BinderBatch022",
+      "source_bytes": 9636,
+      "source_sha256": "7eead0551865b31699639a73783d02e6bd0cb44981ddb350b8681704283ac013"
+    },
+    {
+      "examples": 22,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_023_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_023_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_023_GROUP_003",
+        "SEEDLEAN083_HOTFIX_BATCH_023_GROUP_004",
+        "SEEDLEAN083_HOTFIX_BATCH_023_GROUP_005",
+        "SEEDLEAN083_HOTFIX_BATCH_023_COMPLETE"
+      ],
+      "name": "BinderBatch023",
+      "source_bytes": 9638,
+      "source_sha256": "f7060da924042bfabcd5ccacd12a185986b6b28715e2274f1e93d6a68a9d4d84"
+    },
+    {
+      "examples": 15,
+      "expected": [
+        "SEEDLEAN083_HOTFIX_BATCH_024_GROUP_001",
+        "SEEDLEAN083_HOTFIX_BATCH_024_GROUP_002",
+        "SEEDLEAN083_HOTFIX_BATCH_024_COMPLETE",
+        "SEEDLEAN083_BINDER_FIXTURES_COMPLETE"
+      ],
+      "name": "BinderBatch024",
+      "source_bytes": 8969,
+      "source_sha256": "fd57ab07513e48bf72576bf19be967474861fc6475b4becbaf17a5ef43d52fac"
+    }
+  ],
+  "version": "0.8.3"
+}

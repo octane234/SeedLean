@@ -1,0 +1,30 @@
+{
+  "additional_top_level_manifest_regeneration": true,
+  "changes_before_top_level_manifest_regeneration": {
+    "DependentSoundness_v080.lean": {
+      "new": "e0d6d38f35b0f92034df01b95add215c0b340537e164e7267fd25e0b61d14725",
+      "old": "ee039606608bd2e0e3fb64bcf551e95035f22d698447bff321f228e2c66ae8de"
+    },
+    "SeedLean080_DependentAudit.lean": {
+      "new": "561b8c3979094240dc6036cdb2b1292f34575ba13ec8c371bb880cce2f6c58aa",
+      "old": "5431affc7588bb66e0e5210c994aab322894722ed54139525dc8146fd54f3291"
+    },
+    "dependent_contract_v080.json": {
+      "new": "c3fe8aef7bdbc646adabf2c45c1da83b6e8b23c525c47203e57c04898ec2f924",
+      "old": "3ebed87b947d44c0c13336c6dd345cc218d13c1972b20be008b8260bec745ebb"
+    },
+    "dependent_controls_v080.json": {
+      "new": "df51993783d7176773650519fcafadc9361e397074443192c6f5a69e72fe10b0",
+      "old": "8f0609325bda1340daa3539e4b230d7d367f7fafb04faa5df04c11d444c4f436"
+    }
+  },
+  "inherited_hotfix_files_unchanged": 192,
+  "native_formalfix_status": "UNVERIFIED",
+  "new_python_tests_passed": 595,
+  "observed_native_problem": "exact_admission_sound failed; exact_extension_sound inherited sorryAx",
+  "observed_windows_python_seconds": 158.228,
+  "observed_windows_python_tests": 595,
+  "original_manifest_sha256": "e298423fcfac5bd0f17a3bc39f38affc9863bb6128e3614a643924f26b26a7be",
+  "original_release_files": 211,
+  "original_release_sha256": "f1d137b27d988ece8841d8ecffff8c838b947efd5221c46d9bc5464e28f77218"
+}

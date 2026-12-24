@@ -1,0 +1,66 @@
+{
+  "all_31_fingerprints_match": true,
+  "all_tests_passed": true,
+  "audit": {
+    "audit_revision": "parallel-1-refl-arity-hotfix-2",
+    "beta_delta_confluence": "NATIVE_PENDING_CLOSED_VALUES",
+    "beta_delta_pi_injectivity": "NATIVE_PENDING_CLOSED_VALUES",
+    "changed_case_labels": [
+      "steps_trans",
+      "steps_map",
+      "strip",
+      "steps_diamond",
+      "bd_reduces_pi_projection"
+    ],
+    "changed_stages": [
+      "BinderCore"
+    ],
+    "counts": {
+      "baseline_examples": 1832,
+      "baseline_theorems": 239,
+      "new_examples": 136,
+      "new_theorem_candidates": 50
+    },
+    "external_meaning": "UNVERIFIED",
+    "native_parallel_specification": "UNVERIFIED",
+    "pi_injectivity": "UNPROVEN",
+    "python_implementation_soundness": "UNPROVEN",
+    "raw_confluence": "UNPROVEN",
+    "source_bytes": 1118305,
+    "source_sha256": "cdaad176670092e5e92d7a8334dca4181edadf519648cd60493b49b265fdbff1",
+    "stage_count": 60,
+    "theorem_statements_changed": 0,
+    "unchanged_stage_sources": 59,
+    "version": "0.8.7"
+  },
+  "first_hotfix_files_preserved": 515,
+  "first_hotfix_native_status": "REJECT",
+  "native_execution_repeated_here": false,
+  "new_hotfix_tests": 6,
+  "observed_errors": [
+    {
+      "diagnostic": "Too many variable names provided at alternative 'refl': 1 provided, but 0 expected",
+      "line": 4642
+    },
+    {
+      "diagnostic": "Too many variable names provided at alternative 'refl': 1 provided, but 0 expected",
+      "line": 4649
+    },
+    {
+      "diagnostic": "Too many variable names provided at alternative 'refl': 1 provided, but 0 expected",
+      "line": 4655
+    },
+    {
+      "diagnostic": "Too many variable names provided at alternative 'refl': 1 provided, but 0 expected",
+      "line": 4667
+    },
+    {
+      "diagnostic": "Too many variable names provided at alternative 'refl': 1 provided, but 0 expected",
+      "line": 4922
+    }
+  ],
+  "python_tests": 886,
+  "status": "HOTFIX2_NATIVE_PENDING",
+  "version": "0.8.7",
+  "windows_benchmark_consistency": "ACCEPT_HISTORICAL"
+}

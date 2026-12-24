@@ -1,0 +1,103 @@
+{
+  "external_meaning": "UNVERIFIED",
+  "local_benchmark": {
+    "consistency": "ACCEPT",
+    "fixtures": {
+      "context_16": {
+        "chain_sha256": "37365a0f68d0423158f73eee33a9a60a958395720c8c6c5e42a6325abca8b673",
+        "checked_context_entries": 16,
+        "kernel_work": 340,
+        "logical_work": 216,
+        "oracle_work": 492,
+        "result_sha256": "83cfa82cf40c77ff97bddb98246ce3a211b2c0789972b926c1ed48f9ba75e177",
+        "steps": 0
+      },
+      "context_2": {
+        "chain_sha256": "f318f38fd07dda29a46aef867018902b27f9f789402e44e8baaae9268a5919e4",
+        "checked_context_entries": 2,
+        "kernel_work": 60,
+        "logical_work": 48,
+        "oracle_work": 72,
+        "result_sha256": "d46184ee8ab0692e38ce8b953bb066d404cf18225d8cb7b549e17f68fe0e42bb",
+        "steps": 0
+      },
+      "context_8": {
+        "chain_sha256": "b380873be464384724c3543919b42b87cb597f9c2a59721c4459f1168fc43a70",
+        "checked_context_entries": 8,
+        "kernel_work": 180,
+        "logical_work": 120,
+        "oracle_work": 252,
+        "result_sha256": "8c1032c813f1c09cd43548dd98243ec4e75f40f8cb3f543ca4298525b622e47b",
+        "steps": 0
+      },
+      "reduce_16": {
+        "chain_sha256": "3c83cfe2f6f10690ffc451884974eaabe3c1e43c821a5a93eb547e4f8d584428",
+        "checked_context_entries": 0,
+        "kernel_work": 6413,
+        "logical_work": 11110,
+        "oracle_work": 8456,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "steps": 17
+      },
+      "reduce_2": {
+        "chain_sha256": "b526a0c51124afaa395747adc1f36eb892f55373d878b3b7dc1be233b51c5952",
+        "checked_context_entries": 0,
+        "kernel_work": 659,
+        "logical_work": 680,
+        "oracle_work": 378,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "steps": 3
+      },
+      "reduce_8": {
+        "chain_sha256": "0d43bb7ba14271f5279b3220e47c458a680f467e64cd8f6f825dd7a82992c5bf",
+        "checked_context_entries": 0,
+        "kernel_work": 2693,
+        "logical_work": 3758,
+        "oracle_work": 2200,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "steps": 9
+      }
+    },
+    "measurement_repeated_here": false,
+    "version": "0.8.9"
+  },
+  "native_evidence": {
+    "axiom_free_theorems": 75,
+    "completed_new_stages": 9,
+    "context_conversion": "ACCEPT_DECLARATIONWISE_FORMED_CONVERSION",
+    "counts": {
+      "baseline_examples": 2143,
+      "baseline_theorems": 324,
+      "new_examples": 80,
+      "new_theorem_candidates": 28
+    },
+    "external_meaning": "UNVERIFIED",
+    "general_raw_subject_reduction": "ACCEPT_CHECKED_ENV_WF_CONTEXT",
+    "historical_stages": 71,
+    "historical_v088_receipt_consistency": "ACCEPT",
+    "iota_preservation": "ACCEPT_CHECKED_ENV_WF_CONTEXT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "multi_step_preservation": "ACCEPT_CHECKED_ENV_WF_CONTEXT",
+    "native_execution_repeated_here": false,
+    "native_measurements_repeated_here": false,
+    "native_subject_specification": "ACCEPT",
+    "new_axiom_free_theorems": 0,
+    "normalization": "UNPROVEN",
+    "python_implementation_soundness": "UNPROVEN",
+    "receipt_bytes": 22067,
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "968068f1cc6b21bbf73242c996053baaf696f1475d7649e384c118d07dd555bb",
+    "sorryAx_dependent_theorems": 0,
+    "specification_sha256": "8a03c090754b0e576a6175ffdc7fa5f9ed0e4fe79e7e3bfe3954ecaa38d66e43",
+    "subject_core_sha256_reported": "6df9aa99e7d17d307f52644a9165832a0fb1bcce021689b8b44bb77107f98112",
+    "successful_new_stage_elapsed_s_reported": 63.34433260001242,
+    "total_axiom_audits": 352,
+    "total_formal_examples": 2223
+  },
+  "native_execution_repeated_here": false,
+  "normalization": "UNPROVEN",
+  "python_implementation_soundness": "UNPROVEN",
+  "version": "0.8.9",
+  "windows_benchmark_status": "NOT_SUPPLIED"
+}

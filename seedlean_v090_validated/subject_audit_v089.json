@@ -1,0 +1,20 @@
+{
+  "context_conversion": "NATIVE_PENDING",
+  "counts": {
+    "baseline_examples": 2143,
+    "baseline_theorems": 324,
+    "new_examples": 80,
+    "new_theorem_candidates": 28
+  },
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "NATIVE_PENDING_CHECKED_ENV_WF_CONTEXT",
+  "historical_stages": 71,
+  "iota_preservation": "NATIVE_PENDING",
+  "multi_step_preservation": "NATIVE_PENDING",
+  "native_subject_specification": "UNVERIFIED",
+  "new_stages": 9,
+  "normalization": "UNPROVEN",
+  "python_implementation_soundness": "UNPROVEN",
+  "specification_sha256": "ec5b4f12ffd07f36dbe5b6f4d1c3663132b6129bc94bb3fd542ec1ae31b54b2a",
+  "version": "0.8.9"
+}

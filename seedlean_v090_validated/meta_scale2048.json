@@ -1,0 +1,133 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "method": "single trial; trace starts before workspace; check peak after reset includes allocated plan, not incremental allocations; disk/native buffers not included; targeted 2048 timing and peak separate trials; all outputs summaries",
+  "fixtures": {
+    "repeat_2048": {
+      "plan_live_traced_B": 166951,
+      "preflight_peak_B": 205433,
+      "check_peak_including_plan_B": 181564,
+      "check_end_including_plan_B": 161899,
+      "post_cleanup_traced_B": 2235,
+      "plan_payload": {
+        "unique_nodes": 7,
+        "expanded_nodes": 20480,
+        "dependency_edges": 0,
+        "conservative_live_peak": 1,
+        "conservative_live_expanded_peak": 10,
+        "packed_metadata_bytes": 174454,
+        "packed_retained_bytes": 141663,
+        "edge_disk_bytes": 0,
+        "index_disk_bytes": 77824,
+        "snapshot_bytes": 20569,
+        "local_dictionary_peak_nodes": 7,
+        "node_reads": 14336,
+        "node_read_bytes": 36864
+      },
+      "work_units": 65536,
+      "reloads": 0,
+      "dag_bytes": 20569,
+      "auto_route": "full",
+      "auto_estimate_B": 168136,
+      "full": {
+        "median_ms": 41.687,
+        "median_traced_peak_B": 635836,
+        "median_traced_retained_B": 115168
+      },
+      "disk": {
+        "median_ms": 485.87,
+        "median_traced_peak_B": 205362,
+        "median_traced_retained_B": 5044
+      },
+      "auto": {
+        "median_ms": 75.62,
+        "median_traced_peak_B": 635836,
+        "median_traced_retained_B": 115200
+      }
+    },
+    "chain_2048": {
+      "plan_live_traced_B": 273126,
+      "preflight_peak_B": 311743,
+      "check_peak_including_plan_B": 298693,
+      "check_end_including_plan_B": 271138,
+      "post_cleanup_traced_B": 2391,
+      "plan_payload": {
+        "unique_nodes": 2050,
+        "expanded_nodes": 4096,
+        "dependency_edges": 2047,
+        "conservative_live_peak": 2048,
+        "conservative_live_expanded_peak": 4096,
+        "packed_metadata_bytes": 276604,
+        "packed_retained_bytes": 241770,
+        "edge_disk_bytes": 8188,
+        "index_disk_bytes": 176128,
+        "snapshot_bytes": 38862,
+        "local_dictionary_peak_nodes": 2,
+        "node_reads": 4096,
+        "node_read_bytes": 20485
+      },
+      "work_units": 14337,
+      "reloads": 2015,
+      "dag_bytes": 38862,
+      "auto_route": "disk",
+      "auto_estimate_B": 1360496,
+      "full": {
+        "median_ms": 34.866,
+        "median_traced_peak_B": 1509396,
+        "median_traced_retained_B": 114688
+      },
+      "disk": {
+        "median_ms": 424.61,
+        "median_traced_peak_B": 311564,
+        "median_traced_retained_B": 12132
+      },
+      "auto": {
+        "median_ms": 421.951,
+        "median_traced_peak_B": 311548,
+        "median_traced_retained_B": 12164
+      }
+    },
+    "fanout_2048": {
+      "plan_live_traced_B": 194428,
+      "preflight_peak_B": 233053,
+      "check_peak_including_plan_B": 223183,
+      "check_end_including_plan_B": 197824,
+      "post_cleanup_traced_B": 2252,
+      "plan_payload": {
+        "unique_nodes": 515,
+        "expanded_nodes": 4096,
+        "dependency_edges": 1536,
+        "conservative_live_peak": 513,
+        "conservative_live_expanded_peak": 1026,
+        "packed_metadata_bytes": 199854,
+        "packed_retained_bytes": 166555,
+        "edge_disk_bytes": 6144,
+        "index_disk_bytes": 102400,
+        "snapshot_bytes": 25826,
+        "local_dictionary_peak_nodes": 2,
+        "node_reads": 4096,
+        "node_read_bytes": 31232
+      },
+      "work_units": 16896,
+      "reloads": 1506,
+      "dag_bytes": 25826,
+      "auto_route": "full",
+      "auto_estimate_B": 470288,
+      "full": {
+        "median_ms": 31.871,
+        "median_traced_peak_B": 850783,
+        "median_traced_retained_B": 114688
+      },
+      "disk": {
+        "median_ms": 375.309,
+        "median_traced_peak_B": 233053,
+        "median_traced_retained_B": 12108
+      },
+      "auto": {
+        "median_ms": 23.332,
+        "median_traced_peak_B": 850775,
+        "median_traced_retained_B": 114720
+      }
+    }
+  }
+}

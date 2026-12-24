@@ -1,0 +1,450 @@
+﻿{
+  "fixtures": {
+    "repeated_256": {
+      "certificate_stages": {
+        "compact": {
+          "median_ms": 438.1592,
+          "median_peak_B": 478934,
+          "peak_trials_B": [
+            479100,
+            478934,
+            478902
+          ],
+          "time_trials_ms": [
+            437.9401,
+            438.1592,
+            465.1695
+          ]
+        },
+        "full": {
+          "median_ms": 448.9555,
+          "median_peak_B": 687953,
+          "peak_trials_B": [
+            687953,
+            687953,
+            688165
+          ],
+          "time_trials_ms": [
+            458.1931,
+            448.2503,
+            448.9555
+          ]
+        }
+      },
+      "compact_report_bytes": 655,
+      "deterministic": {
+        "fused": {
+          "intermediate_canonical_pair_bytes": 936,
+          "logical_work": 43587,
+          "result_bytes": 239104,
+          "result_sha256": "a4f760253798cd0f13c396940ffc34c1bcace9aca30ba72c3a915930d18dbc18"
+        },
+        "sequential": {
+          "intermediate_canonical_pair_bytes": 121344,
+          "logical_work": 86602,
+          "result_bytes": 239104,
+          "result_sha256": "a4f760253798cd0f13c396940ffc34c1bcace9aca30ba72c3a915930d18dbc18"
+        }
+      },
+      "end_to_end_work": 225450,
+      "fresh_process": {
+        "fused": {
+          "after": {
+            "peak_B": 25542656,
+            "resident_B": 25542656
+          },
+          "before_stage": {
+            "peak_B": 25509888,
+            "resident_B": 25509888
+          },
+          "startup": {
+            "peak_B": 25505792,
+            "resident_B": 25505792
+          }
+        },
+        "sequential": {
+          "after": {
+            "peak_B": 26050560,
+            "resident_B": 26050560
+          },
+          "before_stage": {
+            "peak_B": 25587712,
+            "resident_B": 25587712
+          },
+          "startup": {
+            "peak_B": 25583616,
+            "resident_B": 25583616
+          }
+        }
+      },
+      "full_report_bytes": 240711,
+      "input_bytes": 4593,
+      "stages": {
+        "fused": {
+          "median_ms": 70.4956,
+          "median_peak_B": 22438,
+          "peak_trials_B": [
+            22438,
+            22438,
+            22438
+          ],
+          "time_trials_ms": [
+            70.4956,
+            85.5722,
+            70.2033
+          ]
+        },
+        "sequential": {
+          "median_ms": 140.2347,
+          "median_peak_B": 407886,
+          "peak_trials_B": [
+            407886,
+            407886,
+            407886
+          ],
+          "time_trials_ms": [
+            120.1085,
+            140.2347,
+            141.2278
+          ]
+        }
+      }
+    },
+    "repeated_32": {
+      "certificate_stages": {
+        "compact": {
+          "median_ms": 27.2284,
+          "median_peak_B": 79821,
+          "peak_trials_B": [
+            79901,
+            79821,
+            79741
+          ],
+          "time_trials_ms": [
+            29.5003,
+            27.2284,
+            27.1754
+          ]
+        },
+        "full": {
+          "median_ms": 28.5031,
+          "median_peak_B": 101417,
+          "peak_trials_B": [
+            101441,
+            101417,
+            101417
+          ],
+          "time_trials_ms": [
+            28.5031,
+            28.134,
+            29.2598
+          ]
+        }
+      },
+      "compact_report_bytes": 653,
+      "deterministic": {
+        "fused": {
+          "intermediate_canonical_pair_bytes": 568,
+          "logical_work": 3555,
+          "result_bytes": 18112,
+          "result_sha256": "fd448ea39bd51714e79dec65e30d4a5186b8ba394c3d780025af3eafc53d952d"
+        },
+        "sequential": {
+          "intermediate_canonical_pair_bytes": 9280,
+          "logical_work": 6762,
+          "result_bytes": 18112,
+          "result_sha256": "fd448ea39bd51714e79dec65e30d4a5186b8ba394c3d780025af3eafc53d952d"
+        }
+      },
+      "end_to_end_work": 17754,
+      "fresh_process": {
+        "fused": {
+          "after": {
+            "peak_B": 25624576,
+            "resident_B": 25624576
+          },
+          "before_stage": {
+            "peak_B": 25612288,
+            "resident_B": 25612288
+          },
+          "startup": {
+            "peak_B": 25608192,
+            "resident_B": 25608192
+          }
+        },
+        "sequential": {
+          "after": {
+            "peak_B": 25702400,
+            "resident_B": 25702400
+          },
+          "before_stage": {
+            "peak_B": 25657344,
+            "resident_B": 25657344
+          },
+          "startup": {
+            "peak_B": 25653248,
+            "resident_B": 25653248
+          }
+        }
+      },
+      "full_report_bytes": 19349,
+      "input_bytes": 1089,
+      "stages": {
+        "fused": {
+          "median_ms": 5.0044,
+          "median_peak_B": 5582,
+          "peak_trials_B": [
+            5598,
+            5582,
+            5558
+          ],
+          "time_trials_ms": [
+            4.8253,
+            5.0044,
+            5.4659
+          ]
+        },
+        "sequential": {
+          "median_ms": 9.9444,
+          "median_peak_B": 34534,
+          "peak_trials_B": [
+            34558,
+            34534,
+            34518
+          ],
+          "time_trials_ms": [
+            9.4295,
+            10.6497,
+            9.9444
+          ]
+        }
+      }
+    },
+    "under_binder_64": {
+      "certificate_stages": {
+        "compact": {
+          "median_ms": 88.7481,
+          "median_peak_B": 326856,
+          "peak_trials_B": [
+            326804,
+            326914,
+            326856
+          ],
+          "time_trials_ms": [
+            82.8233,
+            105.6312,
+            88.7481
+          ]
+        },
+        "full": {
+          "median_ms": 77.6205,
+          "median_peak_B": 373403,
+          "peak_trials_B": [
+            373403,
+            373345,
+            373455
+          ],
+          "time_trials_ms": [
+            77.6205,
+            106.7057,
+            77.1032
+          ]
+        }
+      },
+      "compact_report_bytes": 653,
+      "deterministic": {
+        "fused": {
+          "intermediate_canonical_pair_bytes": 568,
+          "logical_work": 10059,
+          "result_bytes": 36242,
+          "result_sha256": "43fb73a88e88cf2298e963a2f8039bdec51dfdaba2a5e8dfac67f8c3117aca31"
+        },
+        "sequential": {
+          "intermediate_canonical_pair_bytes": 18578,
+          "logical_work": 16698,
+          "result_bytes": 36242,
+          "result_sha256": "43fb73a88e88cf2298e963a2f8039bdec51dfdaba2a5e8dfac67f8c3117aca31"
+        }
+      },
+      "end_to_end_work": 41469,
+      "fresh_process": {
+        "fused": {
+          "after": {
+            "peak_B": 25989120,
+            "resident_B": 25989120
+          },
+          "before_stage": {
+            "peak_B": 25841664,
+            "resident_B": 25841664
+          },
+          "startup": {
+            "peak_B": 25837568,
+            "resident_B": 25837568
+          }
+        },
+        "sequential": {
+          "after": {
+            "peak_B": 26013696,
+            "resident_B": 26013696
+          },
+          "before_stage": {
+            "peak_B": 25735168,
+            "resident_B": 25735168
+          },
+          "startup": {
+            "peak_B": 25731072,
+            "resident_B": 25731072
+          }
+        }
+      },
+      "full_report_bytes": 37479,
+      "input_bytes": 1555,
+      "stages": {
+        "fused": {
+          "median_ms": 13.6436,
+          "median_peak_B": 122590,
+          "peak_trials_B": [
+            122590,
+            122590,
+            122590
+          ],
+          "time_trials_ms": [
+            13.651,
+            13.6436,
+            13.6098
+          ]
+        },
+        "sequential": {
+          "median_ms": 30.2209,
+          "median_peak_B": 185614,
+          "peak_trials_B": [
+            185614,
+            185614,
+            185614
+          ],
+          "time_trials_ms": [
+            30.2209,
+            28.2417,
+            34.7766
+          ]
+        }
+      }
+    },
+    "unused_32": {
+      "certificate_stages": {
+        "compact": {
+          "median_ms": 49.2136,
+          "median_peak_B": 244287,
+          "peak_trials_B": [
+            244287,
+            244287,
+            244287
+          ],
+          "time_trials_ms": [
+            49.2136,
+            64.5972,
+            48.7214
+          ]
+        },
+        "full": {
+          "median_ms": 50.4067,
+          "median_peak_B": 249324,
+          "peak_trials_B": [
+            249324,
+            249272,
+            249484
+          ],
+          "time_trials_ms": [
+            71.2314,
+            50.4067,
+            49.4485
+          ]
+        }
+      },
+      "compact_report_bytes": 653,
+      "deterministic": {
+        "fused": {
+          "intermediate_canonical_pair_bytes": 29704,
+          "logical_work": 9197,
+          "result_bytes": 23,
+          "result_sha256": "adaeb6a64815835bb5b201860df3f532a97db457affbccbac18301caed60cb43"
+        },
+        "sequential": {
+          "intermediate_canonical_pair_bytes": 23,
+          "logical_work": 1361,
+          "result_bytes": 23,
+          "result_sha256": "adaeb6a64815835bb5b201860df3f532a97db457affbccbac18301caed60cb43"
+        }
+      },
+      "end_to_end_work": 19658,
+      "fresh_process": {
+        "fused": {
+          "after": {
+            "peak_B": 25702400,
+            "resident_B": 25702400
+          },
+          "before_stage": {
+            "peak_B": 25640960,
+            "resident_B": 25640960
+          },
+          "startup": {
+            "peak_B": 25636864,
+            "resident_B": 25636864
+          }
+        },
+        "sequential": {
+          "after": {
+            "peak_B": 25980928,
+            "resident_B": 25980928
+          },
+          "before_stage": {
+            "peak_B": 25972736,
+            "resident_B": 25972736
+          },
+          "startup": {
+            "peak_B": 25968640,
+            "resident_B": 25968640
+          }
+        }
+      },
+      "full_report_bytes": 30396,
+      "input_bytes": 15541,
+      "stages": {
+        "fused": {
+          "median_ms": 15.6998,
+          "median_peak_B": 48726,
+          "peak_trials_B": [
+            48726,
+            48726,
+            48726
+          ],
+          "time_trials_ms": [
+            17.8727,
+            15.6454,
+            15.6998
+          ]
+        },
+        "sequential": {
+          "median_ms": 3.1296,
+          "median_peak_B": 1766,
+          "peak_trials_B": [
+            1766,
+            1766,
+            1766
+          ],
+          "time_trials_ms": [
+            3.1296,
+            3.1106,
+            3.2847
+          ]
+        }
+      }
+    }
+  },
+  "method": "Both syntax paths validate input image vectors and paired structural replay. Stage timing and tracemalloc exclude prebuilt inputs and final serialization; certificate stages include parsing, both paths, digests and report serialization. Intermediate bytes are canonical expanded pair encodings, not live memory. RSS is process high-water and includes interpreter/inputs. No hard RSS bound or universal superiority. Compact output requires original request and verifier.",
+  "native": "UNMEASURED",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.3",
+  "repeats": 3,
+  "version": "0.8.2"
+}

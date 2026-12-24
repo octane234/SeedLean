@@ -1,0 +1,24 @@
+{
+  "changed_source_stages": [
+    "SubjectCore"
+  ],
+  "context_conversion": "NATIVE_PENDING",
+  "counts": {
+    "baseline_examples": 2143,
+    "baseline_theorems": 324,
+    "new_examples": 80,
+    "new_theorem_candidates": 28
+  },
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "NATIVE_PENDING_CHECKED_ENV_WF_CONTEXT",
+  "iota_preservation": "NATIVE_PENDING",
+  "multi_step_preservation": "NATIVE_PENDING",
+  "native_subject_specification": "UNVERIFIED",
+  "normalization": "UNPROVEN",
+  "python_implementation_soundness": "UNPROVEN",
+  "revision": "subject-1-lift-hotfix-1",
+  "specification_sha256": "cab06e3091e7edc5a59100bc6f44d5e09f292cac399b966c4d0a73c4e50a5fd8",
+  "theorem_statements_semantically_changed": 0,
+  "unchanged_fixture_stage_sources": 8,
+  "version": "0.8.9"
+}

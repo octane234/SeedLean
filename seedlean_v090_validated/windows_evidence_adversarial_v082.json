@@ -1,0 +1,72 @@
+{
+  "all_rejected_or_abstained": true,
+  "controls": 16,
+  "limitation": "Internal consistency checks reject these mutations; evidence is not cryptographically authenticated and native execution is not replayed here.",
+  "results": {
+    "axiom_tamper": {
+      "reason": "axiom map",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "bad_process_memory": {
+      "reason": "RSS fields",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "elapsed_zero": {
+      "reason": "elapsed time",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "missing_marker_rehashed": {
+      "reason": "missing, repeated, unexpected or misordered audit",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "soundness_overclaim": {
+      "reason": "status boundary",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "source_hash": {
+      "reason": "source identity",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "source_size": {
+      "reason": "source identity",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "warning_rehashed": {
+      "reason": "[propext, Quot.sound]\n'SeedLeanFormal.Naturality082.capture_counterexample' does not depend on any axioms\n'SeedLeanFormal.Naturality082.sequential_counterexample' does not depend on any axioms\nSEEDLEAN082_NATURALITY_SPEC_COMPLETE\nSEEDLEAN082_NATURALITY_FIXTURES_COMPLETE\n\nwarning: injected diagnostic",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "wrong_count": {
+      "reason": "native metadata",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "wrong_digest": {
+      "reason": "deterministic fields repeated_256",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "wrong_fixture": {
+      "reason": "fixture identity",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "wrong_lean": {
+      "reason": "Windows pinned Lean version",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "wrong_median": {
+      "reason": "median mismatch",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "wrong_prev_receipt": {
+      "reason": "historical binding",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "wrong_trial_count": {
+      "reason": "trial values",
+      "status": "REJECTED_OR_ABSTAINED"
+    },
+    "wrong_work": {
+      "reason": "deterministic fields repeated_256",
+      "status": "REJECTED_OR_ABSTAINED"
+    }
+  },
+  "version": "0.8.2"
+}

@@ -1,0 +1,125 @@
+{
+  "closed_executable_controls": "See formal_audit_results.json; finite checks only",
+  "generated_examples": 233,
+  "remaining_obligations": [
+    "Native Lean compilation and axiom audit for all new proof candidates",
+    "Refinement from actual Python term operations to Lean model, including signed shifts and budgets",
+    "Well-formed context and environment semantics",
+    "Dependent typing substitution lemma and full subject reduction",
+    "WHNF and conversion correctness, termination/completeness within a precisely defined resource contract",
+    "Correctness of Python inference and admission algorithms",
+    "Independent NbE refinement",
+    "Soundness/consistency of the full type theory and translation into Lean",
+    "Formal verification of codecs, storage, provenance and native audit harness"
+  ],
+  "theorems": [
+    {
+      "name": "scoped_reflect",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "scope_mono",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "lift_zero",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "lift_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "lift_above_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "subst_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "beta_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "recType_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "piLevel_prop",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "piLevel_type",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "iota_zero_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "iota_succ_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "admission_has_type",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "checked_env_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "preflight_sound",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "identity_typing",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "ctxLookup_bound",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "typing_term_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "untyped_conversion_counterexample",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "identity_statement_typing",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "identity_admissible",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "subst_above_scope",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "simpleType_closed",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "simpleType_sort",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "simpleLookup_embed",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "simpleInfer_sound",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    },
+    {
+      "name": "simpleAdmission_sound",
+      "status": "UNVERIFIED_NATIVE_LEAN_PENDING"
+    }
+  ]
+}

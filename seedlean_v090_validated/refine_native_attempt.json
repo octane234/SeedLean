@@ -1,0 +1,5 @@
+{
+  "status": "ABSTAIN",
+  "reason": "Lean unavailable; native refinement UNVERIFIED",
+  "native_formal_replay": "UNVERIFIED"
+}

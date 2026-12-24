@@ -1,0 +1,133 @@
+﻿{
+  "fixtures": {
+    "16": {
+      "compact": {
+        "median_ms": 11.6212,
+        "median_peak_B": 29723,
+        "peak_trials_B": [
+          29705,
+          29739,
+          29723
+        ],
+        "time_trials_ms": [
+          11.6798,
+          11.5804,
+          11.6212
+        ]
+      },
+      "compact_report_bytes": 595,
+      "deterministic": {
+        "common_bytes": 25,
+        "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+        "logical_work": 9383,
+        "pi_projection": "DUAL_ACCEPT",
+        "steps": 16,
+        "witness_sha256": "6d8466548cb9b8fbc1cf2e36473fe9af586dfe7106479cb995b6c2f5c2741b9c"
+      },
+      "full": {
+        "median_ms": 13.4563,
+        "median_peak_B": 29795,
+        "peak_trials_B": [
+          29811,
+          29795,
+          29729
+        ],
+        "time_trials_ms": [
+          14.2541,
+          13.4563,
+          12.3227
+        ]
+      },
+      "full_report_bytes": 928,
+      "input_bytes": 706
+    },
+    "32": {
+      "compact": {
+        "median_ms": 41.2118,
+        "median_peak_B": 52824,
+        "peak_trials_B": [
+          52876,
+          52824,
+          52772
+        ],
+        "time_trials_ms": [
+          55.0449,
+          41.2118,
+          41.151
+        ]
+      },
+      "compact_report_bytes": 596,
+      "deterministic": {
+        "common_bytes": 25,
+        "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+        "logical_work": 37175,
+        "pi_projection": "DUAL_ACCEPT",
+        "steps": 32,
+        "witness_sha256": "6bfb10820303d63816a5998febb1ed7adf233eefcb7293fc2e4ba9a4d9c9dce1"
+      },
+      "full": {
+        "median_ms": 41.4085,
+        "median_peak_B": 52772,
+        "peak_trials_B": [
+          52882,
+          52772,
+          52772
+        ],
+        "time_trials_ms": [
+          41.4085,
+          41.2768,
+          46.2366
+        ]
+      },
+      "full_report_bytes": 977,
+      "input_bytes": 1282
+    },
+    "4": {
+      "compact": {
+        "median_ms": 1.4697,
+        "median_peak_B": 10904,
+        "peak_trials_B": [
+          10886,
+          10920,
+          10904
+        ],
+        "time_trials_ms": [
+          1.4676,
+          1.4902,
+          1.4697
+        ]
+      },
+      "compact_report_bytes": 593,
+      "deterministic": {
+        "common_bytes": 25,
+        "common_sha256": "721367769aee007a25a271b6de1ab4231e2375affbae9edef2c506a2bc5a46ea",
+        "logical_work": 635,
+        "pi_projection": "DUAL_ACCEPT",
+        "steps": 4,
+        "witness_sha256": "1a9617e8d1232b4bfe9be94308596c5d0e59a647751e95142921c996de9d2129"
+      },
+      "full": {
+        "median_ms": 1.6312,
+        "median_peak_B": 10976,
+        "peak_trials_B": [
+          10992,
+          10976,
+          10952
+        ],
+        "time_trials_ms": [
+          1.8623,
+          1.6312,
+          1.5443
+        ]
+      },
+      "full_report_bytes": 890,
+      "input_bytes": 274
+    }
+  },
+  "method": "Separate untraced timing and tracemalloc trials; prebuilt input excluded. Both variants replay identical beta and projected witnesses. Compact drops common term and projection paths; not proof compression or hard RSS bound.",
+  "native": "UNMEASURED",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.3",
+  "repeats": 3,
+  "version": "0.8.6"
+}

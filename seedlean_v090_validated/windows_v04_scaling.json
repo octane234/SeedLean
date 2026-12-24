@@ -1,0 +1,558 @@
+{
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "timing_repeats": 1,
+  "memory_repeats": 1,
+  "process_repeats": 1,
+  "rss_method": "Linux /proc/self/status VmHWM; Windows PeakWorkingSetSize; other platforms portable ru_maxrss",
+  "cache_capacity": 32,
+  "method": "separate warm timing and tracemalloc trials; no fingerprints in timed checks; preflight includes disk snapshot and structural decoding; check_with_prebuilt_plan excludes allocation of plan and disk snapshot; RSS fresh child incl imports; peak RSS is a high-water mark, not additive; source and DAG retain environments, stream returns summary only; stage peaks not additive; logical work excludes decoding and cache overhead",
+  "fixtures": {
+    "repeat_128": {
+      "text_bytes": 8320,
+      "dag_bytes": 1369,
+      "stream_bytes": 13128,
+      "stream_sha256": "e9540736f912ff37752e1b475ba7c9bfa588365553679d1ea2cfb4fa1ff22fe7",
+      "declarations": 128,
+      "theorems": 128,
+      "work_units": 4096,
+      "max_frame_bytes": 98,
+      "max_frame_unique_nodes": 7,
+      "plan": {
+        "edges": 0,
+        "live_peak": 1,
+        "live_expanded_peak": 10
+      },
+      "source": {
+        "median_ms": 8.275,
+        "median_traced_peak_B": 258019,
+        "median_traced_retained_B": 116483
+      },
+      "dag": {
+        "median_ms": 5.732,
+        "median_traced_peak_B": 134356,
+        "median_traced_retained_B": 33096
+      },
+      "stream": {
+        "median_ms": 45.818,
+        "median_traced_peak_B": 315125,
+        "median_traced_retained_B": 13632
+      },
+      "preflight_only": {
+        "median_ms": 21.898,
+        "median_traced_peak_B": 311264,
+        "median_traced_retained_B": 44448
+      },
+      "check_with_prebuilt_plan": {
+        "median_ms": 22.203,
+        "median_traced_peak_B": 11315,
+        "median_traced_retained_B": 8088
+      },
+      "stream_counters": {
+        "declarations": 128,
+        "theorems": 128,
+        "declared_axioms": 0,
+        "work_units": 4096,
+        "fingerprints": {},
+        "policy": "live",
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000
+        },
+        "stream_bytes": 13128,
+        "expanded_nodes": 1280,
+        "dependency_edges": 0,
+        "conservative_live_peak": 1,
+        "conservative_live_expanded_peak": 10,
+        "env_cache_peak_entries": 1,
+        "env_cache_peak_expanded": 10,
+        "env_cache_hits": 0,
+        "env_cache_misses": 0,
+        "env_cache_evictions": 128,
+        "dead_evictions": 128,
+        "reloads": 0,
+        "reload_bytes": 0,
+        "infer_cache_peak_entries": 0,
+        "infer_cache_peak_expanded": 0,
+        "infer_cache_hits": 0,
+        "infer_cache_evictions": 0,
+        "saved_infer_work": 0
+      },
+      "dag_process": {
+        "startup_peak_B": 25870336,
+        "process_peak_B": 25870336,
+        "declarations": 128
+      },
+      "stream_process": {
+        "startup_peak_B": 25292800,
+        "process_peak_B": 25292800,
+        "declarations": 128
+      }
+    },
+    "chain_128": {
+      "text_bytes": 3704,
+      "dag_bytes": 2382,
+      "stream_bytes": 12104,
+      "stream_sha256": "be1a9dcf785379032be723f27a1fb71293729316845f332428c04cb1dd2e2e87",
+      "declarations": 128,
+      "theorems": 0,
+      "work_units": 897,
+      "max_frame_bytes": 93,
+      "max_frame_unique_nodes": 2,
+      "plan": {
+        "edges": 127,
+        "live_peak": 128,
+        "live_expanded_peak": 256
+      },
+      "source": {
+        "median_ms": 4.394,
+        "median_traced_peak_B": 192693,
+        "median_traced_retained_B": 51630
+      },
+      "dag": {
+        "median_ms": 5.737,
+        "median_traced_peak_B": 135369,
+        "median_traced_retained_B": 46383
+      },
+      "stream": {
+        "median_ms": 35.005,
+        "median_traced_peak_B": 337536,
+        "median_traced_retained_B": 28288
+      },
+      "preflight_only": {
+        "median_ms": 14.431,
+        "median_traced_peak_B": 317337,
+        "median_traced_retained_B": 50713
+      },
+      "check_with_prebuilt_plan": {
+        "median_ms": 20.435,
+        "median_traced_peak_B": 27181,
+        "median_traced_retained_B": 15848
+      },
+      "stream_counters": {
+        "declarations": 128,
+        "theorems": 0,
+        "declared_axioms": 0,
+        "work_units": 897,
+        "fingerprints": {},
+        "policy": "live",
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000
+        },
+        "stream_bytes": 12104,
+        "expanded_nodes": 256,
+        "dependency_edges": 127,
+        "conservative_live_peak": 128,
+        "conservative_live_expanded_peak": 256,
+        "env_cache_peak_entries": 32,
+        "env_cache_peak_expanded": 64,
+        "env_cache_hits": 159,
+        "env_cache_misses": 95,
+        "env_cache_evictions": 223,
+        "dead_evictions": 32,
+        "reloads": 95,
+        "reload_bytes": 8547,
+        "infer_cache_peak_entries": 0,
+        "infer_cache_peak_expanded": 0,
+        "infer_cache_hits": 0,
+        "infer_cache_evictions": 0,
+        "saved_infer_work": 0
+      },
+      "dag_process": {
+        "startup_peak_B": 25985024,
+        "process_peak_B": 25985024,
+        "declarations": 128
+      },
+      "stream_process": {
+        "startup_peak_B": 25927680,
+        "process_peak_B": 25927680,
+        "declarations": 128
+      }
+    },
+    "fanout_128": {
+      "text_bytes": 3616,
+      "dag_bytes": 1624,
+      "stream_bytes": 12776,
+      "stream_sha256": "55e54308ec8fa294f13e86a0cf4b7ce4ebff0be4ca386e7c724ab69ad8da4cea",
+      "declarations": 128,
+      "theorems": 0,
+      "work_units": 1056,
+      "max_frame_bytes": 98,
+      "max_frame_unique_nodes": 2,
+      "plan": {
+        "edges": 96,
+        "live_peak": 33,
+        "live_expanded_peak": 66
+      },
+      "source": {
+        "median_ms": 4.196,
+        "median_traced_peak_B": 197215,
+        "median_traced_retained_B": 56179
+      },
+      "dag": {
+        "median_ms": 4.343,
+        "median_traced_peak_B": 134611,
+        "median_traced_retained_B": 35821
+      },
+      "stream": {
+        "median_ms": 33.658,
+        "median_traced_peak_B": 335138,
+        "median_traced_retained_B": 26360
+      },
+      "preflight_only": {
+        "median_ms": 14.129,
+        "median_traced_peak_B": 315536,
+        "median_traced_retained_B": 48960
+      },
+      "check_with_prebuilt_plan": {
+        "median_ms": 18.66,
+        "median_traced_peak_B": 26624,
+        "median_traced_retained_B": 15656
+      },
+      "stream_counters": {
+        "declarations": 128,
+        "theorems": 0,
+        "declared_axioms": 0,
+        "work_units": 1056,
+        "fingerprints": {},
+        "policy": "live",
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000
+        },
+        "stream_bytes": 12776,
+        "expanded_nodes": 256,
+        "dependency_edges": 96,
+        "conservative_live_peak": 33,
+        "conservative_live_expanded_peak": 66,
+        "env_cache_peak_entries": 32,
+        "env_cache_peak_expanded": 64,
+        "env_cache_hits": 127,
+        "env_cache_misses": 65,
+        "env_cache_evictions": 193,
+        "dead_evictions": 128,
+        "reloads": 65,
+        "reload_bytes": 5655,
+        "infer_cache_peak_entries": 0,
+        "infer_cache_peak_expanded": 0,
+        "infer_cache_hits": 0,
+        "infer_cache_evictions": 0,
+        "saved_infer_work": 0
+      },
+      "dag_process": {
+        "startup_peak_B": 25530368,
+        "process_peak_B": 25530368,
+        "declarations": 128
+      },
+      "stream_process": {
+        "startup_peak_B": 25993216,
+        "process_peak_B": 25993216,
+        "declarations": 128
+      }
+    },
+    "repeat_512": {
+      "text_bytes": 33280,
+      "dag_bytes": 5209,
+      "stream_bytes": 52296,
+      "stream_sha256": "de2728101f78b548844d751759c34ed1c560801b6f227f7d16d6742e89a5cd52",
+      "declarations": 512,
+      "theorems": 512,
+      "work_units": 16384,
+      "max_frame_bytes": 98,
+      "max_frame_unique_nodes": 7,
+      "plan": {
+        "edges": 0,
+        "live_peak": 1,
+        "live_expanded_peak": 10
+      },
+      "source": {
+        "median_ms": 35.582,
+        "median_traced_peak_B": 598899,
+        "median_traced_retained_B": 457475
+      },
+      "dag": {
+        "median_ms": 19.344,
+        "median_traced_peak_B": 167748,
+        "median_traced_retained_B": 122208
+      },
+      "stream": {
+        "median_ms": 166.442,
+        "median_traced_peak_B": 441744,
+        "median_traced_retained_B": 13760
+      },
+      "preflight_only": {
+        "median_ms": 81.587,
+        "median_traced_peak_B": 441680,
+        "median_traced_retained_B": 168960
+      },
+      "check_with_prebuilt_plan": {
+        "median_ms": 87.952,
+        "median_traced_peak_B": 11171,
+        "median_traced_retained_B": 8280
+      },
+      "stream_counters": {
+        "declarations": 512,
+        "theorems": 512,
+        "declared_axioms": 0,
+        "work_units": 16384,
+        "fingerprints": {},
+        "policy": "live",
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000
+        },
+        "stream_bytes": 52296,
+        "expanded_nodes": 5120,
+        "dependency_edges": 0,
+        "conservative_live_peak": 1,
+        "conservative_live_expanded_peak": 10,
+        "env_cache_peak_entries": 1,
+        "env_cache_peak_expanded": 10,
+        "env_cache_hits": 0,
+        "env_cache_misses": 0,
+        "env_cache_evictions": 512,
+        "dead_evictions": 512,
+        "reloads": 0,
+        "reload_bytes": 0,
+        "infer_cache_peak_entries": 0,
+        "infer_cache_peak_expanded": 0,
+        "infer_cache_hits": 0,
+        "infer_cache_evictions": 0,
+        "saved_infer_work": 0
+      },
+      "dag_process": {
+        "startup_peak_B": 25595904,
+        "process_peak_B": 25595904,
+        "declarations": 512
+      },
+      "stream_process": {
+        "startup_peak_B": 25870336,
+        "process_peak_B": 25870336,
+        "declarations": 512
+      }
+    },
+    "chain_512": {
+      "text_bytes": 14840,
+      "dag_bytes": 9678,
+      "stream_bytes": 48200,
+      "stream_sha256": "e69eb4fdb42e0f4a9a7e23088460f03f142557557319b973824a82980379ac7a",
+      "declarations": 512,
+      "theorems": 0,
+      "work_units": 3585,
+      "max_frame_bytes": 93,
+      "max_frame_unique_nodes": 2,
+      "plan": {
+        "edges": 511,
+        "live_peak": 512,
+        "live_expanded_peak": 1024
+      },
+      "source": {
+        "median_ms": 14.755,
+        "median_traced_peak_B": 341249,
+        "median_traced_retained_B": 200290
+      },
+      "dag": {
+        "median_ms": 22.647,
+        "median_traced_peak_B": 369232,
+        "median_traced_retained_B": 181183
+      },
+      "stream": {
+        "median_ms": 139.652,
+        "median_traced_peak_B": 478216,
+        "median_traced_retained_B": 50080
+      },
+      "preflight_only": {
+        "median_ms": 49.331,
+        "median_traced_peak_B": 464425,
+        "median_traced_retained_B": 191705
+      },
+      "check_with_prebuilt_plan": {
+        "median_ms": 89.129,
+        "median_traced_peak_B": 28245,
+        "median_traced_retained_B": 17000
+      },
+      "stream_counters": {
+        "declarations": 512,
+        "theorems": 0,
+        "declared_axioms": 0,
+        "work_units": 3585,
+        "fingerprints": {},
+        "policy": "live",
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000
+        },
+        "stream_bytes": 48200,
+        "expanded_nodes": 1024,
+        "dependency_edges": 511,
+        "conservative_live_peak": 512,
+        "conservative_live_expanded_peak": 1024,
+        "env_cache_peak_entries": 32,
+        "env_cache_peak_expanded": 64,
+        "env_cache_hits": 543,
+        "env_cache_misses": 479,
+        "env_cache_evictions": 991,
+        "dead_evictions": 32,
+        "reloads": 479,
+        "reload_bytes": 43107,
+        "infer_cache_peak_entries": 0,
+        "infer_cache_peak_expanded": 0,
+        "infer_cache_hits": 0,
+        "infer_cache_evictions": 0,
+        "saved_infer_work": 0
+      },
+      "dag_process": {
+        "startup_peak_B": 25989120,
+        "process_peak_B": 25989120,
+        "declarations": 512
+      },
+      "stream_process": {
+        "startup_peak_B": 25673728,
+        "process_peak_B": 25673728,
+        "declarations": 512
+      }
+    },
+    "fanout_512": {
+      "text_bytes": 14464,
+      "dag_bytes": 6242,
+      "stream_bytes": 50888,
+      "stream_sha256": "93f6186417220a518697474f50bf898f4d58293ba1340702c5fe4574874f43d5",
+      "declarations": 512,
+      "theorems": 0,
+      "work_units": 4224,
+      "max_frame_bytes": 98,
+      "max_frame_unique_nodes": 2,
+      "plan": {
+        "edges": 384,
+        "live_peak": 129,
+        "live_expanded_peak": 258
+      },
+      "source": {
+        "median_ms": 14.279,
+        "median_traced_peak_B": 359651,
+        "median_traced_retained_B": 218727
+      },
+      "dag": {
+        "median_ms": 14.916,
+        "median_traced_peak_B": 211375,
+        "median_traced_retained_B": 135741
+      },
+      "stream": {
+        "median_ms": 126.169,
+        "median_traced_peak_B": 476058,
+        "median_traced_retained_B": 42904
+      },
+      "preflight_only": {
+        "median_ms": 48.895,
+        "median_traced_peak_B": 462416,
+        "median_traced_retained_B": 189696
+      },
+      "check_with_prebuilt_plan": {
+        "median_ms": 79.165,
+        "median_traced_peak_B": 26912,
+        "median_traced_retained_B": 16040
+      },
+      "stream_counters": {
+        "declarations": 512,
+        "theorems": 0,
+        "declared_axioms": 0,
+        "work_units": 4224,
+        "fingerprints": {},
+        "policy": "live",
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000
+        },
+        "stream_bytes": 50888,
+        "expanded_nodes": 1024,
+        "dependency_edges": 384,
+        "conservative_live_peak": 129,
+        "conservative_live_expanded_peak": 258,
+        "env_cache_peak_entries": 32,
+        "env_cache_peak_expanded": 64,
+        "env_cache_hits": 414,
+        "env_cache_misses": 354,
+        "env_cache_evictions": 866,
+        "dead_evictions": 512,
+        "reloads": 354,
+        "reload_bytes": 30798,
+        "infer_cache_peak_entries": 0,
+        "infer_cache_peak_expanded": 0,
+        "infer_cache_hits": 0,
+        "infer_cache_evictions": 0,
+        "saved_infer_work": 0
+      },
+      "dag_process": {
+        "startup_peak_B": 25923584,
+        "process_peak_B": 25923584,
+        "declarations": 512
+      },
+      "stream_process": {
+        "startup_peak_B": 25395200,
+        "process_peak_B": 25710592,
+        "declarations": 512
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "all_fingerprints_match": true,
+  "all_mutations_rejected_or_abstained": true,
+  "evidence_mutation_controls": 19,
+  "exact_abstentions": 29,
+  "exact_supported": 2,
+  "external_meaning": "UNVERIFIED",
+  "fingerprints_replayed": 31,
+  "hotfix_files_byte_identical": 375,
+  "local_benchmark_consistency": "ACCEPT",
+  "native_evidence": {
+    "axiom_free_theorems": 10,
+    "completed_stages": 36,
+    "core_olean_sha256_reported": "fd05cc1c45d2e9996d90bee6b493c5a08d72d26871b3e3d5895da88c3e275e73",
+    "counts": {
+      "baseline_examples": 1431,
+      "baseline_theorems": 150,
+      "new_examples": 175,
+      "new_theorem_candidates": 25
+    },
+    "external_meaning": "UNVERIFIED",
+    "general_raw_subject_reduction": "UNPROVEN",
+    "historical_native_reduction_specification": "ACCEPT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_execution_repeated_here": false,
+    "native_measurements_repeated_here": false,
+    "new_axiom_free_names": [
+      "SeedLeanFormal.Reduction084.raw_step_conversion"
+    ],
+    "new_axiom_free_theorems": 1,
+    "python_implementation_soundness": "UNPROVEN",
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "c9e6a30eb893885a9baff5a537f7fcbad13e9d943266511e662d45c9b36c92ae",
+    "restricted_subject_reduction": "ACCEPT_LOCALLY_JUSTIFIED",
+    "sorryAx_dependent_theorems": 0,
+    "source_bytes": 885919,
+    "source_sha256": "d3573c4eb60ed2237c0477f6ea53deeb8ebb1f2c277d3b248fed535d8531ce30",
+    "successful_stage_elapsed_s_reported": 328.338417399209,
+    "total_axiom_audits": 175,
+    "total_formal_examples": 1606,
+    "unchanged_prefix_stages": 35
+  },
+  "native_execution_repeated_here": false,
+  "original_v084_files_byte_identical": 365,
+  "python_implementation_soundness": "UNPROVEN",
+  "regression_result": "OK",
+  "regression_tests": 793,
+  "release_state": "VALIDATED_REPORTED_WINDOWS_NATIVE",
+  "replay_matches_frozen_bytes": true,
+  "version": "0.8.4",
+  "windows_benchmark_status": "NOT_SUPPLIED"
+}

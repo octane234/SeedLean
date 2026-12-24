@@ -1,0 +1,120 @@
+{
+  "all_31_fingerprints_match": true,
+  "all_tests_passed": true,
+  "audit": {
+    "beta_delta_confluence": "NATIVE_PENDING_CLOSED_VALUES",
+    "beta_delta_pi_injectivity": "NATIVE_PENDING_CLOSED_VALUES",
+    "counts": {
+      "baseline_examples": 1832,
+      "baseline_theorems": 239,
+      "new_examples": 136,
+      "new_theorem_candidates": 50
+    },
+    "external_meaning": "UNVERIFIED",
+    "general_raw_subject_reduction": "UNPROVEN",
+    "historical_v086_receipt_sha256": "17dcfcc5fd2676eafb2e32ca50dc606a8a22f0e5d8bcfdcdb79e64af27c95896",
+    "native_parallel_specification": "UNVERIFIED",
+    "pi_injectivity": "UNPROVEN",
+    "python_implementation_soundness": "UNPROVEN",
+    "raw_confluence": "UNPROVEN",
+    "source_bytes": 1118139,
+    "source_sha256": "03f53ba26ef2fc747d0994ade355720401b804132afa0924b020a4fc18706edd",
+    "stage_count": 60,
+    "typing_uniqueness": "CONDITIONAL_ON_FULL_RIGIDITY",
+    "version": "0.8.7"
+  },
+  "baseline_archive_sha256": "3bd70bfaa0b1cad9ab57ce2c1f5e0bb2243e93c8d189646aa38623b502785924",
+  "baseline_files_preserved": 478,
+  "benchmark": {
+    "scales": {
+      "develop_16": {
+        "compact_median_peak_B": 26660,
+        "compact_report_bytes": 562,
+        "deterministic": {
+          "finite_triangle": "NOT_CHECKED",
+          "logical_work": 969,
+          "outcomes": null,
+          "result_bytes": 269,
+          "result_sha256": "cf8f6b5118cf2d4b9600899ea3d82caec4067d3406fcb0eca0d69e0beecb4add"
+        },
+        "full_median_peak_B": 26792,
+        "full_report_bytes": 844
+      },
+      "develop_32": {
+        "compact_median_peak_B": 43756,
+        "compact_report_bytes": 563,
+        "deterministic": {
+          "finite_triangle": "NOT_CHECKED",
+          "logical_work": 2409,
+          "outcomes": null,
+          "result_bytes": 509,
+          "result_sha256": "c6aba115b924cdb55a2bf9ad02623f1f3cf4fa1302cae8ababb38571ec0e22c4"
+        },
+        "full_median_peak_B": 43756,
+        "full_report_bytes": 1085
+      },
+      "develop_4": {
+        "compact_median_peak_B": 10716,
+        "compact_report_bytes": 561,
+        "deterministic": {
+          "finite_triangle": "NOT_CHECKED",
+          "logical_work": 225,
+          "outcomes": null,
+          "result_bytes": 95,
+          "result_sha256": "5dc5c40d08b2d73531184c786bf63e72a7915c1f9dfa9dd12dbc011e7b132f25"
+        },
+        "full_median_peak_B": 10836,
+        "full_report_bytes": 669
+      },
+      "triangle_1": {
+        "compact_median_peak_B": 9195,
+        "compact_report_bytes": 554,
+        "deterministic": {
+          "finite_triangle": "ACCEPT",
+          "logical_work": 346,
+          "outcomes": 4,
+          "result_bytes": 53,
+          "result_sha256": "2fc52b5f3537a9dfb9ca086bab8ad173304d01c9eb6a146ce76ddc0a237d6a8f"
+        },
+        "full_median_peak_B": 9195,
+        "full_report_bytes": 620
+      },
+      "triangle_3": {
+        "compact_median_peak_B": 16267,
+        "compact_report_bytes": 556,
+        "deterministic": {
+          "finite_triangle": "ACCEPT",
+          "logical_work": 3750,
+          "outcomes": 16,
+          "result_bytes": 81,
+          "result_sha256": "a6eeac12981b9cb096606031f9eedfa1637cdae61c38d551b004293915e53c5a"
+        },
+        "full_median_peak_B": 16267,
+        "full_report_bytes": 650
+      },
+      "triangle_5": {
+        "compact_median_peak_B": 35911,
+        "compact_report_bytes": 558,
+        "deterministic": {
+          "finite_triangle": "ACCEPT",
+          "logical_work": 42232,
+          "outcomes": 64,
+          "result_bytes": 109,
+          "result_sha256": "582247bb16d2e4c7253274c4ebdbd0625f122e49c39c9fcbfd61391aca9df8c0"
+        },
+        "full_median_peak_B": 36123,
+        "full_report_bytes": 680
+      }
+    }
+  },
+  "exact_abstentions": 29,
+  "exact_supported_closures": 2,
+  "historical_formal_audits": 239,
+  "historical_formal_examples": 1832,
+  "native_execution_repeated_here": false,
+  "new_python_tests": 25,
+  "parallel_triangle_cases": 66,
+  "python_tests": 873,
+  "status": "CANDIDATE_NATIVE_PENDING",
+  "version": "0.8.7"
+}

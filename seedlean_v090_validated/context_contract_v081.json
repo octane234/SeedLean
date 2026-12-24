@@ -1,0 +1,178 @@
+{
+  "base_native_receipt_sha256": "389c398c9f13fd0fa316056f21a7b2908a0d45721217f573adbf90a47548d419",
+  "base_zip_sha256": "e60548623a87c003c6bfb2e15966bb22aec6d9002a66c6ef3ed8e8f810a1d1fc",
+  "candidate_counts": {
+    "baseline_examples": 338,
+    "baseline_theorems": 51,
+    "new_examples": 204,
+    "new_theorem_candidates": 28
+  },
+  "external_meaning": "UNVERIFIED",
+  "fingerprints": 31,
+  "fresh_native_execution_in_packaging_environment": "UNAVAILABLE",
+  "general_dependent_soundness": "UNPROVEN",
+  "general_typed_substitution": "UNPROVEN",
+  "historical_native_evidence": {
+    "axiom_free_theorems": 6,
+    "counts": {
+      "baseline_examples": 338,
+      "baseline_theorems": 51,
+      "new_examples": 204,
+      "new_theorem_candidates": 28
+    },
+    "elapsed_s_reported": 47.52032070001587,
+    "external_meaning": "UNVERIFIED",
+    "general_typed_substitution": "UNPROVEN",
+    "historical_native_context_specification": "ACCEPT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_execution_repeated_here": false,
+    "new_axiom_free_theorems": 0,
+    "python_implementation_soundness": "UNPROVEN",
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "eed351d31723cdfdd9986ce2724a0f9e63d1f1638d265bc9e54d64f3cc2dfa3d",
+    "sorryAx_dependent_theorems": 0,
+    "source_bytes": 266527,
+    "source_sha256": "ecb66f8a594f2eb28de25bc477f291fe59f86fad0d804eb8c3a313dd4965415c",
+    "total_axiom_audits": 79
+  },
+  "local_lean_attempt": "ABSTAIN: executable unavailable",
+  "new_file_hashes": {
+    "ContextAlgebra_v081.lean": "586472cd15fe85b2eb671fca02290aeca80b1b124cbc57a725916026eb0815f5",
+    "SeedLean081_ContextAudit.lean": "ecb66f8a594f2eb28de25bc477f291fe59f86fad0d804eb8c3a313dd4965415c",
+    "audit_windows_evidence_controls_v081.py": "352918da2f00224d7e85589818bad04e206969b0863c75b20ca32aa9376b44ec",
+    "benchmark_context081.py": "61708cd5cf7feba0c39a4e7710252db8746747059592683a6d44db42d7756add",
+    "context_audit.py": "af5a194aa899530bd29b93631a4d6fb5001cdc8b5cbfb6850a185a2232428390",
+    "context_fixtures.py": "3071ffcd4050a71a497e0327e008eab9afc7f7ab8d6348db54389a78bdc96d8a",
+    "seedlean_context.py": "8d906e14fdb8df0c58fcf241de7ad26dd301bc5366f0febd33782f27bddf9ece",
+    "test_context081.py": "6ecc09a1efca94598094cc4ad10887d27e87b62c669c0afcd7c9b84b406c983d",
+    "verify_windows_evidence_v081.py": "da6494a483a4e7a8253a9cf903f4c593b7c760fef8f8531e70332f894c652885",
+    "windows_context_benchmark_v081.json": "4154e088040550ba0c4f41ab84ca766e948d6f40e24f69a7d2e1a9289af43dc3",
+    "windows_context_v081_probe.json": "eed351d31723cdfdd9986ce2724a0f9e63d1f1638d265bc9e54d64f3cc2dfa3d",
+    "windows_evidence_adversarial_v081.json": "09de442a24a8dc219bb9adcf6e1f5a3c2a365003bd9c0ea0eb11c78fa3d06d6f",
+    "windows_evidence_consistency_v081.json": "6f818a633a1e390d2b42eecfc942ba0f54cc105a26499b373faa399007eb3ba2"
+  },
+  "new_formal_status": "HISTORICAL_ACCEPT",
+  "new_regression_tests": 48,
+  "new_theorem_candidates": [
+    "map_scope",
+    "map_above_scope",
+    "map_lift",
+    "map_identity",
+    "map_head_subst",
+    "ctxLookup_append",
+    "typing_tail_weakening",
+    "wellformed_tail_append",
+    "subst_lift_cancel",
+    "head_variable_beta",
+    "map_sort",
+    "map_constant",
+    "map_pi",
+    "map_lam",
+    "map_app",
+    "map_conv",
+    "exactAt_sound",
+    "exactForm_sound",
+    "exactWF_sound",
+    "checkImages_sound",
+    "checked_image_lookup",
+    "mapCheck_sound",
+    "checked_map_variable",
+    "checked_map_regularity",
+    "checked_map_scopes",
+    "betaCheck_sound",
+    "scoped_bad_context",
+    "wrong_typed_image"
+  ],
+  "prior_native_status": "HISTORICAL_ACCEPT",
+  "prior_tests": 595,
+  "profile": "exact-primitive-context-map-recheck-v1",
+  "python_implementation_soundness": "UNPROVEN",
+  "version": "0.8.1",
+  "windows_benchmark_evidence": {
+    "benchmark_consistency": "ACCEPT",
+    "benchmark_sha256": "4154e088040550ba0c4f41ab84ca766e948d6f40e24f69a7d2e1a9289af43dc3",
+    "fixtures": {
+      "large": {
+        "deterministic_fields_matched": 8,
+        "fields": {
+          "compact_report_bytes": 520,
+          "full_report_bytes": 34076,
+          "hole_occurrences": 64,
+          "kernel_work": 9053,
+          "logical_work": 39815,
+          "mapped_output_pair_bytes": 33529,
+          "oracle_work": 78982,
+          "source_requests_bytes": 4659
+        },
+        "median_ms_reported": {
+          "compact_report": 112.71584999999999,
+          "full_report": 113.66990000000001
+        },
+        "median_peak_B_reported": {
+          "compact_report": 198374.0,
+          "full_report": 244530.0
+        },
+        "process_peak_B_reported": {
+          "compact_report": 25673728,
+          "full_report": 25714688
+        }
+      },
+      "medium": {
+        "deterministic_fields_matched": 8,
+        "fields": {
+          "compact_report_bytes": 517,
+          "full_report_bytes": 5977,
+          "hole_occurrences": 16,
+          "kernel_work": 1653,
+          "logical_work": 7095,
+          "mapped_output_pair_bytes": 5433,
+          "oracle_work": 8818,
+          "source_requests_bytes": 1403
+        },
+        "median_ms_reported": {
+          "compact_report": 19.66995,
+          "full_report": 18.1254
+        },
+        "median_peak_B_reported": {
+          "compact_report": 62688.0,
+          "full_report": 62897.0
+        },
+        "process_peak_B_reported": {
+          "compact_report": 25620480,
+          "full_report": 25427968
+        }
+      },
+      "small": {
+        "deterministic_fields_matched": 8,
+        "fields": {
+          "compact_report_bytes": 514,
+          "full_report_bytes": 1158,
+          "hole_occurrences": 4,
+          "kernel_work": 253,
+          "logical_work": 1039,
+          "mapped_output_pair_bytes": 617,
+          "oracle_work": 598,
+          "source_requests_bytes": 451
+        },
+        "median_ms_reported": {
+          "compact_report": 2.82435,
+          "full_report": 3.1948499999999997
+        },
+        "median_peak_B_reported": {
+          "compact_report": 24301.0,
+          "full_report": 24580.5
+        },
+        "process_peak_B_reported": {
+          "compact_report": 25300992,
+          "full_report": 25276416
+        }
+      }
+    },
+    "note": "Deterministic counters and byte sizes regenerated; trial medians checked. No independent Windows timing or RSS attestation.",
+    "platform_reported": "Windows-11-10.0.26200-SP0",
+    "python_reported": "3.14.3",
+    "repeats_reported": 2,
+    "windows_measurement_repeated_here": false
+  }
+}

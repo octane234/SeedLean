@@ -1,0 +1,226 @@
+{
+  "fixtures": {
+    "develop_16": {
+      "compact": {
+        "median_ms": 0.9881055000000001,
+        "median_peak_B": 41887.5,
+        "peak_trials_B": [
+          41901,
+          41874
+        ],
+        "time_trials_ms": [
+          1.075242,
+          0.900969
+        ]
+      },
+      "compact_report_bytes": 608,
+      "deterministic": {
+        "finite_triangle": "NOT_CHECKED",
+        "logical_work": 1821,
+        "outcomes": null,
+        "result_bytes": 536,
+        "result_sha256": "4da481f6c1aaa4f6416bbb35a22b5f1824f25be976e0b94c280ef34af3820d51"
+      },
+      "full": {
+        "median_ms": 0.9099875,
+        "median_peak_B": 41959.5,
+        "peak_trials_B": [
+          41981,
+          41938
+        ],
+        "time_trials_ms": [
+          0.867939,
+          0.952036
+        ]
+      },
+      "full_report_bytes": 1157,
+      "input_bytes": 2125
+    },
+    "develop_32": {
+      "compact": {
+        "median_ms": 1.90552,
+        "median_peak_B": 71231.0,
+        "peak_trials_B": [
+          71231,
+          71231
+        ],
+        "time_trials_ms": [
+          1.867067,
+          1.943973
+        ]
+      },
+      "compact_report_bytes": 608,
+      "deterministic": {
+        "finite_triangle": "NOT_CHECKED",
+        "logical_work": 3981,
+        "outcomes": null,
+        "result_bytes": 904,
+        "result_sha256": "ca2b46551491db25095b0c24f53a24a2cdee4ccf0157884fca7d1a78f3846566"
+      },
+      "full": {
+        "median_ms": 1.8711929999999999,
+        "median_peak_B": 71271.0,
+        "peak_trials_B": [
+          71287,
+          71255
+        ],
+        "time_trials_ms": [
+          1.909611,
+          1.832775
+        ]
+      },
+      "full_report_bytes": 1525,
+      "input_bytes": 4045
+    },
+    "develop_4": {
+      "compact": {
+        "median_ms": 0.4232635,
+        "median_peak_B": 18202.0,
+        "peak_trials_B": [
+          18324,
+          18080
+        ],
+        "time_trials_ms": [
+          0.345832,
+          0.500695
+        ]
+      },
+      "compact_report_bytes": 607,
+      "deterministic": {
+        "finite_triangle": "NOT_CHECKED",
+        "logical_work": 537,
+        "outcomes": null,
+        "result_bytes": 260,
+        "result_sha256": "7b7e73b78b57b7ee1e94fca6c3e37363a5b89ba3d421a3cecfbe68a414cb98bd"
+      },
+      "full": {
+        "median_ms": 0.415161,
+        "median_peak_B": 18399.0,
+        "peak_trials_B": [
+          18468,
+          18330
+        ],
+        "time_trials_ms": [
+          0.443348,
+          0.386974
+        ]
+      },
+      "full_report_bytes": 880,
+      "input_bytes": 685
+    },
+    "triangle_1": {
+      "compact": {
+        "median_ms": 1.2421440000000001,
+        "median_peak_B": 15034.0,
+        "peak_trials_B": [
+          15034,
+          15034
+        ],
+        "time_trials_ms": [
+          1.178498,
+          1.30579
+        ]
+      },
+      "compact_report_bytes": 601,
+      "deterministic": {
+        "finite_triangle": "ACCEPT",
+        "logical_work": 2230,
+        "outcomes": 4,
+        "result_bytes": 191,
+        "result_sha256": "9a00300df406157a6792257e5946a6aecf1e2e35dd585865e96ecd133ecd2175"
+      },
+      "full": {
+        "median_ms": 1.020119,
+        "median_peak_B": 15034.0,
+        "peak_trials_B": [
+          15034,
+          15034
+        ],
+        "time_trials_ms": [
+          0.995562,
+          1.044676
+        ]
+      },
+      "full_report_bytes": 805,
+      "input_bytes": 326
+    },
+    "triangle_3": {
+      "compact": {
+        "median_ms": 10.880199000000001,
+        "median_peak_B": 26867.0,
+        "peak_trials_B": [
+          26867,
+          26867
+        ],
+        "time_trials_ms": [
+          11.047977,
+          10.712421
+        ]
+      },
+      "compact_report_bytes": 603,
+      "deterministic": {
+        "finite_triangle": "ACCEPT",
+        "logical_work": 24454,
+        "outcomes": 16,
+        "result_bytes": 237,
+        "result_sha256": "4c1db20199c9bf9a92c7fa3075dce28a73222c7f77619011a234c632d32d497a"
+      },
+      "full": {
+        "median_ms": 10.427256,
+        "median_peak_B": 26867.0,
+        "peak_trials_B": [
+          26867,
+          26867
+        ],
+        "time_trials_ms": [
+          10.71836,
+          10.136152
+        ]
+      },
+      "full_report_bytes": 853,
+      "input_bytes": 566
+    },
+    "triangle_5": {
+      "compact": {
+        "median_ms": 116.7238275,
+        "median_peak_B": 60067.0,
+        "peak_trials_B": [
+          60067,
+          60067
+        ],
+        "time_trials_ms": [
+          111.913429,
+          121.534226
+        ]
+      },
+      "compact_report_bytes": 604,
+      "deterministic": {
+        "finite_triangle": "ACCEPT",
+        "logical_work": 283806,
+        "outcomes": 64,
+        "result_bytes": 283,
+        "result_sha256": "4ae71183bbd3643568605188954ce040fc1f7e4e46381d9db84dda749ccc941b"
+      },
+      "full": {
+        "median_ms": 136.911968,
+        "median_peak_B": 60090.5,
+        "peak_trials_B": [
+          60067,
+          60114
+        ],
+        "time_trials_ms": [
+          133.720658,
+          140.103278
+        ]
+      },
+      "full_report_bytes": 900,
+      "input_bytes": 806
+    }
+  },
+  "method": "Prebuilt input; separate timing/allocation; compact omits output only; identical checks; not hard RSS or native timing.",
+  "native": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "repeats": 2,
+  "version": "0.8.8"
+}

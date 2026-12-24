@@ -1,0 +1,67 @@
+[
+  {
+    "requested": "full",
+    "args": [],
+    "selected": "full",
+    "work_units": 21596,
+    "theorems": 31,
+    "fingerprint_map_sha256": "7917bb464d31a0ffa4719198ed84a838391583368788f7bf25bcb9d6248548b9",
+    "reloads": 0
+  },
+  {
+    "requested": "disk",
+    "args": [],
+    "selected": "disk",
+    "work_units": 21596,
+    "theorems": 31,
+    "fingerprint_map_sha256": "7917bb464d31a0ffa4719198ed84a838391583368788f7bf25bcb9d6248548b9",
+    "reloads": 0
+  },
+  {
+    "requested": "disk",
+    "args": [
+      "--env-entries",
+      "0"
+    ],
+    "selected": "disk",
+    "work_units": 21596,
+    "theorems": 31,
+    "fingerprint_map_sha256": "7917bb464d31a0ffa4719198ed84a838391583368788f7bf25bcb9d6248548b9",
+    "reloads": 755
+  },
+  {
+    "requested": "disk",
+    "args": [
+      "--env-entries",
+      "4",
+      "--infer-entries",
+      "16"
+    ],
+    "selected": "disk",
+    "work_units": 21596,
+    "theorems": 31,
+    "fingerprint_map_sha256": "7917bb464d31a0ffa4719198ed84a838391583368788f7bf25bcb9d6248548b9",
+    "reloads": 72
+  },
+  {
+    "requested": "auto",
+    "args": [],
+    "selected": "full",
+    "work_units": 21596,
+    "theorems": 31,
+    "fingerprint_map_sha256": "7917bb464d31a0ffa4719198ed84a838391583368788f7bf25bcb9d6248548b9",
+    "reloads": 0
+  },
+  {
+    "requested": "auto",
+    "args": [
+      "--full-hint-bytes",
+      "0"
+    ],
+    "selected": "disk",
+    "work_units": 21596,
+    "theorems": 31,
+    "fingerprint_map_sha256": "7917bb464d31a0ffa4719198ed84a838391583368788f7bf25bcb9d6248548b9",
+    "reloads": 0
+  }
+]

@@ -1,0 +1,253 @@
+{
+  "fixtures": {
+    "24": {
+      "compact_report_bytes": 655,
+      "full_report_bytes": 698,
+      "input_bytes": 925,
+      "stages": {
+        "syntax_retained": {
+          "median_ms": 8.083644,
+          "median_peak_B": 97055,
+          "peak_trials_B": [
+            97055,
+            97055,
+            97055
+          ],
+          "time_trials_ms": [
+            9.851548,
+            8.083644,
+            6.328098
+          ]
+        },
+        "syntax_stream": {
+          "median_ms": 6.244903,
+          "median_peak_B": 69457,
+          "peak_trials_B": [
+            69457,
+            69457,
+            69457
+          ],
+          "time_trials_ms": [
+            5.93826,
+            6.244903,
+            6.612116
+          ]
+        },
+        "typed_compact": {
+          "median_ms": 16.082279,
+          "median_peak_B": 101624,
+          "peak_trials_B": [
+            101784,
+            101453,
+            101624
+          ],
+          "time_trials_ms": [
+            16.082279,
+            15.784931,
+            20.971148
+          ]
+        }
+      },
+      "syntax_retained": {
+        "chain_sha256": "0079de44a528aa86b961850371c01f172df5c8e6947d3642d62c78c51a605f0f",
+        "final_term": [
+          "c",
+          "Nat.zero"
+        ],
+        "logical_work": 14697,
+        "result_bytes": 30,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "snapshots_retained": 25,
+        "steps": 24
+      },
+      "syntax_stream": {
+        "chain_sha256": "0079de44a528aa86b961850371c01f172df5c8e6947d3642d62c78c51a605f0f",
+        "final_term": [
+          "c",
+          "Nat.zero"
+        ],
+        "logical_work": 14697,
+        "result_bytes": 30,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "snapshots_retained": 0,
+        "steps": 24
+      },
+      "typed": {
+        "chain_sha256": "0079de44a528aa86b961850371c01f172df5c8e6947d3642d62c78c51a605f0f",
+        "kernel_work": 5332,
+        "logical_work": 20177,
+        "oracle_work": 28251,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "steps": 24
+      }
+    },
+    "48": {
+      "compact_report_bytes": 658,
+      "full_report_bytes": 701,
+      "input_bytes": 1765,
+      "stages": {
+        "syntax_retained": {
+          "median_ms": 27.025755,
+          "median_peak_B": 279033,
+          "peak_trials_B": [
+            279033,
+            279033,
+            279033
+          ],
+          "time_trials_ms": [
+            25.557511,
+            27.025755,
+            27.098905
+          ]
+        },
+        "syntax_stream": {
+          "median_ms": 33.928779,
+          "median_peak_B": 147105,
+          "peak_trials_B": [
+            147105,
+            147105,
+            147105
+          ],
+          "time_trials_ms": [
+            33.928779,
+            28.083037,
+            34.232167
+          ]
+        },
+        "typed_compact": {
+          "median_ms": 85.723835,
+          "median_peak_B": 156214,
+          "peak_trials_B": [
+            156328,
+            156214,
+            156168
+          ],
+          "time_trials_ms": [
+            85.723835,
+            87.713134,
+            85.365456
+          ]
+        }
+      },
+      "syntax_retained": {
+        "chain_sha256": "3a4636a464d7eb5efec87a2d04e1c32263479a344763f2ca12f797a8fa10015b",
+        "final_term": [
+          "c",
+          "Nat.zero"
+        ],
+        "logical_work": 58185,
+        "result_bytes": 30,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "snapshots_retained": 49,
+        "steps": 48
+      },
+      "syntax_stream": {
+        "chain_sha256": "3a4636a464d7eb5efec87a2d04e1c32263479a344763f2ca12f797a8fa10015b",
+        "final_term": [
+          "c",
+          "Nat.zero"
+        ],
+        "logical_work": 58185,
+        "result_bytes": 30,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "snapshots_retained": 0,
+        "steps": 48
+      },
+      "typed": {
+        "chain_sha256": "3a4636a464d7eb5efec87a2d04e1c32263479a344763f2ca12f797a8fa10015b",
+        "kernel_work": 21028,
+        "logical_work": 78917,
+        "oracle_work": 204527,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "steps": 48
+      }
+    },
+    "8": {
+      "compact_report_bytes": 650,
+      "full_report_bytes": 693,
+      "input_bytes": 365,
+      "stages": {
+        "syntax_retained": {
+          "median_ms": 1.652411,
+          "median_peak_B": 34161,
+          "peak_trials_B": [
+            34177,
+            34161,
+            34137
+          ],
+          "time_trials_ms": [
+            0.794127,
+            1.652411,
+            2.361509
+          ]
+        },
+        "syntax_stream": {
+          "median_ms": 0.89607,
+          "median_peak_B": 32785,
+          "peak_trials_B": [
+            32809,
+            32785,
+            32769
+          ],
+          "time_trials_ms": [
+            0.89607,
+            1.031545,
+            0.728849
+          ]
+        },
+        "typed_compact": {
+          "median_ms": 1.911131,
+          "median_peak_B": 43288,
+          "peak_trials_B": [
+            43368,
+            43288,
+            43126
+          ],
+          "time_trials_ms": [
+            1.911131,
+            1.931872,
+            1.739863
+          ]
+        }
+      },
+      "syntax_retained": {
+        "chain_sha256": "b7aab7ed3cd28230b3886eae02f4c455d8d1e764b30d32d864b90fb7c66191a6",
+        "final_term": [
+          "c",
+          "Nat.zero"
+        ],
+        "logical_work": 1705,
+        "result_bytes": 30,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "snapshots_retained": 9,
+        "steps": 8
+      },
+      "syntax_stream": {
+        "chain_sha256": "b7aab7ed3cd28230b3886eae02f4c455d8d1e764b30d32d864b90fb7c66191a6",
+        "final_term": [
+          "c",
+          "Nat.zero"
+        ],
+        "logical_work": 1705,
+        "result_bytes": 30,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "snapshots_retained": 0,
+        "steps": 8
+      },
+      "typed": {
+        "chain_sha256": "b7aab7ed3cd28230b3886eae02f4c455d8d1e764b30d32d864b90fb7c66191a6",
+        "kernel_work": 628,
+        "logical_work": 2457,
+        "oracle_work": 1507,
+        "result_sha256": "3d39d053d00170c40bf3c212193ddeddca57a305b3926e8efdd077cc18500aed",
+        "steps": 8
+      }
+    }
+  },
+  "method": "Separate untraced timing and tracemalloc trials. Prebuilt inputs excluded. Syntax stages verify both paths and hash all endpoints; retained stores every term snapshot until return, stream stores only current/next plus redex replay. Typed stage includes exact synthesis and independent kernel/oracle checking. No hard RSS bound; no universal performance claim.",
+  "native": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "repeats": 3,
+  "version": "0.8.4"
+}

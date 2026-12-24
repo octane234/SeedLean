@@ -1,0 +1,156 @@
+{
+  "fixtures": {
+    "arithmetic": {
+      "formal_source": {
+        "median_ms": 80.038903,
+        "median_peak_B": 4786667,
+        "peak_trials_B": [
+          4786667,
+          4786667,
+          4786667
+        ],
+        "time_trials_ms": [
+          80.038903,
+          76.765856,
+          106.543764
+        ]
+      },
+      "fresh_process": {
+        "generation": {
+          "after_stage": {
+            "peak_B": 105197568,
+            "resident_B": 105197568
+          },
+          "before_stage": {
+            "peak_B": 99262464,
+            "resident_B": 99262464
+          },
+          "note": "process high-water includes startup and earlier input preparation",
+          "startup": {
+            "peak_B": 99258368,
+            "resident_B": 99258368
+          }
+        },
+        "kernel": {
+          "after_stage": {
+            "peak_B": 99524608,
+            "resident_B": 99524608
+          },
+          "before_stage": {
+            "peak_B": 99254272,
+            "resident_B": 99254272
+          },
+          "note": "process high-water includes startup and earlier input preparation",
+          "startup": {
+            "peak_B": 99250176,
+            "resident_B": 99250176
+          }
+        },
+        "replay": {
+          "after_stage": {
+            "peak_B": 105463808,
+            "resident_B": 105463808
+          },
+          "before_stage": {
+            "peak_B": 105271296,
+            "resident_B": 105271296
+          },
+          "note": "process high-water includes startup and earlier input preparation",
+          "startup": {
+            "peak_B": 99254272,
+            "resident_B": 99254272
+          }
+        }
+      },
+      "gzip_json_bytes": 37783,
+      "lean_new_source_bytes": 622897,
+      "lean_source_bytes": 734378,
+      "parent_bytes": 3157,
+      "pruned_rows": 4659,
+      "raw_json_bytes": 187801,
+      "replay_work": 123537,
+      "selected_certificate_bytes": 3157,
+      "slr_bytes": 37807,
+      "stages": {
+        "compare": {
+          "median_ms": 143.345447,
+          "median_peak_B": 3441070,
+          "peak_trials_B": [
+            3441087,
+            3441058,
+            3441070
+          ],
+          "time_trials_ms": [
+            143.345447,
+            141.530926,
+            148.345233
+          ]
+        },
+        "dual": {
+          "median_ms": 87.453356,
+          "median_peak_B": 3454774,
+          "peak_trials_B": [
+            3454806,
+            3454774,
+            3454750
+          ],
+          "time_trials_ms": [
+            87.453356,
+            87.397019,
+            158.612398
+          ]
+        },
+        "generation": {
+          "median_ms": 110.42785,
+          "median_peak_B": 5025316,
+          "peak_trials_B": [
+            5025348,
+            5025316,
+            5025268
+          ],
+          "time_trials_ms": [
+            110.42785,
+            124.884858,
+            105.456411
+          ]
+        },
+        "kernel": {
+          "median_ms": 11.192749,
+          "median_peak_B": 239298,
+          "peak_trials_B": [
+            239338,
+            239298,
+            239266
+          ],
+          "time_trials_ms": [
+            11.192749,
+            11.369699,
+            7.886074
+          ]
+        },
+        "replay": {
+          "median_ms": 80.565388,
+          "median_peak_B": 3441270,
+          "peak_trials_B": [
+            3441302,
+            3441270,
+            3441230
+          ],
+          "time_trials_ms": [
+            81.282182,
+            80.565388,
+            71.614629
+          ]
+        }
+      },
+      "unique_terms": 2126,
+      "unpruned_rows": 6205,
+      "unpruned_slr_bytes": 43678
+    }
+  },
+  "method": "separate untraced timing and tracemalloc trials; prebuilt input bytes excluded; process high-water not stage-exclusive",
+  "native": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "repeats": 3
+}

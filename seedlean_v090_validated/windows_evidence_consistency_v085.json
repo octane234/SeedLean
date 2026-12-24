@@ -1,0 +1,145 @@
+{
+  "external_meaning": "UNVERIFIED",
+  "local_benchmark": {
+    "consistency": "ACCEPT",
+    "fixtures": {
+      "16": {
+        "compact_report_bytes": 641,
+        "deterministic": {
+          "claimed_type_sort": 1,
+          "head_type_sort": 1,
+          "kernel_work": 283,
+          "logical_work": 1706,
+          "oracle_work": 2099,
+          "premises": 2,
+          "type_pair_bytes": 601,
+          "type_pair_sha256": "1a1dc6bee317314eed8516901cafbc3c80a40c7c45092ace44496bd006a311fb"
+        },
+        "full_report_bytes": 1268,
+        "input_bytes": 651
+      },
+      "4": {
+        "compact_report_bytes": 638,
+        "deterministic": {
+          "claimed_type_sort": 1,
+          "head_type_sort": 1,
+          "kernel_work": 79,
+          "logical_work": 302,
+          "oracle_work": 251,
+          "premises": 2,
+          "type_pair_bytes": 169,
+          "type_pair_sha256": "cc9ea1c418f6896f3f3825a6681317904f4aac596c106377f6e94e7ff3207fa9"
+        },
+        "full_report_bytes": 833,
+        "input_bytes": 219
+      },
+      "40": {
+        "compact_report_bytes": 643,
+        "deterministic": {
+          "claimed_type_sort": 1,
+          "head_type_sort": 1,
+          "kernel_work": 691,
+          "logical_work": 7106,
+          "oracle_work": 10979,
+          "premises": 2,
+          "type_pair_bytes": 1465,
+          "type_pair_sha256": "c3e068e9c157b9337ba6ca58f1e7fecf3cf9258c229e018485a90369e6ec05da"
+        },
+        "full_report_bytes": 2134,
+        "input_bytes": 1515
+      }
+    },
+    "measurement_repeated_here": false,
+    "note": "Recomputed deterministic fields; reported times/allocations are not attested.",
+    "version": "0.8.5"
+  },
+  "native_evidence": {
+    "axiom_free_theorems": 10,
+    "completed_stages": 44,
+    "core_olean_sha256_reported": "08413b6e55c4458dc26ed91050a7e8dd3d7fceaeff983d28dfd367fecf1ffca0",
+    "counts": {
+      "baseline_examples": 1606,
+      "baseline_theorems": 175,
+      "new_examples": 120,
+      "new_theorem_candidates": 27
+    },
+    "external_meaning": "UNVERIFIED",
+    "general_raw_subject_reduction": "UNPROVEN",
+    "historical_native_inversion_specification": "ACCEPT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_execution_repeated_here": false,
+    "native_measurements_repeated_here": false,
+    "new_axiom_free_names": [],
+    "new_axiom_free_theorems": 0,
+    "pi_injectivity": "UNPROVEN",
+    "python_implementation_soundness": "UNPROVEN",
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "dac079b014e54e65bbee69e6dff618f069d4aec72764fb7a17f0f0784d55e333",
+    "sorryAx_dependent_theorems": 0,
+    "source_bytes": 989299,
+    "source_sha256": "b911ac355c1f755809f7feedf00598f9e3198c8d1d2eab7c358ff4d7c16eabf5",
+    "successful_stage_elapsed_s_reported": 388.2709353005048,
+    "total_axiom_audits": 202,
+    "total_formal_examples": 1726,
+    "typing_regularity": "ACCEPT_IN_FROZEN_CALCULUS",
+    "unchanged_prefix_stages": 43
+  },
+  "native_execution_repeated_here": false,
+  "python_implementation_soundness": "UNPROVEN",
+  "version": "0.8.5",
+  "windows_benchmark": {
+    "consistency": "ACCEPT",
+    "fixtures": {
+      "16": {
+        "compact_report_bytes": 641,
+        "deterministic": {
+          "claimed_type_sort": 1,
+          "head_type_sort": 1,
+          "kernel_work": 283,
+          "logical_work": 1706,
+          "oracle_work": 2099,
+          "premises": 2,
+          "type_pair_bytes": 601,
+          "type_pair_sha256": "1a1dc6bee317314eed8516901cafbc3c80a40c7c45092ace44496bd006a311fb"
+        },
+        "full_report_bytes": 1268,
+        "input_bytes": 651
+      },
+      "4": {
+        "compact_report_bytes": 638,
+        "deterministic": {
+          "claimed_type_sort": 1,
+          "head_type_sort": 1,
+          "kernel_work": 79,
+          "logical_work": 302,
+          "oracle_work": 251,
+          "premises": 2,
+          "type_pair_bytes": 169,
+          "type_pair_sha256": "cc9ea1c418f6896f3f3825a6681317904f4aac596c106377f6e94e7ff3207fa9"
+        },
+        "full_report_bytes": 833,
+        "input_bytes": 219
+      },
+      "40": {
+        "compact_report_bytes": 643,
+        "deterministic": {
+          "claimed_type_sort": 1,
+          "head_type_sort": 1,
+          "kernel_work": 691,
+          "logical_work": 7106,
+          "oracle_work": 10979,
+          "premises": 2,
+          "type_pair_bytes": 1465,
+          "type_pair_sha256": "c3e068e9c157b9337ba6ca58f1e7fecf3cf9258c229e018485a90369e6ec05da"
+        },
+        "full_report_bytes": 2134,
+        "input_bytes": 1515
+      }
+    },
+    "measurement_repeated_here": false,
+    "note": "Recomputed deterministic fields; reported times/allocations are not attested.",
+    "version": "0.8.5"
+  },
+  "windows_benchmark_status": "ACCEPT_DETERMINISTIC_CONSISTENCY"
+}

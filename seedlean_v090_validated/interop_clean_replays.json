@@ -1,0 +1,19 @@
+{
+  "original_sha256": "fb811a730e2d5b0b8df2386a083a4fbc88a71261cb02ab1fe42139980dafdc7c",
+  "replays": [
+    {
+      "replay": 1,
+      "pythonhashseed": 101,
+      "sha256": "fb811a730e2d5b0b8df2386a083a4fbc88a71261cb02ab1fe42139980dafdc7c",
+      "matches_original": true,
+      "input": "source and SLD files only; no saved replay JSON"
+    },
+    {
+      "replay": 2,
+      "pythonhashseed": 102,
+      "sha256": "fb811a730e2d5b0b8df2386a083a4fbc88a71261cb02ab1fe42139980dafdc7c",
+      "matches_original": true,
+      "input": "source and SLD files only; no saved replay JSON"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "equal": true,
+  "external_meaning": "UNVERIFIED",
+  "general_normalization": "UNPROVEN",
+  "left": {
+    "normal_form": [
+      "a",
+      [
+        "c",
+        "Nat.succ"
+      ],
+      [
+        "a",
+        [
+          "c",
+          "Nat.succ"
+        ],
+        [
+          "a",
+          [
+            "c",
+            "Nat.succ"
+          ],
+          [
+            "c",
+            "Nat.zero"
+          ]
+        ]
+      ]
+    ],
+    "step_kinds": [
+      "iota_succ",
+      "beta",
+      "beta",
+      "iota_succ",
+      "beta",
+      "beta",
+      "iota_zero"
+    ],
+    "trace_steps": 7,
+    "trace_verified": true,
+    "value": 3
+  },
+  "native_canonical_specification": "UNVERIFIED",
+  "python_implementation_soundness": "UNPROVEN",
+  "restricted_arithmetic": "DUAL_EVAL_TRACE_ACCEPT",
+  "right": {
+    "normal_form": [
+      "a",
+      [
+        "c",
+        "Nat.succ"
+      ],
+      [
+        "a",
+        [
+          "c",
+          "Nat.succ"
+        ],
+        [
+          "a",
+          [
+            "c",
+            "Nat.succ"
+          ],
+          [
+            "c",
+            "Nat.zero"
+          ]
+        ]
+      ]
+    ],
+    "step_kinds": [],
+    "trace_steps": 0,
+    "trace_verified": true,
+    "value": 3
+  },
+  "version": "0.9.0"
+}

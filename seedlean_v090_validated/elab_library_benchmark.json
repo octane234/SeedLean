@@ -1,0 +1,116 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing_repeats": 3,
+  "memory_repeats": 2,
+  "process_repeats": 1,
+  "method": "compile includes source read, parse, typed elaboration, kernel admission, binary recheck, text and receipt serialization; returns core/DAG/receipt in memory; replay re-elaborates and compares prebuilt inputs; DAG/disk verify only includes fingerprint reporting and returns summary; process high water includes interpreter/imports; traced memory omits native allocations; stages and return objects differ, not additive",
+  "fixtures": {
+    "semantic_demo": {
+      "declarations": 9,
+      "theorems": 5,
+      "surface_bytes": 585,
+      "canonical_core_bytes": 1001,
+      "dag_bytes": 385,
+      "receipt_bytes": 7716,
+      "kernel_work": 736,
+      "elaboration_work": 860,
+      "dag_sha256": "e0d1c70d4149bf1bed10c962e88cc9e05913f7ce76e148d1c21f690805b3916f",
+      "measurements": {
+        "compile": {
+          "median_ms": 2.669,
+          "median_traced_peak_B": 78054,
+          "median_traced_retained_B": 49432
+        },
+        "replay_prebuilt": {
+          "median_ms": 3.473,
+          "median_traced_peak_B": 77864,
+          "median_traced_retained_B": 48520
+        },
+        "dag_verify": {
+          "median_ms": 0.863,
+          "median_traced_peak_B": 24682,
+          "median_traced_retained_B": 11736
+        },
+        "disk_verify": {
+          "median_ms": 4.373,
+          "median_traced_peak_B": 49060,
+          "median_traced_retained_B": 11208
+        }
+      },
+      "process_trials": {
+        "compile": [
+          {
+            "startup_peak_B": 99954688,
+            "process_peak_B": 100012032
+          }
+        ],
+        "dag": [
+          {
+            "startup_peak_B": 99950592,
+            "process_peak_B": 99987456
+          }
+        ],
+        "disk": [
+          {
+            "startup_peak_B": 99930112,
+            "process_peak_B": 100663296
+          }
+        ]
+      }
+    },
+    "arithmetic": {
+      "declarations": 45,
+      "theorems": 31,
+      "surface_bytes": 10690,
+      "canonical_core_bytes": 8622,
+      "dag_bytes": 3157,
+      "receipt_bytes": 38751,
+      "kernel_work": 21596,
+      "elaboration_work": 105652,
+      "dag_sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+      "measurements": {
+        "compile": {
+          "median_ms": 54.664,
+          "median_traced_peak_B": 794689,
+          "median_traced_retained_B": 290368
+        },
+        "replay_prebuilt": {
+          "median_ms": 53.593,
+          "median_traced_peak_B": 784578,
+          "median_traced_retained_B": 278771
+        },
+        "dag_verify": {
+          "median_ms": 8.793,
+          "median_traced_peak_B": 242616,
+          "median_traced_retained_B": 84657
+        },
+        "disk_verify": {
+          "median_ms": 33.711,
+          "median_traced_peak_B": 108584,
+          "median_traced_retained_B": 42017
+        }
+      },
+      "process_trials": {
+        "compile": [
+          {
+            "startup_peak_B": 99946496,
+            "process_peak_B": 100761600
+          }
+        ],
+        "dag": [
+          {
+            "startup_peak_B": 99962880,
+            "process_peak_B": 100106240
+          }
+        ],
+        "disk": [
+          {
+            "startup_peak_B": 99954688,
+            "process_peak_B": 100716544
+          }
+        ]
+      }
+    }
+  }
+}

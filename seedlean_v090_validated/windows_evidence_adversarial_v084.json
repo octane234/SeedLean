@@ -1,0 +1,84 @@
+{
+  "all_rejected_or_abstained": true,
+  "controls": {
+    "audit_map_drift": {
+      "reason": "total axiom audits",
+      "status": "REJECT"
+    },
+    "duplicate_stage": {
+      "reason": "stage binding",
+      "status": "REJECT"
+    },
+    "external_meaning_overclaim": {
+      "reason": "soundness boundary",
+      "status": "REJECT"
+    },
+    "extra_marker_with_valid_log_digest": {
+      "reason": "missing, repeated, unexpected or misordered audit/marker",
+      "status": "REJECT"
+    },
+    "final_source_drift": {
+      "reason": "stage binding",
+      "status": "REJECT"
+    },
+    "incomplete_fixture": {
+      "reason": "stage binding",
+      "status": "REJECT"
+    },
+    "log_digest_drift": {
+      "reason": "log digest",
+      "status": "REJECT"
+    },
+    "missing_final_stage": {
+      "reason": "all stages required",
+      "status": "REJECT"
+    },
+    "module_drift": {
+      "reason": "stage binding",
+      "status": "REJECT"
+    },
+    "nonzero_final_exit": {
+      "reason": "Lean diagnostics or nonzero exit",
+      "status": "REJECT"
+    },
+    "original_failed_plan": {
+      "reason": "receipt plan/version",
+      "status": "REJECT"
+    },
+    "python_soundness_overclaim": {
+      "reason": "soundness boundary",
+      "status": "REJECT"
+    },
+    "raw_subject_reduction_overclaim": {
+      "reason": "soundness boundary",
+      "status": "REJECT"
+    },
+    "sorryAx_with_valid_log_digest": {
+      "reason": "untrusted sorryAx",
+      "status": "REJECT"
+    },
+    "source_drift": {
+      "reason": "receipt plan/version",
+      "status": "REJECT"
+    },
+    "total_elapsed_drift": {
+      "reason": "total time",
+      "status": "REJECT"
+    },
+    "unapproved_axiom_with_valid_log_digest": {
+      "reason": "unapproved/repeated axiom",
+      "status": "REJECT"
+    },
+    "warning_with_valid_log_digest": {
+      "reason": "Lean diagnostics or nonzero exit",
+      "status": "REJECT"
+    },
+    "wrong_lean": {
+      "reason": "exact Windows Lean version",
+      "status": "REJECT"
+    }
+  },
+  "mutations": 19,
+  "synthetic_only": true,
+  "version": "0.8.4"
+}

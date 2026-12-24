@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "baseline_examples": 1726,
+    "baseline_theorems": 202,
+    "new_examples": 106,
+    "new_theorem_candidates": 37
+  },
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "UNPROVEN",
+  "historical_v085_receipt_sha256": "dac079b014e54e65bbee69e6dff618f069d4aec72764fb7a17f0f0784d55e333",
+  "join_pi_injectivity": "NATIVE_PENDING",
+  "native_rigidity_specification": "UNVERIFIED",
+  "pi_injectivity": "UNPROVEN",
+  "python_implementation_soundness": "UNPROVEN",
+  "raw_confluence": "UNPROVEN",
+  "source_bytes": 1060244,
+  "source_sha256": "85736836b414fabb50ad70910560f80df8b994b6e71a30a0c8c1d1a29050c65c",
+  "stage_count": 51,
+  "typing_uniqueness": "NATIVE_PENDING_CONDITIONAL",
+  "version": "0.8.6"
+}

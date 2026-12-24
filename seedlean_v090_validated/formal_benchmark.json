@@ -1,0 +1,83 @@
+{
+  "fixtures": {
+    "de_bruijn_operations": {
+      "median_ms": 10.601563,
+      "median_traced_peak_B": 5392,
+      "peak_trials_B": [
+        5392,
+        5392,
+        5392
+      ],
+      "timing_ms": [
+        10.353178,
+        10.699156,
+        10.601563
+      ]
+    },
+    "formal_fixture_generation": {
+      "median_ms": 10.074918,
+      "median_traced_peak_B": 786962,
+      "peak_trials_B": [
+        786962,
+        786962,
+        786962
+      ],
+      "timing_ms": [
+        10.074918,
+        10.867692,
+        9.191195
+      ]
+    },
+    "kernel_arithmetic": {
+      "median_ms": 6.329616,
+      "median_traced_peak_B": 17794,
+      "peak_trials_B": [
+        17810,
+        17794,
+        17770
+      ],
+      "timing_ms": [
+        6.329616,
+        8.011351,
+        5.036633
+      ]
+    },
+    "named_reference_operations": {
+      "median_ms": 18.30462,
+      "median_traced_peak_B": 14336,
+      "peak_trials_B": [
+        14336,
+        14336,
+        14336
+      ],
+      "timing_ms": [
+        21.40963,
+        18.30462,
+        17.151473
+      ]
+    },
+    "oracle_arithmetic": {
+      "median_ms": 5.654262,
+      "median_traced_peak_B": 37416,
+      "peak_trials_B": [
+        37432,
+        37416,
+        37392
+      ],
+      "timing_ms": [
+        5.654262,
+        5.298318,
+        5.694491
+      ]
+    }
+  },
+  "formal_audit_bytes": 111412,
+  "formal_spec_bytes": 19016,
+  "kernel_work": 21596,
+  "method": "warm separate timings and tracemalloc trials; prebuilt input terms and vectors excluded; no native Lean execution; process memory not measured",
+  "oracle_work": 27235,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "repeats": 3,
+  "scope_vectors": 1152
+}

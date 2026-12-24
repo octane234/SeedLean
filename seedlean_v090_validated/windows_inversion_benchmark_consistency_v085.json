@@ -1,0 +1,53 @@
+{
+  "consistency": "ACCEPT",
+  "fixtures": {
+    "16": {
+      "compact_report_bytes": 641,
+      "deterministic": {
+        "claimed_type_sort": 1,
+        "head_type_sort": 1,
+        "kernel_work": 283,
+        "logical_work": 1706,
+        "oracle_work": 2099,
+        "premises": 2,
+        "type_pair_bytes": 601,
+        "type_pair_sha256": "1a1dc6bee317314eed8516901cafbc3c80a40c7c45092ace44496bd006a311fb"
+      },
+      "full_report_bytes": 1268,
+      "input_bytes": 651
+    },
+    "4": {
+      "compact_report_bytes": 638,
+      "deterministic": {
+        "claimed_type_sort": 1,
+        "head_type_sort": 1,
+        "kernel_work": 79,
+        "logical_work": 302,
+        "oracle_work": 251,
+        "premises": 2,
+        "type_pair_bytes": 169,
+        "type_pair_sha256": "cc9ea1c418f6896f3f3825a6681317904f4aac596c106377f6e94e7ff3207fa9"
+      },
+      "full_report_bytes": 833,
+      "input_bytes": 219
+    },
+    "40": {
+      "compact_report_bytes": 643,
+      "deterministic": {
+        "claimed_type_sort": 1,
+        "head_type_sort": 1,
+        "kernel_work": 691,
+        "logical_work": 7106,
+        "oracle_work": 10979,
+        "premises": 2,
+        "type_pair_bytes": 1465,
+        "type_pair_sha256": "c3e068e9c157b9337ba6ca58f1e7fecf3cf9258c229e018485a90369e6ec05da"
+      },
+      "full_report_bytes": 2134,
+      "input_bytes": 1515
+    }
+  },
+  "measurement_repeated_here": false,
+  "note": "Recomputed deterministic fields; reported times/allocations are not attested.",
+  "version": "0.8.5"
+}

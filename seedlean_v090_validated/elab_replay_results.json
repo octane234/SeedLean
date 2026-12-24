@@ -1,0 +1,37 @@
+{
+  "semantic_demo": {
+    "two_clean_compiles": [
+      {
+        "certificate.sl": "76bf97423491e5d29a9ce718cc8a0873bc3ebd67334a152bdb97f71908be6629",
+        "certificate.sld": "e0d1c70d4149bf1bed10c962e88cc9e05913f7ce76e148d1c21f690805b3916f",
+        "receipt.json": "882cbaa68e2ec626a37aebeea6a12e48e7f16144b513370967c0db3f35bec82a"
+      },
+      {
+        "certificate.sl": "76bf97423491e5d29a9ce718cc8a0873bc3ebd67334a152bdb97f71908be6629",
+        "certificate.sld": "e0d1c70d4149bf1bed10c962e88cc9e05913f7ce76e148d1c21f690805b3916f",
+        "receipt.json": "882cbaa68e2ec626a37aebeea6a12e48e7f16144b513370967c0db3f35bec82a"
+      }
+    ],
+    "four_verify_replays": "PASS"
+  },
+  "arithmetic": {
+    "two_clean_compiles": [
+      {
+        "certificate.sl": "bb1b41fbdfa06d035d0732d0cde1f53177ff1ba8195c5d970e9f4524ef739a16",
+        "certificate.sld": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+        "receipt.json": "678b395298d497116a3760da3220d6c1546c9c2f712f9a900860e79f8905319e"
+      },
+      {
+        "certificate.sl": "bb1b41fbdfa06d035d0732d0cde1f53177ff1ba8195c5d970e9f4524ef739a16",
+        "certificate.sld": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+        "receipt.json": "678b395298d497116a3760da3220d6c1546c9c2f712f9a900860e79f8905319e"
+      }
+    ],
+    "four_verify_replays": "PASS"
+  },
+  "scope": {
+    "old_receipt": "STALE: source, scope, profile or resource contract changed; re-elaborate",
+    "new_elaboration": "REJECT: chosen: multiple assumption witnesses; use exact",
+    "repair": "ACCEPT: 3 declarations; 3 theorems; scope 57f9f911acbaad57c7e132f1b06225faac73121a2b5241f0d9ca1cfba7c26e87; external obligations UNVERIFIED"
+  }
+}

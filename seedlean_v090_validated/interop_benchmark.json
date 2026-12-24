@@ -1,0 +1,263 @@
+{
+  "fixtures": {
+    "add_comm": {
+      "dag_bytes": 1011,
+      "dag_check": {
+        "median_ms": 2.769542,
+        "median_traced_peak_B": 49446,
+        "median_traced_retained_B": 2467
+      },
+      "dag_check_process": {
+        "pre_stage_peak_B": 100282368,
+        "process_peak_B": 100282368
+      },
+      "dag_sha256": "baa861e125cb193f294c6041414b1b36e213ae2f5d25e921731a321863ec59b6",
+      "declarations": 9,
+      "full_prepare": {
+        "median_ms": 9.497082,
+        "median_traced_peak_B": 364376,
+        "median_traced_retained_B": 57741
+      },
+      "full_prepare_process": {
+        "pre_stage_peak_B": 100282368,
+        "process_peak_B": 100282368
+      },
+      "independent_oracle_prebuilt": {
+        "median_ms": 1.889622,
+        "median_traced_peak_B": 6720,
+        "median_traced_retained_B": 32
+      },
+      "kernel_work_units": 7772,
+      "lean_render_prebuilt": {
+        "median_ms": 0.390156,
+        "median_traced_peak_B": 136635,
+        "median_traced_retained_B": 22073
+      },
+      "lean_source_bytes": 22040,
+      "lean_source_sha256": "f4639219a7cfe9a7db59f6f0edd299946892575e4491a6767e38b84a57318467",
+      "ndjson_bytes": 12026,
+      "ndjson_import": {
+        "median_ms": 4.018798,
+        "median_traced_peak_B": 64619,
+        "median_traced_retained_B": 5924
+      },
+      "ndjson_sha256": "e407fbf114b5297dbb078cd651119d312ad9b538e7f83d874a029e4e77744271",
+      "ndjson_write_prebuilt": {
+        "median_ms": 0.863526,
+        "median_traced_peak_B": 143702,
+        "median_traced_retained_B": 26779
+      },
+      "oracle_units": 10375,
+      "receipt_bytes": 1056,
+      "theorems": 7
+    },
+    "arithmetic": {
+      "dag_bytes": 3157,
+      "dag_check": {
+        "median_ms": 7.31293,
+        "median_traced_peak_B": 166050,
+        "median_traced_retained_B": 9782
+      },
+      "dag_check_process": {
+        "pre_stage_peak_B": 100282368,
+        "process_peak_B": 100282368
+      },
+      "dag_sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+      "declarations": 45,
+      "full_prepare": {
+        "median_ms": 29.310856,
+        "median_traced_peak_B": 496246,
+        "median_traced_retained_B": 139685
+      },
+      "full_prepare_process": {
+        "pre_stage_peak_B": 100282368,
+        "process_peak_B": 100282368
+      },
+      "independent_oracle_prebuilt": {
+        "median_ms": 5.019066,
+        "median_traced_peak_B": 12056,
+        "median_traced_retained_B": 32
+      },
+      "kernel_work_units": 21596,
+      "lean_render_prebuilt": {
+        "median_ms": 1.408569,
+        "median_traced_peak_B": 414235,
+        "median_traced_retained_B": 66046
+      },
+      "lean_source_bytes": 66013,
+      "lean_source_sha256": "364fda172aaf77bfbce0bff8754985a843c6441d6634f5f6cc395913f08cd2e6",
+      "ndjson_bytes": 35213,
+      "ndjson_import": {
+        "median_ms": 11.448736,
+        "median_traced_peak_B": 157119,
+        "median_traced_retained_B": 15214
+      },
+      "ndjson_sha256": "fc506aab1c90101774a3d14c239fe149e50b858e975382f345b59e425d993142",
+      "ndjson_write_prebuilt": {
+        "median_ms": 2.208706,
+        "median_traced_peak_B": 421760,
+        "median_traced_retained_B": 52318
+      },
+      "oracle_units": 27235,
+      "receipt_bytes": 2169,
+      "theorems": 31
+    },
+    "demo": {
+      "dag_bytes": 946,
+      "dag_check": {
+        "median_ms": 1.274471,
+        "median_traced_peak_B": 47544,
+        "median_traced_retained_B": 3767
+      },
+      "dag_check_process": {
+        "pre_stage_peak_B": 99495936,
+        "process_peak_B": 99495936
+      },
+      "dag_sha256": "6d720acf0b795649f4f148fddf8dc253d4f899efd48277bf32b3349bde825f75",
+      "declarations": 17,
+      "full_prepare": {
+        "median_ms": 7.10485,
+        "median_traced_peak_B": 369978,
+        "median_traced_retained_B": 62324
+      },
+      "full_prepare_process": {
+        "pre_stage_peak_B": 99495936,
+        "process_peak_B": 99495936
+      },
+      "independent_oracle_prebuilt": {
+        "median_ms": 0.750694,
+        "median_traced_peak_B": 4984,
+        "median_traced_retained_B": 32
+      },
+      "kernel_work_units": 2871,
+      "lean_render_prebuilt": {
+        "median_ms": 0.477218,
+        "median_traced_peak_B": 131378,
+        "median_traced_retained_B": 21127
+      },
+      "lean_source_bytes": 21094,
+      "lean_source_sha256": "28b39eca8bd49d35a10345b4efea3957095e070bacac5292a68781e557b64b2a",
+      "ndjson_bytes": 13686,
+      "ndjson_import": {
+        "median_ms": 2.154967,
+        "median_traced_peak_B": 71718,
+        "median_traced_retained_B": 11666
+      },
+      "ndjson_sha256": "9cff8af60f17e932d3d759c8d643aa12dbe5d1a8d33b107d491e0fb12e80d9e3",
+      "ndjson_write_prebuilt": {
+        "median_ms": 2.777781,
+        "median_traced_peak_B": 142624,
+        "median_traced_retained_B": 28439
+      },
+      "oracle_units": 4277,
+      "receipt_bytes": 1291,
+      "theorems": 12
+    },
+    "repeat_128": {
+      "dag_bytes": 1771,
+      "dag_check": {
+        "median_ms": 1.379037,
+        "median_traced_peak_B": 34548,
+        "median_traced_retained_B": 22282
+      },
+      "dag_check_process": {
+        "pre_stage_peak_B": 100282368,
+        "process_peak_B": 100282368
+      },
+      "dag_sha256": "7a1919bfa35ff6ee51bd3bebd6cc06353fd7fa0ab8d71237b22be3ce9b6b94d4",
+      "declarations": 128,
+      "full_prepare": {
+        "median_ms": 12.763217,
+        "median_traced_peak_B": 529202,
+        "median_traced_retained_B": 134706
+      },
+      "full_prepare_process": {
+        "pre_stage_peak_B": 100282368,
+        "process_peak_B": 100282368
+      },
+      "independent_oracle_prebuilt": {
+        "median_ms": 1.121017,
+        "median_traced_peak_B": 29360,
+        "median_traced_retained_B": 32
+      },
+      "kernel_work_units": 4096,
+      "lean_render_prebuilt": {
+        "median_ms": 0.726143,
+        "median_traced_peak_B": 448298,
+        "median_traced_retained_B": 69838
+      },
+      "lean_source_bytes": 69805,
+      "lean_source_sha256": "40c282b33950bd161494333941a8680698fed07194946f5e23b81f12fa5ba958",
+      "ndjson_bytes": 16308,
+      "ndjson_import": {
+        "median_ms": 2.743673,
+        "median_traced_peak_B": 75609,
+        "median_traced_retained_B": 24258
+      },
+      "ndjson_sha256": "2c00e72c5359510735fb5edd2705f0d37873f4859a425ee2d288bf5f26411279",
+      "ndjson_write_prebuilt": {
+        "median_ms": 0.784849,
+        "median_traced_peak_B": 182435,
+        "median_traced_retained_B": 35541
+      },
+      "oracle_units": 6272,
+      "receipt_bytes": 6157,
+      "theorems": 128
+    },
+    "repeat_512": {
+      "dag_bytes": 7147,
+      "dag_check": {
+        "median_ms": 5.357031,
+        "median_traced_peak_B": 130804,
+        "median_traced_retained_B": 88458
+      },
+      "dag_check_process": {
+        "pre_stage_peak_B": 102117376,
+        "process_peak_B": 102117376
+      },
+      "dag_sha256": "290be46cd7898accade588ec01019db0e9d21e6b7989c6287b3497af205bd2b5",
+      "declarations": 512,
+      "full_prepare": {
+        "median_ms": 64.329254,
+        "median_traced_peak_B": 2041930,
+        "median_traced_retained_B": 473043
+      },
+      "full_prepare_process": {
+        "pre_stage_peak_B": 102117376,
+        "process_peak_B": 102117376
+      },
+      "independent_oracle_prebuilt": {
+        "median_ms": 4.927093,
+        "median_traced_peak_B": 116400,
+        "median_traced_retained_B": 32
+      },
+      "kernel_work_units": 16384,
+      "lean_render_prebuilt": {
+        "median_ms": 2.865567,
+        "median_traced_peak_B": 1778986,
+        "median_traced_retained_B": 276046
+      },
+      "lean_source_bytes": 276013,
+      "lean_source_sha256": "131474fe8bc92d8c1a8756de8eab590b4a7b3264988049b2e37d72dff07f272d",
+      "ndjson_bytes": 65076,
+      "ndjson_import": {
+        "median_ms": 11.469982,
+        "median_traced_peak_B": 296331,
+        "median_traced_retained_B": 99533
+      },
+      "ndjson_sha256": "f1e803c79a6288f53199fe4fe2cdbcc5038adba55b8b39c2e8485885db325e87",
+      "ndjson_write_prebuilt": {
+        "median_ms": 5.331433,
+        "median_traced_peak_B": 777563,
+        "median_traced_retained_B": 84309
+      },
+      "oracle_units": 25088,
+      "receipt_bytes": 22469,
+      "theorems": 512
+    }
+  },
+  "method": "Separate warm timing and tracemalloc trials. Prebuilt stages exclude input environment allocations. RSS fresh-process high-water includes interpreter and fixture loading; one trial. No Lean timings: native execution unverified.",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "repeats": 3
+}

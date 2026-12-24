@@ -1,0 +1,1 @@
+{"middle":[["c","Nat"]],"mode":"typed_compose","sigma":[["v",0],["c","Nat"]],"source":[["v",0],["s",1]],"target":[],"tau":[["c","Nat.zero"]],"term":["v",0],"type":["v",1],"version":"0.8.2"}

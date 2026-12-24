@@ -1,0 +1,265 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing_repeats": 3,
+  "memory_repeats": 2,
+  "process_repeats": 1,
+  "method": "Separate warm timing and tracemalloc trials; receipt compression excludes prebuilt legacy receipt; warm revision excludes resident parent allocation unless explicitly labeled including parent; cold revision includes parent compilation/replay and all new admissions; process peaks include interpreter/imports; native allocations not traced; gzip is storage-only comparator; canonical JSON excludes final newline; no stage peaks are additive.",
+  "fixtures": {
+    "arithmetic": {
+      "declarations": 45,
+      "dag_bytes": 3157,
+      "canonical_receipt_bytes": 38750,
+      "gzip_legacy_bytes": 9226,
+      "compact_uncompressed_bytes": 12174,
+      "compact_receipt_bytes": 6705,
+      "decision_blocks": 1,
+      "revision": {
+        "removed": [],
+        "reused": 45,
+        "reelaborated": 1,
+        "elaboration_work_avoided": 105652,
+        "kernel_admission_work": 21602,
+        "charged_total_work": 127260
+      },
+      "measurements": {
+        "encode_prebuilt": {
+          "median_ms": 1.117,
+          "median_traced_peak_B": 319193,
+          "median_traced_retained_B": 12746
+        },
+        "decode": {
+          "median_ms": 1.967,
+          "median_traced_peak_B": 194730,
+          "median_traced_retained_B": 83409
+        },
+        "legacy_json_parse": {
+          "median_ms": 0.285,
+          "median_traced_peak_B": 132243,
+          "median_traced_retained_B": 91016
+        },
+        "fresh_revision": {
+          "median_ms": 60.692,
+          "median_traced_peak_B": 785133,
+          "median_traced_retained_B": 291143
+        },
+        "warm_revision": {
+          "median_ms": 34.328,
+          "median_traced_peak_B": 708921,
+          "median_traced_retained_B": 256433
+        },
+        "cold_revision_parent_replay": {
+          "median_ms": 87.917,
+          "median_traced_peak_B": 818809,
+          "median_traced_retained_B": 311615
+        },
+        "compact_compile": {
+          "median_ms": 54.339,
+          "median_traced_peak_B": 783878,
+          "median_traced_retained_B": 222839
+        },
+        "compact_verify_replay": {
+          "median_ms": 61.548,
+          "median_traced_peak_B": 860765,
+          "median_traced_retained_B": 287237
+        }
+      },
+      "live_parent_profile": {
+        "parent_traced_resident_B": 311504,
+        "parent_construction_peak_B": 784486,
+        "revision_peak_including_parent_B": 913129,
+        "revision_retained_including_parent_B": 456657
+      },
+      "process_trials": {
+        "fresh": [
+          {
+            "startup_peak_B": 100229120,
+            "process_peak_B": 100945920
+          }
+        ],
+        "cold_revision": [
+          {
+            "startup_peak_B": 100245504,
+            "process_peak_B": 101085184
+          }
+        ],
+        "compact_compile": [
+          {
+            "startup_peak_B": 100188160,
+            "process_peak_B": 101068800
+          }
+        ]
+      }
+    },
+    "semantic_demo": {
+      "declarations": 9,
+      "dag_bytes": 385,
+      "canonical_receipt_bytes": 7715,
+      "gzip_legacy_bytes": 2698,
+      "compact_uncompressed_bytes": 4306,
+      "compact_receipt_bytes": 2358,
+      "decision_blocks": 7,
+      "revision": {
+        "removed": [],
+        "reused": 8,
+        "reelaborated": 1,
+        "elaboration_work_avoided": 788,
+        "kernel_admission_work": 743,
+        "charged_total_work": 1614
+      },
+      "measurements": {
+        "encode_prebuilt": {
+          "median_ms": 0.408,
+          "median_traced_peak_B": 308461,
+          "median_traced_retained_B": 5535
+        },
+        "decode": {
+          "median_ms": 0.824,
+          "median_traced_peak_B": 59113,
+          "median_traced_retained_B": 29100
+        },
+        "legacy_json_parse": {
+          "median_ms": 0.14,
+          "median_traced_peak_B": 36613,
+          "median_traced_retained_B": 26473
+        },
+        "fresh_revision": {
+          "median_ms": 2.83,
+          "median_traced_peak_B": 77175,
+          "median_traced_retained_B": 49289
+        },
+        "warm_revision": {
+          "median_ms": 3.065,
+          "median_traced_peak_B": 67810,
+          "median_traced_retained_B": 40707
+        },
+        "cold_revision_parent_replay": {
+          "median_ms": 6.53,
+          "median_traced_peak_B": 92463,
+          "median_traced_retained_B": 62030
+        },
+        "compact_compile": {
+          "median_ms": 3.452,
+          "median_traced_peak_B": 354917,
+          "median_traced_retained_B": 40890
+        },
+        "compact_verify_replay": {
+          "median_ms": 3.73,
+          "median_traced_peak_B": 102237,
+          "median_traced_retained_B": 55756
+        }
+      },
+      "live_parent_profile": {
+        "parent_traced_resident_B": 54078,
+        "parent_construction_peak_B": 77574,
+        "revision_peak_including_parent_B": 108144,
+        "revision_retained_including_parent_B": 81041
+      },
+      "process_trials": {
+        "fresh": [
+          {
+            "startup_peak_B": 100216832,
+            "process_peak_B": 100257792
+          }
+        ],
+        "cold_revision": [
+          {
+            "startup_peak_B": 100220928,
+            "process_peak_B": 100257792
+          }
+        ],
+        "compact_compile": [
+          {
+            "startup_peak_B": 100225024,
+            "process_peak_B": 100392960
+          }
+        ]
+      }
+    },
+    "repeat_128": {
+      "declarations": 128,
+      "dag_bytes": 1369,
+      "canonical_receipt_bytes": 71272,
+      "gzip_legacy_bytes": 23311,
+      "compact_uncompressed_bytes": 32766,
+      "compact_receipt_bytes": 17339,
+      "decision_blocks": 1,
+      "revision": {
+        "removed": [],
+        "reused": 127,
+        "reelaborated": 1,
+        "elaboration_work_avoided": 2032,
+        "kernel_admission_work": 4096,
+        "charged_total_work": 6143
+      },
+      "measurements": {
+        "encode_prebuilt": {
+          "median_ms": 3.028,
+          "median_traced_peak_B": 339785,
+          "median_traced_retained_B": 23380
+        },
+        "decode": {
+          "median_ms": 4.525,
+          "median_traced_peak_B": 379764,
+          "median_traced_retained_B": 164455
+        },
+        "legacy_json_parse": {
+          "median_ms": 0.642,
+          "median_traced_peak_B": 285801,
+          "median_traced_retained_B": 212104
+        },
+        "fresh_revision": {
+          "median_ms": 15.357,
+          "median_traced_peak_B": 605715,
+          "median_traced_retained_B": 379136
+        },
+        "warm_revision": {
+          "median_ms": 17.325,
+          "median_traced_peak_B": 542819,
+          "median_traced_retained_B": 375572
+        },
+        "cold_revision_parent_replay": {
+          "median_ms": 33.976,
+          "median_traced_peak_B": 634480,
+          "median_traced_retained_B": 418132
+        },
+        "compact_compile": {
+          "median_ms": 18.047,
+          "median_traced_peak_B": 713305,
+          "median_traced_retained_B": 223055
+        },
+        "compact_verify_replay": {
+          "median_ms": 22.028,
+          "median_traced_peak_B": 764024,
+          "median_traced_retained_B": 373068
+        }
+      },
+      "live_parent_profile": {
+        "parent_traced_resident_B": 431712,
+        "parent_construction_peak_B": 606540,
+        "revision_peak_including_parent_B": 834104,
+        "revision_retained_including_parent_B": 664844
+      },
+      "process_trials": {
+        "fresh": [
+          {
+            "startup_peak_B": 100229120,
+            "process_peak_B": 100745216
+          }
+        ],
+        "cold_revision": [
+          {
+            "startup_peak_B": 100229120,
+            "process_peak_B": 100995072
+          }
+        ],
+        "compact_compile": [
+          {
+            "startup_peak_B": 100233216,
+            "process_peak_B": 100896768
+          }
+        ]
+      }
+    }
+  }
+}

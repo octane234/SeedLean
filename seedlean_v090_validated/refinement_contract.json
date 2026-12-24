@@ -1,0 +1,14 @@
+{
+  "files": {
+    "SeedLean07_FormalAudit_v2.lean": "165c60f0b408394f97716d5112e720fca81d55dea7e9ca358f147950805ff6f8",
+    "SeedLeanFormal_v2.lean": "13b1d997ed1db0d6d0795e662c47a2db899496e79abd5d8e7ae74dff2dae03b7",
+    "formal_model.py": "09df2603c6a225d97296bc6b6138cd597d8ef7e5e3cb96c4b6e834b2ddf481aa",
+    "reference_interop.py": "50c7532e76ed4bb982049008c9a3dbae3928965d47b426ce22271c14194b8f10",
+    "seedlean.py": "08fd53d765f074ee15b1cec50a1658090c00d80e5cfa5600a79f649333d17eb2",
+    "seedlean_dag.py": "0af137cf2b85e48ed57e7e362cbd9a5ee3adb3e5f14c3d6618994ebfb9394365",
+    "seedlean_refine.py": "57259c49175f3a15d9a04a3e19e7f2c9d695dca3035aa0e6e8014fddbee859fe"
+  },
+  "nat_profile_sha256": "c9f0456918a6a642edc6b81fe781b2a53ad0021c3b78941b77115c83ec83855a",
+  "profile": "seedlean-refinement-local-derivations-v1",
+  "universal_refinement": "UNPROVEN"
+}

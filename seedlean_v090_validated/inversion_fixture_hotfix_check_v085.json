@@ -1,0 +1,20 @@
+{
+  "audit_revision": "inversion-1-head-cases-hotfix-1-fixture-hotfix-2",
+  "counts": {
+    "baseline_examples": 1606,
+    "baseline_theorems": 175,
+    "new_examples": 120,
+    "new_theorem_candidates": 27
+  },
+  "external_meaning": "UNVERIFIED",
+  "general_raw_subject_reduction": "UNPROVEN",
+  "identical_stages": 43,
+  "native_inversion_specification": "UNVERIFIED",
+  "pi_injectivity": "UNPROVEN",
+  "python_implementation_soundness": "UNPROVEN",
+  "source_bytes": 989299,
+  "source_sha256": "b911ac355c1f755809f7feedf00598f9e3198c8d1d2eab7c358ff4d7c16eabf5",
+  "stage_count": 44,
+  "typing_regularity": "NATIVE_PENDING",
+  "version": "0.8.5"
+}

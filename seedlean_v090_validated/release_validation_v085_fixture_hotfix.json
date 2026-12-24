@@ -1,0 +1,22 @@
+{
+  "all_theorem_statements_preserved": true,
+  "changed_stage": "InversionBatch008",
+  "core_source_unchanged": true,
+  "external_meaning": "UNVERIFIED",
+  "first_hotfix_native_status": "REJECT_FINAL_FIXTURE",
+  "general_raw_subject_reduction": "UNPROVEN",
+  "native_execution_repeated_here": false,
+  "new_fixture_hotfix_tests": 12,
+  "original_files_byte_identical": 424,
+  "pi_injectivity": "UNPROVEN",
+  "python_implementation_soundness": "UNPROVEN",
+  "receipt_available": false,
+  "regression_result": "OK",
+  "regression_tests": 826,
+  "release_state": "FIXTURE_HOTFIX_CANDIDATE_NATIVE_PENDING",
+  "typing_regularity": "NATIVE_PENDING",
+  "unchanged_stage_sources": 43,
+  "version": "0.8.5",
+  "windows_benchmark_consistency": "ACCEPT",
+  "windows_reported_successful_stages": 43
+}

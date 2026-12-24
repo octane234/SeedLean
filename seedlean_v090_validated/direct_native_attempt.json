@@ -1,0 +1,5 @@
+{
+  "status": "ABSTAIN",
+  "native_kernel": "UNVERIFIED",
+  "reason": "Lean executable unavailable; native verification UNVERIFIED"
+}

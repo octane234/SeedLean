@@ -1,0 +1,21 @@
+{
+  "changed_source_stages": [
+    "SubjectCore"
+  ],
+  "native_execution_repeated_here": false,
+  "new_hotfix_tests": 6,
+  "original_diagnostics": [
+    "SubjectCore.lean:86:17: error: unsolved goals (pi)",
+    "SubjectCore.lean:87:18: error: unsolved goals (lam)"
+  ],
+  "original_payloads_preserved": 610,
+  "original_python_regression_tests_historical": 924,
+  "original_release_native": "REJECT_REPORTED_BY_USER",
+  "plan_sha256": "c9116461425154ce5c36f6c114fb34fcd3e7807b45fced91e9f6fd3e6342f368",
+  "rerun_tests": 18,
+  "revision": "subject-1-lift-hotfix-1",
+  "status": "NATIVE_PENDING",
+  "theorem_statement_changes": 0,
+  "unchanged_fixture_stages": 8,
+  "version": "0.8.9"
+}

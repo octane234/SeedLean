@@ -1,0 +1,352 @@
+{
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "timing_repeats": 3,
+  "memory_repeats": 3,
+  "process_repeats": 1,
+  "method": "warm in-process timing; separate tracemalloc trials; kernel-only excludes prebuilt input terms; fresh child process peak includes interpreter/imports; no fingerprint reporting in timed checks; gzip is storage-only comparison",
+  "fixtures": {
+    "tiny": {
+      "source_bytes": 21,
+      "dag_bytes": 90,
+      "gzip_source_bytes": 38,
+      "gzip_dag_bytes": 113,
+      "unique_nodes": 2,
+      "expanded_nodes": 2,
+      "max_depth": 1,
+      "declarations": 1,
+      "work_units_each": 6,
+      "theorems": 0,
+      "sha256": "651ebb555b05c4a38887a4aa0630f00a698d2fef0693fb3da363d8de56f0740f",
+      "source_stream_check": {
+        "median_ms": 0.62,
+        "median_traced_peak_B": 143592,
+        "median_traced_retained_B": 2532
+      },
+      "dag_check": {
+        "median_ms": 0.774,
+        "median_traced_peak_B": 133252,
+        "median_traced_retained_B": 2677
+      },
+      "source_parse_only": {
+        "median_ms": 0.545,
+        "median_traced_peak_B": 142760,
+        "median_traced_retained_B": 1828
+      },
+      "dag_decode_only": {
+        "median_ms": 0.69,
+        "median_traced_peak_B": 132748,
+        "median_traced_retained_B": 2173
+      },
+      "kernel_only_source_terms": {
+        "median_ms": 0.061,
+        "median_traced_peak_B": 1742,
+        "median_traced_retained_B": 648
+      },
+      "kernel_only_shared_terms": {
+        "median_ms": 0.061,
+        "median_traced_peak_B": 1702,
+        "median_traced_retained_B": 608
+      },
+      "source_process_trials": [
+        {
+          "startup_peak_B": 24805376,
+          "process_peak_B": 24887296,
+          "declarations": 1
+        }
+      ],
+      "dag_process_trials": [
+        {
+          "startup_peak_B": 24727552,
+          "process_peak_B": 24870912,
+          "declarations": 1
+        }
+      ]
+    },
+    "demo": {
+      "source_bytes": 2169,
+      "dag_bytes": 946,
+      "gzip_source_bytes": 553,
+      "gzip_dag_bytes": 782,
+      "unique_nodes": 197,
+      "expanded_nodes": 460,
+      "max_depth": 13,
+      "declarations": 17,
+      "work_units_each": 2871,
+      "theorems": 12,
+      "sha256": "6d720acf0b795649f4f148fddf8dc253d4f899efd48277bf32b3349bde825f75",
+      "source_stream_check": {
+        "median_ms": 4.316,
+        "median_traced_peak_B": 184556,
+        "median_traced_retained_B": 43065
+      },
+      "dag_check": {
+        "median_ms": 6.413,
+        "median_traced_peak_B": 133933,
+        "median_traced_retained_B": 35367
+      },
+      "source_parse_only": {
+        "median_ms": 2.606,
+        "median_traced_peak_B": 182324,
+        "median_traced_retained_B": 40921
+      },
+      "dag_decode_only": {
+        "median_ms": 4.063,
+        "median_traced_peak_B": 133429,
+        "median_traced_retained_B": 34047
+      },
+      "kernel_only_source_terms": {
+        "median_ms": 2.148,
+        "median_traced_peak_B": 7086,
+        "median_traced_retained_B": 5824
+      },
+      "kernel_only_shared_terms": {
+        "median_ms": 1.938,
+        "median_traced_peak_B": 7086,
+        "median_traced_retained_B": 5824
+      },
+      "source_process_trials": [
+        {
+          "startup_peak_B": 24727552,
+          "process_peak_B": 24784896,
+          "declarations": 17
+        }
+      ],
+      "dag_process_trials": [
+        {
+          "startup_peak_B": 24821760,
+          "process_peak_B": 25063424,
+          "declarations": 17
+        }
+      ]
+    },
+    "arithmetic": {
+      "source_bytes": 7015,
+      "dag_bytes": 3157,
+      "gzip_source_bytes": 1399,
+      "gzip_dag_bytes": 2132,
+      "unique_nodes": 557,
+      "expanded_nodes": 1652,
+      "max_depth": 15,
+      "declarations": 45,
+      "work_units_each": 21596,
+      "theorems": 31,
+      "sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+      "source_stream_check": {
+        "median_ms": 22.41,
+        "median_traced_peak_B": 295075,
+        "median_traced_retained_B": 153400
+      },
+      "dag_check": {
+        "median_ms": 25.098,
+        "median_traced_peak_B": 253512,
+        "median_traced_retained_B": 99006
+      },
+      "source_parse_only": {
+        "median_ms": 5.684,
+        "median_traced_peak_B": 291926,
+        "median_traced_retained_B": 150528
+      },
+      "dag_decode_only": {
+        "median_ms": 8.983,
+        "median_traced_peak_B": 253456,
+        "median_traced_retained_B": 94726
+      },
+      "kernel_only_source_terms": {
+        "median_ms": 15.84,
+        "median_traced_peak_B": 19490,
+        "median_traced_retained_B": 17376
+      },
+      "kernel_only_shared_terms": {
+        "median_ms": 15.836,
+        "median_traced_peak_B": 19490,
+        "median_traced_retained_B": 17376
+      },
+      "source_process_trials": [
+        {
+          "startup_peak_B": 24768512,
+          "process_peak_B": 24944640,
+          "declarations": 45
+        }
+      ],
+      "dag_process_trials": [
+        {
+          "startup_peak_B": 24621056,
+          "process_peak_B": 24924160,
+          "declarations": 45
+        }
+      ]
+    },
+    "add_comm": {
+      "source_bytes": 2697,
+      "dag_bytes": 1011,
+      "gzip_source_bytes": 520,
+      "gzip_dag_bytes": 817,
+      "unique_nodes": 222,
+      "expanded_nodes": 580,
+      "max_depth": 15,
+      "declarations": 9,
+      "work_units_each": 7772,
+      "theorems": 7,
+      "sha256": "baa861e125cb193f294c6041414b1b36e213ae2f5d25e921731a321863ec59b6",
+      "source_stream_check": {
+        "median_ms": 8.253,
+        "median_traced_peak_B": 212706,
+        "median_traced_retained_B": 64065
+      },
+      "dag_check": {
+        "median_ms": 9.288,
+        "median_traced_peak_B": 133998,
+        "median_traced_retained_B": 38595
+      },
+      "source_parse_only": {
+        "median_ms": 2.525,
+        "median_traced_peak_B": 203022,
+        "median_traced_retained_B": 54445
+      },
+      "dag_decode_only": {
+        "median_ms": 3.897,
+        "median_traced_peak_B": 133494,
+        "median_traced_retained_B": 36003
+      },
+      "kernel_only_source_terms": {
+        "median_ms": 5.495,
+        "median_traced_peak_B": 15738,
+        "median_traced_retained_B": 13256
+      },
+      "kernel_only_shared_terms": {
+        "median_ms": 5.442,
+        "median_traced_peak_B": 15738,
+        "median_traced_retained_B": 13256
+      },
+      "source_process_trials": [
+        {
+          "startup_peak_B": 24793088,
+          "process_peak_B": 24952832,
+          "declarations": 9
+        }
+      ],
+      "dag_process_trials": [
+        {
+          "startup_peak_B": 24682496,
+          "process_peak_B": 24891392,
+          "declarations": 9
+        }
+      ]
+    },
+    "repeated_512": {
+      "source_bytes": 35328,
+      "dag_bytes": 7257,
+      "gzip_source_bytes": 1427,
+      "gzip_dag_bytes": 1205,
+      "unique_nodes": 7,
+      "expanded_nodes": 5120,
+      "max_depth": 3,
+      "declarations": 512,
+      "work_units_each": 16384,
+      "theorems": 512,
+      "sha256": "4aa55b6198f512152dbd7f1f750dd042b3015e886796a27102207c21ff6b2a4c",
+      "source_stream_check": {
+        "median_ms": 43.464,
+        "median_traced_peak_B": 600847,
+        "median_traced_retained_B": 459515
+      },
+      "dag_check": {
+        "median_ms": 19.654,
+        "median_traced_peak_B": 173892,
+        "median_traced_retained_B": 124256
+      },
+      "source_parse_only": {
+        "median_ms": 26.228,
+        "median_traced_peak_B": 624071,
+        "median_traced_retained_B": 482803
+      },
+      "dag_decode_only": {
+        "median_ms": 6.895,
+        "median_traced_peak_B": 173836,
+        "median_traced_retained_B": 115176
+      },
+      "kernel_only_source_terms": {
+        "median_ms": 13.545,
+        "median_traced_peak_B": 20592,
+        "median_traced_retained_B": 14080
+      },
+      "kernel_only_shared_terms": {
+        "median_ms": 13.126,
+        "median_traced_peak_B": 20592,
+        "median_traced_retained_B": 14080
+      },
+      "source_process_trials": [
+        {
+          "startup_peak_B": 24944640,
+          "process_peak_B": 25444352,
+          "declarations": 512
+        }
+      ],
+      "dag_process_trials": [
+        {
+          "startup_peak_B": 24788992,
+          "process_peak_B": 25075712,
+          "declarations": 512
+        }
+      ]
+    },
+    "chain_512": {
+      "source_bytes": 16888,
+      "dag_bytes": 10712,
+      "gzip_source_bytes": 2378,
+      "gzip_dag_bytes": 3456,
+      "unique_nodes": 1025,
+      "expanded_nodes": 2046,
+      "max_depth": 2,
+      "declarations": 512,
+      "work_units_each": 6649,
+      "theorems": 0,
+      "sha256": "cbbfa5e4454ec4b3b0d038e52aadecfba6a54835bab028af2cb1bed6fdf51755",
+      "source_stream_check": {
+        "median_ms": 26.241,
+        "median_traced_peak_B": 457453,
+        "median_traced_retained_B": 316517
+      },
+      "dag_check": {
+        "median_ms": 34.967,
+        "median_traced_peak_B": 576732,
+        "median_traced_retained_B": 253968
+      },
+      "source_parse_only": {
+        "median_ms": 11.46,
+        "median_traced_peak_B": 480813,
+        "median_traced_retained_B": 339941
+      },
+      "dag_decode_only": {
+        "median_ms": 24.216,
+        "median_traced_peak_B": 576572,
+        "median_traced_retained_B": 244880
+      },
+      "kernel_only_source_terms": {
+        "median_ms": 10.333,
+        "median_traced_peak_B": 20344,
+        "median_traced_retained_B": 13832
+      },
+      "kernel_only_shared_terms": {
+        "median_ms": 10.397,
+        "median_traced_peak_B": 20344,
+        "median_traced_retained_B": 13832
+      },
+      "source_process_trials": [
+        {
+          "startup_peak_B": 24694784,
+          "process_peak_B": 25047040,
+          "declarations": 512
+        }
+      ],
+      "dag_process_trials": [
+        {
+          "startup_peak_B": 24743936,
+          "process_peak_B": 25333760,
+          "declarations": 512
+        }
+      ]
+    }
+  }
+}

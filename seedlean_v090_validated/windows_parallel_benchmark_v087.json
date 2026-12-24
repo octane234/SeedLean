@@ -1,0 +1,250 @@
+﻿{
+  "fixtures": {
+    "develop_16": {
+      "compact": {
+        "median_ms": 1.5368,
+        "median_peak_B": 29076,
+        "peak_trials_B": [
+          28980,
+          29108,
+          29076
+        ],
+        "time_trials_ms": [
+          1.623,
+          1.5368,
+          1.4771
+        ]
+      },
+      "compact_report_bytes": 562,
+      "deterministic": {
+        "finite_triangle": "NOT_CHECKED",
+        "logical_work": 969,
+        "outcomes": null,
+        "result_bytes": 269,
+        "result_sha256": "cf8f6b5118cf2d4b9600899ea3d82caec4067d3406fcb0eca0d69e0beecb4add"
+      },
+      "full": {
+        "median_ms": 1.6268,
+        "median_peak_B": 29188,
+        "peak_trials_B": [
+          29040,
+          29220,
+          29188
+        ],
+        "time_trials_ms": [
+          1.6254,
+          1.6268,
+          1.6297
+        ]
+      },
+      "full_report_bytes": 844,
+      "input_bytes": 869
+    },
+    "develop_32": {
+      "compact": {
+        "median_ms": 3.5527,
+        "median_peak_B": 48051,
+        "peak_trials_B": [
+          48051,
+          48051,
+          47839
+        ],
+        "time_trials_ms": [
+          3.3206,
+          3.5527,
+          3.5883
+        ]
+      },
+      "compact_report_bytes": 563,
+      "deterministic": {
+        "finite_triangle": "NOT_CHECKED",
+        "logical_work": 2409,
+        "outcomes": null,
+        "result_bytes": 509,
+        "result_sha256": "c6aba115b924cdb55a2bf9ad02623f1f3cf4fa1302cae8ababb38571ec0e22c4"
+      },
+      "full": {
+        "median_ms": 3.0724,
+        "median_peak_B": 47949,
+        "peak_trials_B": [
+          47839,
+          48051,
+          47949
+        ],
+        "time_trials_ms": [
+          3.0069,
+          3.0724,
+          3.3669
+        ]
+      },
+      "full_report_bytes": 1085,
+      "input_bytes": 1621
+    },
+    "develop_4": {
+      "compact": {
+        "median_ms": 0.6544,
+        "median_peak_B": 12040,
+        "peak_trials_B": [
+          12072,
+          12040,
+          12008
+        ],
+        "time_trials_ms": [
+          0.645,
+          0.6731,
+          0.6544
+        ]
+      },
+      "compact_report_bytes": 561,
+      "deterministic": {
+        "finite_triangle": "NOT_CHECKED",
+        "logical_work": 225,
+        "outcomes": null,
+        "result_bytes": 95,
+        "result_sha256": "5dc5c40d08b2d73531184c786bf63e72a7915c1f9dfa9dd12dbc011e7b132f25"
+      },
+      "full": {
+        "median_ms": 0.6602,
+        "median_peak_B": 12160,
+        "peak_trials_B": [
+          12248,
+          12160,
+          12104
+        ],
+        "time_trials_ms": [
+          0.6602,
+          0.6484,
+          0.703
+        ]
+      },
+      "full_report_bytes": 669,
+      "input_bytes": 311
+    },
+    "triangle_1": {
+      "compact": {
+        "median_ms": 0.8967,
+        "median_peak_B": 9951,
+        "peak_trials_B": [
+          9899,
+          10053,
+          9951
+        ],
+        "time_trials_ms": [
+          0.9004,
+          0.877,
+          0.8967
+        ]
+      },
+      "compact_report_bytes": 554,
+      "deterministic": {
+        "finite_triangle": "ACCEPT",
+        "logical_work": 346,
+        "outcomes": 4,
+        "result_bytes": 53,
+        "result_sha256": "2fc52b5f3537a9dfb9ca086bab8ad173304d01c9eb6a146ce76ddc0a237d6a8f"
+      },
+      "full": {
+        "median_ms": 0.97,
+        "median_peak_B": 9899,
+        "peak_trials_B": [
+          9899,
+          9899,
+          10009
+        ],
+        "time_trials_ms": [
+          0.9587,
+          0.97,
+          0.9732
+        ]
+      },
+      "full_report_bytes": 620,
+      "input_bytes": 174
+    },
+    "triangle_3": {
+      "compact": {
+        "median_ms": 6.9602,
+        "median_peak_B": 17591,
+        "peak_trials_B": [
+          17643,
+          17591,
+          17591
+        ],
+        "time_trials_ms": [
+          6.9602,
+          6.4303,
+          7.2593
+        ]
+      },
+      "compact_report_bytes": 556,
+      "deterministic": {
+        "finite_triangle": "ACCEPT",
+        "logical_work": 3750,
+        "outcomes": 16,
+        "result_bytes": 81,
+        "result_sha256": "a6eeac12981b9cb096606031f9eedfa1637cdae61c38d551b004293915e53c5a"
+      },
+      "full": {
+        "median_ms": 6.3111,
+        "median_peak_B": 17701,
+        "peak_trials_B": [
+          17643,
+          17701,
+          17753
+        ],
+        "time_trials_ms": [
+          6.3111,
+          6.2866,
+          7.0483
+        ]
+      },
+      "full_report_bytes": 650,
+      "input_bytes": 266
+    },
+    "triangle_5": {
+      "compact": {
+        "median_ms": 67.6883,
+        "median_peak_B": 39203,
+        "peak_trials_B": [
+          39151,
+          39203,
+          39261
+        ],
+        "time_trials_ms": [
+          67.6883,
+          74.4574,
+          66.1022
+        ]
+      },
+      "compact_report_bytes": 558,
+      "deterministic": {
+        "finite_triangle": "ACCEPT",
+        "logical_work": 42232,
+        "outcomes": 64,
+        "result_bytes": 109,
+        "result_sha256": "582247bb16d2e4c7253274c4ebdbd0625f122e49c39c9fcbfd61391aca9df8c0"
+      },
+      "full": {
+        "median_ms": 66.3707,
+        "median_peak_B": 39151,
+        "peak_trials_B": [
+          39151,
+          39151,
+          39151
+        ],
+        "time_trials_ms": [
+          77.9666,
+          66.1055,
+          66.3707
+        ]
+      },
+      "full_report_bytes": 680,
+      "input_bytes": 358
+    }
+  },
+  "method": "Separate timing/allocation trials; prebuilt inputs excluded. Full and compact use the same checks; compact drops output term, not proof compression or hard RSS improvement. Triangle separately enumerates one parallel-step outcome set and all its successors, bounded by the work and per-set outcome caps.",
+  "native": "UNMEASURED",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.3",
+  "repeats": 3,
+  "version": "0.8.7"
+}

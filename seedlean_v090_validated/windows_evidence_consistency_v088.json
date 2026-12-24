@@ -1,0 +1,147 @@
+{
+  "external_meaning": "UNVERIFIED",
+  "local_benchmark": {
+    "consistency": "ACCEPT",
+    "fixtures": {
+      "develop_16": {
+        "compact_report_bytes": 608,
+        "deterministic": {
+          "finite_triangle": "NOT_CHECKED",
+          "logical_work": 1821,
+          "outcomes": null,
+          "result_bytes": 536,
+          "result_sha256": "4da481f6c1aaa4f6416bbb35a22b5f1824f25be976e0b94c280ef34af3820d51"
+        },
+        "full_report_bytes": 1157,
+        "input_bytes": 2125
+      },
+      "develop_32": {
+        "compact_report_bytes": 608,
+        "deterministic": {
+          "finite_triangle": "NOT_CHECKED",
+          "logical_work": 3981,
+          "outcomes": null,
+          "result_bytes": 904,
+          "result_sha256": "ca2b46551491db25095b0c24f53a24a2cdee4ccf0157884fca7d1a78f3846566"
+        },
+        "full_report_bytes": 1525,
+        "input_bytes": 4045
+      },
+      "develop_4": {
+        "compact_report_bytes": 607,
+        "deterministic": {
+          "finite_triangle": "NOT_CHECKED",
+          "logical_work": 537,
+          "outcomes": null,
+          "result_bytes": 260,
+          "result_sha256": "7b7e73b78b57b7ee1e94fca6c3e37363a5b89ba3d421a3cecfbe68a414cb98bd"
+        },
+        "full_report_bytes": 880,
+        "input_bytes": 685
+      },
+      "triangle_1": {
+        "compact_report_bytes": 601,
+        "deterministic": {
+          "finite_triangle": "ACCEPT",
+          "logical_work": 2230,
+          "outcomes": 4,
+          "result_bytes": 191,
+          "result_sha256": "9a00300df406157a6792257e5946a6aecf1e2e35dd585865e96ecd133ecd2175"
+        },
+        "full_report_bytes": 805,
+        "input_bytes": 326
+      },
+      "triangle_3": {
+        "compact_report_bytes": 603,
+        "deterministic": {
+          "finite_triangle": "ACCEPT",
+          "logical_work": 24454,
+          "outcomes": 16,
+          "result_bytes": 237,
+          "result_sha256": "4c1db20199c9bf9a92c7fa3075dce28a73222c7f77619011a234c632d32d497a"
+        },
+        "full_report_bytes": 853,
+        "input_bytes": 566
+      },
+      "triangle_5": {
+        "compact_report_bytes": 604,
+        "deterministic": {
+          "finite_triangle": "ACCEPT",
+          "logical_work": 283806,
+          "outcomes": 64,
+          "result_bytes": 283,
+          "result_sha256": "4ae71183bbd3643568605188954ce040fc1f7e4e46381d9db84dda749ccc941b"
+        },
+        "full_report_bytes": 900,
+        "input_bytes": 806
+      }
+    },
+    "measurement_repeated_here": false,
+    "note": "Reported times and allocations are not attested.",
+    "version": "0.8.8"
+  },
+  "native_evidence": {
+    "axiom_free_theorems": 75,
+    "completed_stages": 71,
+    "core_olean_sha256_reported": "afd2f271718ad718497f987eecf46c9f33ab92d2c2d62430b44decb2fb3c4d75",
+    "counts": {
+      "baseline_examples": 1968,
+      "baseline_theorems": 289,
+      "new_examples": 175,
+      "new_theorem_candidates": 35
+    },
+    "external_meaning": "UNVERIFIED",
+    "general_raw_subject_reduction": "UNPROVEN",
+    "historical_native_iota_specification": "ACCEPT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_execution_repeated_here": false,
+    "native_measurements_repeated_here": false,
+    "new_axiom_free_names": [
+      "SeedLeanFormal.Iota088.dev_lam_inv",
+      "SeedLeanFormal.Iota088.dev_par",
+      "SeedLeanFormal.Iota088.dev_rec_head_inv",
+      "SeedLeanFormal.Iota088.dev_succ_inv",
+      "SeedLeanFormal.Iota088.dev_zero_inv",
+      "SeedLeanFormal.Iota088.par_chain_to_raw",
+      "SeedLeanFormal.Iota088.par_lam_inv",
+      "SeedLeanFormal.Iota088.par_raw_reduces",
+      "SeedLeanFormal.Iota088.par_rec_head_inv",
+      "SeedLeanFormal.Iota088.par_refl",
+      "SeedLeanFormal.Iota088.par_succ_inv",
+      "SeedLeanFormal.Iota088.par_zero_inv",
+      "SeedLeanFormal.Iota088.raw_par_iff",
+      "SeedLeanFormal.Iota088.raw_step_par",
+      "SeedLeanFormal.Iota088.raw_to_par_chain",
+      "SeedLeanFormal.Iota088.reduces_app",
+      "SeedLeanFormal.Iota088.reduces_rec"
+    ],
+    "new_axiom_free_theorems": 17,
+    "pi_injectivity": "ACCEPT_CLOSED_VALUES",
+    "python_implementation_soundness": "UNPROVEN",
+    "raw_confluence": "ACCEPT_CLOSED_VALUES",
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "363f0c94b0473762e72b9cef6027e213c3be8fef608fe3e4e58eae7f1dea8cff",
+    "root_beta_preservation": "ACCEPT_CHECKED_ENV_WF_CONTEXT",
+    "sorryAx_dependent_theorems": 0,
+    "source_bytes": 1234716,
+    "source_sha256": "cee4200b4d1655602a12c876e83dbb809ece2997fd54d66eee161747004ade67",
+    "successful_stage_elapsed_s_reported": 575.9571588013787,
+    "total_axiom_audits": 324,
+    "total_formal_examples": 2143,
+    "typing_uniqueness": "ACCEPT_CHECKED_ENV_CONVERSION"
+  },
+  "native_execution_repeated_here": false,
+  "probe_evidence": {
+    "axiom_free_theorems": 17,
+    "native_execution_repeated_here": false,
+    "new_audits": 35,
+    "new_examples": 175,
+    "receipt_written_by_probe": false,
+    "transcript_consistency": "ACCEPT",
+    "transcript_sha256": "1d07136a0e054fb86f774b6564e02adda01f0783f5e15278391ed665eb805152"
+  },
+  "python_implementation_soundness": "UNPROVEN",
+  "version": "0.8.8",
+  "windows_benchmark_status": "NOT_SUPPLIED"
+}

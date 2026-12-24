@@ -1,0 +1,209 @@
+{
+  "baseline_core_olean_sha256": "afd2f271718ad718497f987eecf46c9f33ab92d2c2d62430b44decb2fb3c4d75",
+  "baseline_receipt_sha256": "363f0c94b0473762e72b9cef6027e213c3be8fef608fe3e4e58eae7f1dea8cff",
+  "baseline_source_sha256": "cee4200b4d1655602a12c876e83dbb809ece2997fd54d66eee161747004ade67",
+  "combined_source_sha256": "d87ddf2c4d281b7bac5c215857b989839d19a5523a7ac7d8216408e05d9f1781",
+  "counts": {
+    "baseline_examples": 2143,
+    "baseline_theorems": 324,
+    "new_examples": 80,
+    "new_theorem_candidates": 28
+  },
+  "previous_plan_sha256": "c9116461425154ce5c36f6c114fb34fcd3e7807b45fced91e9f6fd3e6342f368",
+  "revision": "subject-1-lift-hotfix-2-option-removal",
+  "specification_bytes": 16710,
+  "specification_sha256": "8a03c090754b0e576a6175ffdc7fa5f9ed0e4fe79e7e3bfe3954ecaa38d66e43",
+  "stages": [
+    {
+      "examples": 0,
+      "expected": [
+        "SeedLeanFormal.Subject089.context_wellformed",
+        "SeedLeanFormal.Subject089.context_symm",
+        "SeedLeanFormal.Subject089.context_identity",
+        "SeedLeanFormal.Subject089.context_transport",
+        "SeedLeanFormal.Subject089.context_equivalence",
+        "SeedLeanFormal.Subject089.restore_type",
+        "SeedLeanFormal.Subject089.canonical_app",
+        "SeedLeanFormal.Subject089.lift_gap",
+        "SeedLeanFormal.Subject089.subst_gap",
+        "SeedLeanFormal.Subject089.rec_subst_p",
+        "SeedLeanFormal.Subject089.rec_subst_z",
+        "SeedLeanFormal.Subject089.rec_subst_s",
+        "SeedLeanFormal.Subject089.rec_subst_n",
+        "SeedLeanFormal.Subject089.step_subst_n",
+        "SeedLeanFormal.Subject089.step_subst_ih",
+        "SeedLeanFormal.Subject089.rec_apply_p",
+        "SeedLeanFormal.Subject089.rec_apply_z",
+        "SeedLeanFormal.Subject089.rec_apply_s",
+        "SeedLeanFormal.Subject089.rec_apply_n",
+        "SeedLeanFormal.Subject089.rec_inversion",
+        "SeedLeanFormal.Subject089.iota_zero_preservation",
+        "SeedLeanFormal.Subject089.iota_succ_preservation",
+        "SeedLeanFormal.Subject089.raw_subject_reduction",
+        "SeedLeanFormal.Subject089.reduces_subject_reduction",
+        "SeedLeanFormal.Subject089.raw_type_formation_preserved",
+        "SeedLeanFormal.Subject089.raw_step_typed_conversion",
+        "SeedLeanFormal.Subject089.reverse_beta_not_preservation",
+        "SeedLeanFormal.Subject089.unchecked_delta_not_preservation",
+        "SEEDLEAN089_SUBJECT_SPEC_COMPLETE"
+      ],
+      "name": "SubjectCore",
+      "source_bytes": 16728,
+      "source_sha256": "f80186614570d7005645be605ad42c6b02d7b972f5666b75ddc23bb4721f076e"
+    },
+    {
+      "examples": 10,
+      "expected": [
+        "SEEDLEAN089_BATCH_001_GROUP_001",
+        "SEEDLEAN089_BATCH_001_GROUP_002",
+        "SEEDLEAN089_BATCH_001_GROUP_003",
+        "SEEDLEAN089_BATCH_001_GROUP_004",
+        "SEEDLEAN089_BATCH_001_GROUP_005",
+        "SEEDLEAN089_BATCH_001_GROUP_006",
+        "SEEDLEAN089_BATCH_001_GROUP_007",
+        "SEEDLEAN089_BATCH_001_GROUP_008",
+        "SEEDLEAN089_BATCH_001_GROUP_009",
+        "SEEDLEAN089_BATCH_001_GROUP_010",
+        "SEEDLEAN089_BATCH_001_COMPLETE"
+      ],
+      "name": "SubjectBatch001",
+      "source_bytes": 6616,
+      "source_sha256": "a98f3aa95ce907ed4898e315502a2f644187e0b6fd598b00c61c6b0e5e2af0dc"
+    },
+    {
+      "examples": 10,
+      "expected": [
+        "SEEDLEAN089_BATCH_002_GROUP_001",
+        "SEEDLEAN089_BATCH_002_GROUP_002",
+        "SEEDLEAN089_BATCH_002_GROUP_003",
+        "SEEDLEAN089_BATCH_002_GROUP_004",
+        "SEEDLEAN089_BATCH_002_GROUP_005",
+        "SEEDLEAN089_BATCH_002_GROUP_006",
+        "SEEDLEAN089_BATCH_002_GROUP_007",
+        "SEEDLEAN089_BATCH_002_GROUP_008",
+        "SEEDLEAN089_BATCH_002_GROUP_009",
+        "SEEDLEAN089_BATCH_002_GROUP_010",
+        "SEEDLEAN089_BATCH_002_COMPLETE"
+      ],
+      "name": "SubjectBatch002",
+      "source_bytes": 13775,
+      "source_sha256": "6a9a18f77bd14e7cb100681479224500a966f9de783c711164d71ef47ad13837"
+    },
+    {
+      "examples": 10,
+      "expected": [
+        "SEEDLEAN089_BATCH_003_GROUP_001",
+        "SEEDLEAN089_BATCH_003_GROUP_002",
+        "SEEDLEAN089_BATCH_003_GROUP_003",
+        "SEEDLEAN089_BATCH_003_GROUP_004",
+        "SEEDLEAN089_BATCH_003_GROUP_005",
+        "SEEDLEAN089_BATCH_003_GROUP_006",
+        "SEEDLEAN089_BATCH_003_GROUP_007",
+        "SEEDLEAN089_BATCH_003_GROUP_008",
+        "SEEDLEAN089_BATCH_003_GROUP_009",
+        "SEEDLEAN089_BATCH_003_GROUP_010",
+        "SEEDLEAN089_BATCH_003_COMPLETE"
+      ],
+      "name": "SubjectBatch003",
+      "source_bytes": 15231,
+      "source_sha256": "9dd9f10f8977d893b02f95498756ba658796bc31f33ee7ef53cffc0f34962439"
+    },
+    {
+      "examples": 10,
+      "expected": [
+        "SEEDLEAN089_BATCH_004_GROUP_001",
+        "SEEDLEAN089_BATCH_004_GROUP_002",
+        "SEEDLEAN089_BATCH_004_GROUP_003",
+        "SEEDLEAN089_BATCH_004_GROUP_004",
+        "SEEDLEAN089_BATCH_004_GROUP_005",
+        "SEEDLEAN089_BATCH_004_GROUP_006",
+        "SEEDLEAN089_BATCH_004_GROUP_007",
+        "SEEDLEAN089_BATCH_004_GROUP_008",
+        "SEEDLEAN089_BATCH_004_GROUP_009",
+        "SEEDLEAN089_BATCH_004_GROUP_010",
+        "SEEDLEAN089_BATCH_004_COMPLETE"
+      ],
+      "name": "SubjectBatch004",
+      "source_bytes": 16050,
+      "source_sha256": "b755f0b3eed4cbf887a10e4f9509ea0bfa7e5a881b29c9a27925c04ddd5f929b"
+    },
+    {
+      "examples": 10,
+      "expected": [
+        "SEEDLEAN089_BATCH_005_GROUP_001",
+        "SEEDLEAN089_BATCH_005_GROUP_002",
+        "SEEDLEAN089_BATCH_005_GROUP_003",
+        "SEEDLEAN089_BATCH_005_GROUP_004",
+        "SEEDLEAN089_BATCH_005_GROUP_005",
+        "SEEDLEAN089_BATCH_005_GROUP_006",
+        "SEEDLEAN089_BATCH_005_GROUP_007",
+        "SEEDLEAN089_BATCH_005_GROUP_008",
+        "SEEDLEAN089_BATCH_005_GROUP_009",
+        "SEEDLEAN089_BATCH_005_GROUP_010",
+        "SEEDLEAN089_BATCH_005_COMPLETE"
+      ],
+      "name": "SubjectBatch005",
+      "source_bytes": 12952,
+      "source_sha256": "ab13f68f779d13d0bd712bfaf759f9939799751f57f6404479be769c20f55307"
+    },
+    {
+      "examples": 10,
+      "expected": [
+        "SEEDLEAN089_BATCH_006_GROUP_001",
+        "SEEDLEAN089_BATCH_006_GROUP_002",
+        "SEEDLEAN089_BATCH_006_GROUP_003",
+        "SEEDLEAN089_BATCH_006_GROUP_004",
+        "SEEDLEAN089_BATCH_006_GROUP_005",
+        "SEEDLEAN089_BATCH_006_GROUP_006",
+        "SEEDLEAN089_BATCH_006_GROUP_007",
+        "SEEDLEAN089_BATCH_006_GROUP_008",
+        "SEEDLEAN089_BATCH_006_GROUP_009",
+        "SEEDLEAN089_BATCH_006_GROUP_010",
+        "SEEDLEAN089_BATCH_006_COMPLETE"
+      ],
+      "name": "SubjectBatch006",
+      "source_bytes": 4657,
+      "source_sha256": "eb06a00e30aa579601f2b5cf139756a98327b4e466cd365ccb9d885f124d53f2"
+    },
+    {
+      "examples": 10,
+      "expected": [
+        "SEEDLEAN089_BATCH_007_GROUP_001",
+        "SEEDLEAN089_BATCH_007_GROUP_002",
+        "SEEDLEAN089_BATCH_007_GROUP_003",
+        "SEEDLEAN089_BATCH_007_GROUP_004",
+        "SEEDLEAN089_BATCH_007_GROUP_005",
+        "SEEDLEAN089_BATCH_007_GROUP_006",
+        "SEEDLEAN089_BATCH_007_GROUP_007",
+        "SEEDLEAN089_BATCH_007_GROUP_008",
+        "SEEDLEAN089_BATCH_007_GROUP_009",
+        "SEEDLEAN089_BATCH_007_GROUP_010",
+        "SEEDLEAN089_BATCH_007_COMPLETE"
+      ],
+      "name": "SubjectBatch007",
+      "source_bytes": 4570,
+      "source_sha256": "2678339a65c69ff7b1338e046f41f1fc35e002163d10df67dc588cf119e485e3"
+    },
+    {
+      "examples": 10,
+      "expected": [
+        "SEEDLEAN089_BATCH_008_GROUP_001",
+        "SEEDLEAN089_BATCH_008_GROUP_002",
+        "SEEDLEAN089_BATCH_008_GROUP_003",
+        "SEEDLEAN089_BATCH_008_GROUP_004",
+        "SEEDLEAN089_BATCH_008_GROUP_005",
+        "SEEDLEAN089_BATCH_008_GROUP_006",
+        "SEEDLEAN089_BATCH_008_GROUP_007",
+        "SEEDLEAN089_BATCH_008_GROUP_008",
+        "SEEDLEAN089_BATCH_008_GROUP_009",
+        "SEEDLEAN089_BATCH_008_GROUP_010",
+        "SEEDLEAN089_BATCH_008_COMPLETE",
+        "SEEDLEAN089_SUBJECT_FIXTURES_COMPLETE"
+      ],
+      "name": "SubjectBatch008",
+      "source_bytes": 4618,
+      "source_sha256": "0c52726460dbd57b21ed821f5da2af2173a577d08a0e433f00d369f8eaff7cc0"
+    }
+  ],
+  "version": "0.8.9"
+}

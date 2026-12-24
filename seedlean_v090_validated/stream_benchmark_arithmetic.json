@@ -1,0 +1,136 @@
+{
+  "fixture": "arithmetic",
+  "method": "separate timing and tracemalloc trials, include file read/index/replay; SQLite native allocations not traced; stage profile retains index; cache sweeps single trial",
+  "native_lean": "UNMEASURED",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "repeats": 1,
+  "result": {
+    "cache_sweep": [],
+    "fresh_process": {
+      "full": {
+        "after": {
+          "peak_B": 103890944,
+          "resident_B": 103890944
+        },
+        "before": {
+          "peak_B": 99913728,
+          "resident_B": 99913728
+        },
+        "note": "process high-water includes imports and allocator overhead"
+      },
+      "stream": {
+        "after": {
+          "peak_B": 101298176,
+          "resident_B": 101298176
+        },
+        "before": {
+          "peak_B": 99885056,
+          "resident_B": 99885056
+        },
+        "note": "process high-water includes imports and allocator overhead"
+      }
+    },
+    "lean_source_bytes": 734378,
+    "lean_source_sha256": "9809e8dfa730676c9f63333c0233e30cf50a73f840bb4aa58e6de9a21bded493",
+    "legacy_bytes": 37807,
+    "legacy_raw_bytes": 187801,
+    "plan_profile": {
+      "checking_peak_including_index_B": 365868,
+      "preflight_peak_B": 199117,
+      "resident_after_check_B": 257112,
+      "resident_after_index_B": 55971
+    },
+    "selected_bytes": 3157,
+    "stages": {
+      "full_replay": {
+        "median_ms": 68.032274,
+        "median_peak_B": 3444588,
+        "peak_trials_B": [
+          3444588
+        ],
+        "time_trials_ms": [
+          68.032274
+        ]
+      },
+      "full_source": {
+        "median_ms": 86.291731,
+        "median_peak_B": 7170910,
+        "peak_trials_B": [
+          7170910
+        ],
+        "time_trials_ms": [
+          86.291731
+        ]
+      },
+      "pack_legacy_to_stream": {
+        "median_ms": 115.719201,
+        "median_peak_B": 3466866,
+        "peak_trials_B": [
+          3466866
+        ],
+        "time_trials_ms": [
+          115.719201
+        ]
+      },
+      "stream_replay": {
+        "median_ms": 290.281595,
+        "median_peak_B": 370180,
+        "peak_trials_B": [
+          370180
+        ],
+        "time_trials_ms": [
+          290.281595
+        ]
+      },
+      "stream_source": {
+        "median_ms": 357.293353,
+        "median_peak_B": 370292,
+        "peak_trials_B": [
+          370292
+        ],
+        "time_trials_ms": [
+          357.293353
+        ]
+      }
+    },
+    "stats": {
+      "context_record_reads": 105,
+      "contract_sha256": "9125a06ad92e9fb1417ff5f40c0fa6ef4c256f6237cb5fbec1b11f059da37d7a",
+      "declarations": 45,
+      "dual_check": false,
+      "external_meaning": "UNVERIFIED",
+      "index_bytes": 475136,
+      "kernel_work": null,
+      "local_derivation_replay": "ACCEPT",
+      "metadata_reads": 19640,
+      "native_formal_replay": "UNVERIFIED",
+      "oracle_work": null,
+      "parent_sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+      "premise_cache": {
+        "evictions": 8,
+        "expired": 4569,
+        "hits": 5401,
+        "reloads": 8
+      },
+      "premise_cache_peak": 32,
+      "python_implementation_soundness": "UNPROVEN",
+      "replay_work": 123537,
+      "rows": 4659,
+      "selected_sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+      "stream_implementation_sha256": "deee46f3216c39a3f0372eed7de3d24bef6744852545651406ae8626001aa971",
+      "stream_sha256": "dc377927bf384453bca6bc077405c746823c2d706c8ccb15c161f9358a7cad67",
+      "syntactic_live_peak": 39,
+      "template_record_reads": 9064,
+      "term_record_reads": 5256,
+      "theorems": 31,
+      "unique_contexts": 105,
+      "unique_templates": 3673,
+      "unique_terms": 2126,
+      "version": "0.7.2"
+    },
+    "stream_bytes": 34313,
+    "stream_raw_bytes": 60147
+  },
+  "version": "0.7.2"
+}

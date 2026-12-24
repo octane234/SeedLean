@@ -1,0 +1,78 @@
+{
+  "external_meaning": "UNVERIFIED",
+  "full_calculus_canonicity": "UNPROVEN",
+  "general_normalization": "UNPROVEN",
+  "local_benchmark": {
+    "consistency": "ACCEPT",
+    "fixtures": {
+      "1": {
+        "input_sha256": "1f224d4f72e020d61edbc7776bf76a2f2eb94277c6b40fe0aeaec2cc8b9af40a",
+        "normal_form_sha256": "2afd9e7ea743871a5f0b7ebf407a27fd233e4ccd8e91e8a35dc2621ed891c3e3",
+        "trace_steps": 4,
+        "value": 2
+      },
+      "3": {
+        "input_sha256": "42287e63d65ef98e5b2f5937558461e3c497cea4753255d816ae7e6e41e2026c",
+        "normal_form_sha256": "30f8b7d02607d2400ce6e1fe68ed42093822d03e88615ddd72d18d8269552573",
+        "trace_steps": 10,
+        "value": 6
+      },
+      "6": {
+        "input_sha256": "65b1848a608ecbd2ca47ec8a7335526ed7bb76df7af76cb86dad102c8d378df9",
+        "normal_form_sha256": "e85693c07d8d5f382304796657a8ea0052536b1b32c22d015a347a6967ff540f",
+        "trace_steps": 19,
+        "value": 12
+      },
+      "9": {
+        "input_sha256": "55b2369322ee7ec9b66fc34b680d0e77fc399def8c13399d1c709d3e048a448e",
+        "normal_form_sha256": "aaad1a1926ec1164e51d26f4b68191c0453095f1f7a261d343452931d07185d9",
+        "trace_steps": 28,
+        "value": 18
+      }
+    },
+    "measurement_repeated_here": false,
+    "version": "0.9.0"
+  },
+  "native_evidence": {
+    "arithmetic_conversion_decision": "ACCEPT_CHECKED_ENV_ZERO_SUCC_ADD_FRAGMENT",
+    "arithmetic_weak_normalization": "ACCEPT_ZERO_SUCC_ADD_FRAGMENT",
+    "axiom_free_theorems": 80,
+    "canonical_core_sha256_reported": "a92b78fe00a9ccdcac2f78cbb83dcd290518e00327885bde164b47ed2fcb95d1",
+    "completed_new_stages": 11,
+    "conditional_conversion_decision": "ACCEPT_GIVEN_NORMAL_REDUCTS_CHECKED_ENV",
+    "counts": {
+      "baseline_examples": 2223,
+      "baseline_theorems": 352,
+      "new_examples": 148,
+      "new_theorem_candidates": 28
+    },
+    "external_meaning": "UNVERIFIED",
+    "full_calculus_canonicity": "UNPROVEN",
+    "general_normalization": "UNPROVEN",
+    "general_raw_subject_reduction": "ACCEPT_CHECKED_ENV_WF_CONTEXT",
+    "historical_stages": 80,
+    "historical_v089_receipt_consistency": "ACCEPT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_canonical_specification": "ACCEPT",
+    "native_execution_repeated_here": false,
+    "native_measurements_repeated_here": false,
+    "new_axiom_free_theorems": 5,
+    "normal_form_uniqueness": "ACCEPT_CHECKED_ENV",
+    "python_implementation_soundness": "UNPROVEN",
+    "receipt_bytes": 27812,
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "af5bdeac82f32057bd71492cffad43d00e1050015fa434b5f830b1a539a11487",
+    "sorryAx_dependent_theorems": 0,
+    "specification_sha256": "417e8f4daaaa4f1c9f38d93c1e29d2470f3d9ee961a358fa31d6be2d0a8b7767",
+    "strong_normalization": "UNPROVEN",
+    "successful_new_stage_elapsed_s_reported": 215.98639770038426,
+    "total_axiom_audits": 380,
+    "total_formal_examples": 2371
+  },
+  "native_execution_repeated_here": false,
+  "python_implementation_soundness": "UNPROVEN",
+  "strong_normalization": "UNPROVEN",
+  "version": "0.9.0",
+  "windows_benchmark_status": "NOT_SUPPLIED"
+}

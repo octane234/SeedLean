@@ -1,0 +1,46 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing_repeats": 15,
+  "traced_memory_repeats": 3,
+  "v01_zip_sha256": "9334b3102bc17c805e40d3a01da248aaf8ae5dd86b10f9cac87eb7083523334f",
+  "v01_kernel_bytes": 11653,
+  "v02_kernel_bytes": 15369,
+  "v01_demo": {
+    "source_bytes": 2169,
+    "declarations": 17,
+    "theorems": 12,
+    "work_units": 2411,
+    "median_check_ms": 1.665,
+    "median_traced_peak_bytes": 19768,
+    "digest_map_sha256": "f677b5c37793fffb016841ffb134c877fa75f0cf61ecb00bf37c62b5ad7ce09f"
+  },
+  "v02_demo": {
+    "source_bytes": 2169,
+    "declarations": 17,
+    "theorems": 12,
+    "work_units": 2871,
+    "median_check_ms": 1.614,
+    "median_traced_peak_bytes": 19784,
+    "digest_map_sha256": "f677b5c37793fffb016841ffb134c877fa75f0cf61ecb00bf37c62b5ad7ce09f"
+  },
+  "v02_arithmetic": {
+    "source_bytes": 7015,
+    "declarations": 45,
+    "theorems": 31,
+    "work_units": 21596,
+    "median_check_ms": 8.489,
+    "median_traced_peak_bytes": 46067,
+    "digest_map_sha256": "71debfae65d35c0ece557ad7eda1c6bf92ede354e71c4d571c4f32a509f396ff"
+  },
+  "v02_packed_add_comm": {
+    "source_bytes": 2697,
+    "declarations": 9,
+    "theorems": 7,
+    "work_units": 7772,
+    "median_check_ms": 4.509,
+    "median_traced_peak_bytes": 30370,
+    "digest_map_sha256": "1ed72329013de80a17fa5ef634a4134a95fdaee4bea9e5176dde17bb85f81903"
+  },
+  "target_digest": "21f912feb3d5b61743d337b48bc5eb68c070be262a868ed3a33edac513bdb67b"
+}

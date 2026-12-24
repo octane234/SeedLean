@@ -1,0 +1,1 @@
+{"argument":["v",1],"body":["l",["c","Nat"],["l",["c","Nat"],["a",["v",2],["v",4]]]],"m":1,"mode":"beta","n":2,"sigma":[["v",0],["a",["c","Nat.succ"],["v",0]]],"version":"0.8.2"}

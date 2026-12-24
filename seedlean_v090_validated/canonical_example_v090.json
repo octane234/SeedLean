@@ -1,0 +1,1 @@
+{"version":"0.9.0","left":["add",["succ",["zero"]],["succ",["succ",["zero"]]]],"right":["succ",["succ",["succ",["zero"]]]]}

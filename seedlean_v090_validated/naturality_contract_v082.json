@@ -1,0 +1,37 @@
+{
+  "base_zip_sha256": "e3580ac2c54bc060b6d558adc5f255c304dc893cf1e339dd7baa0c7f6e5538f9",
+  "exact_bounds": {
+    "context_entries": 64,
+    "input_bytes": 262144,
+    "work": 3000000
+  },
+  "files": {
+    "NaturalityAlgebra_v082.lean": "c4ab7c64bd4ee141fd8836cb944c8d1e0c641dcb636bf4306ae313f46c8b5d0f",
+    "SeedLean081_ContextAudit.lean": "ecb66f8a594f2eb28de25bc477f291fe59f86fad0d804eb8c3a313dd4965415c",
+    "naturality_audit.py": "24637ff76d7dbab21f73bdd995463eb23b51495fdad226160a065f7f6782544d",
+    "naturality_fixtures.py": "d8087e1274da77a661d6690855913101341391ced703e9feb46242b932cffa4a",
+    "seedlean_context.py": "8d906e14fdb8df0c58fcf241de7ad26dd301bc5366f0febd33782f27bddf9ece",
+    "seedlean_dependent.py": "2b4e9cad6ce457bf5e9fd5ab41598116d876addae166e0ad03d54c8c63370e52",
+    "seedlean_naturality.py": "6a612ec880b9f0687c2fed4d65bb8f5f0b45ce6bea3fb58f85ebbd5bcc3ad181"
+  },
+  "guarantees": {
+    "external_meaning": "UNVERIFIED",
+    "general_typed_substitution": "UNPROVEN",
+    "native": "UNVERIFIED",
+    "python_implementation_soundness": "UNPROVEN",
+    "syntax": "BOUNDED_CHECKED_EQUALITY",
+    "typed": "LOCAL_DUAL_CERTIFICATE"
+  },
+  "native_source_sha256": "7da378c6381744aef771a1885fcd71e397bdcf8d48225ae3e6a7f9506bbc5196",
+  "new_counts": {
+    "baseline_examples": 542,
+    "baseline_theorems": 79,
+    "new_examples": 365,
+    "new_theorem_candidates": 36
+  },
+  "prior_fingerprints": 31,
+  "prior_formal_audits": 79,
+  "prior_tests": 643,
+  "status": "NATIVE_PENDING",
+  "version": "0.8.2"
+}

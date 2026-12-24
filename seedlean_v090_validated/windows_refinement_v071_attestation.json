@@ -1,0 +1,61 @@
+{
+  "axioms_observed": "Standard Lean axioms propext, Quot.sound and (preflight_sound) Classical.choice; no visible sorryAx. Full raw axiom maps not available. All source axiom-audit commands preserved unchanged.",
+  "cases": [
+    {
+      "declarations": 1,
+      "elapsed_seconds_rounded": 28.548,
+      "fixture": "identity",
+      "local_frozen_slr_sha256": "5bbfd322ec843e9fa62cdb1ad294abf45fbd3ced88921f9ede0134792771b9e5",
+      "observed_native_formal_replay": "ACCEPT",
+      "screenshot_sha256": {
+        "image(20261208-092214).webp": "1650ed64cabd986585c3117bcbee87e9c1fdffad27b653c65b4122969aa2e0e7",
+        "image(20261208-092807).webp": "e558a31f37834926604f2145b1085ae6e3f2ca4ff169844150ec32aca1927e08",
+        "image(20261208-092833).webp": "dcc084ef6a20cd351e945bca8688d3165e27302dfb3b3bbd4ac07bbe00149cc5"
+      },
+      "selected_sha256": "c080ea13a6a2d665b27686d8898a5f2fcab497da2e244767801f95da6f0611e8",
+      "source_sha256": "54d2c4b9c3af83f1f86a79ebb9369ac505e13096c0e88138db222b9add5893cb",
+      "theorems": 1
+    },
+    {
+      "declarations": 9,
+      "elapsed_seconds_rounded": 38.929,
+      "fixture": "add_comm",
+      "local_frozen_slr_sha256": "14bd1b75178641eabfb0b06a0fb8d802dded4ca71611748249c5c05cdff91278",
+      "observed_native_formal_replay": "ACCEPT",
+      "screenshot_sha256": {
+        "image(20261208-092404).webp": "7cc385a8c421b269427899e16ac0a6ea4f62eff3518e73d86ddde9f3756802a0"
+      },
+      "selected_sha256": "baa861e125cb193f294c6041414b1b36e213ae2f5d25e921731a321863ec59b6",
+      "source_sha256": "457b265edab16d821efc87361a6a598a34faf33f4ee0bc6f8cf5d8921c1d4e3f",
+      "theorems": 7
+    },
+    {
+      "declarations": 45,
+      "elapsed_seconds_rounded": 90.046,
+      "fixture": "arithmetic",
+      "local_frozen_slr_sha256": "0fe01c94e01868c80d4b2a943163a2688cbb24fe1f748e2795dae64ab8f40520",
+      "observed_native_formal_replay": "ACCEPT",
+      "screenshot_sha256": {
+        "image(20261208-092637).webp": "254cffa5d61ca35825ce98cbde90be947f3024d2bba9c97d52c1fa9e9d73aecf"
+      },
+      "selected_sha256": "1f5cc22cd61467bdb1697c602e419fe9a5ac764c2b357ac15a11e4a47aafa541",
+      "source_sha256": "9809e8dfa730676c9f63333c0233e30cf50a73f840bb4aa58e6de9a21bded493",
+      "theorems": 31
+    }
+  ],
+  "compressed_trace_note": "Observed Windows native trace SHA for add_comm/arithmetic differs from frozen archive SHA; v0.7.1 receipt hashes a re-encoding and compressed zlib bytes can vary across runtimes. Cause not verified; do not assert exact original receipt identity.",
+  "date": "2026-12-08",
+  "external_meaning": "UNVERIFIED",
+  "lean_version": "4.36.0",
+  "native_receipt_files_expected": [
+    "windows_refine_identity.json",
+    "windows_refine_add_comm.json",
+    "windows_refine_arithmetic.json"
+  ],
+  "native_receipts": "NOT_SUPPLIED_AS_FILES; preserve originals locally; no reconstructed receipt asserted",
+  "regression_seconds": 74.05,
+  "regression_tests_observed": 492,
+  "source_hash_basis": "Frozen v0.7.1 replay results agree with source SHA-256 visible in screenshots; new renderer reproduces exact source bytes.",
+  "status": "SCREENSHOT_OBSERVED_NATIVE_ACCEPT_V071",
+  "universal_python_refinement": "UNPROVEN"
+}

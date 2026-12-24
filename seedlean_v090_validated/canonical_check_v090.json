@@ -1,0 +1,22 @@
+{
+  "arithmetic_conversion_decision": "NATIVE_PENDING",
+  "arithmetic_weak_normalization": "NATIVE_PENDING",
+  "conditional_conversion_decision": "NATIVE_PENDING",
+  "counts": {
+    "baseline_examples": 2223,
+    "baseline_theorems": 352,
+    "new_examples": 148,
+    "new_theorem_candidates": 28
+  },
+  "external_meaning": "UNVERIFIED",
+  "full_calculus_canonicity": "UNPROVEN",
+  "general_normalization": "UNPROVEN",
+  "historical_stages": 80,
+  "native_canonical_specification": "UNVERIFIED",
+  "new_stages": 11,
+  "normal_form_uniqueness": "NATIVE_PENDING",
+  "python_implementation_soundness": "UNPROVEN",
+  "specification_sha256": "417e8f4daaaa4f1c9f38d93c1e29d2470f3d9ee961a358fa31d6be2d0a8b7767",
+  "strong_normalization": "UNPROVEN",
+  "version": "0.9.0"
+}

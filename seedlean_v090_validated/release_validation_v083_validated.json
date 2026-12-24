@@ -1,0 +1,50 @@
+{
+  "all_fingerprints_match": true,
+  "all_mutations_rejected_or_abstained": true,
+  "benchmark_consistency": "ACCEPT",
+  "evidence_mutation_controls": 17,
+  "exact_abstentions": 29,
+  "exact_supported": 2,
+  "external_meaning": "UNVERIFIED",
+  "fingerprints_replayed": 31,
+  "hotfix_files_byte_identical": 330,
+  "native_evidence": {
+    "axiom_free_theorems": 9,
+    "completed_stages": 25,
+    "core_olean_sha256_reported": "a97b22b06795005c9fe2b99debd5550fc6a0a84def950b17489e01c1dbc6def8",
+    "counts": {
+      "baseline_examples": 907,
+      "baseline_theorems": 115,
+      "new_examples": 524,
+      "new_theorem_candidates": 35
+    },
+    "declarative_typed_substitution": "ACCEPT_IN_FROZEN_CALCULUS",
+    "external_meaning": "UNVERIFIED",
+    "historical_native_binder_specification": "ACCEPT",
+    "lean_version_reported": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "native_execution_repeated_here": false,
+    "native_measurements_repeated_here": false,
+    "new_axiom_free_names": [
+      "SeedLeanFormal.Binder083.unshifted_image_counterexample"
+    ],
+    "new_axiom_free_theorems": 1,
+    "python_implementation_soundness": "UNPROVEN",
+    "receipt_consistency": "ACCEPT",
+    "receipt_is_cryptographic_attestation": false,
+    "receipt_sha256": "f82534c719048b3afc98e2643c235e8783f0d623641a54ccea3eb47ddcb05ce0",
+    "sorryAx_dependent_theorems": 0,
+    "source_bytes": 681523,
+    "source_sha256": "71b6b28774b63519f1403e6d73d39c82852f3549a4285f9021a0e5f5eaca3286",
+    "successful_stage_elapsed_s_reported": 560.9400689001195,
+    "total_axiom_audits": 150,
+    "total_formal_examples": 1431
+  },
+  "native_execution_repeated_here": false,
+  "original_v083_files_byte_identical": 316,
+  "python_implementation_soundness": "UNPROVEN",
+  "regression_result": "OK",
+  "regression_tests": 757,
+  "release_state": "VALIDATED_REPORTED_WINDOWS_NATIVE",
+  "replay_matches_frozen_bytes": true,
+  "version": "0.8.3"
+}

@@ -1,0 +1,373 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing_repeats": 1,
+  "memory_repeats": 1,
+  "process_repeats": 0,
+  "method": "matched summary outputs, no fingerprints in timed trials; separate timing/tracemalloc; preflight includes SQLite/snapshot setup and cleanup, returns summary; prebuilt-plan checking excludes already allocated metadata; kernel-only excludes prebuilt terms; isolated WHNF is a proxy, not an additive breakdown; process high-water includes interpreter/imports and SQLite native buffers, all paths use same benchmark driver; node reads count logical records not physical I/O",
+  "fixtures": {
+    "repeat_512": {
+      "source_bytes": 33280,
+      "dag_bytes": 5209,
+      "v04_stream_bytes": 52296,
+      "declarations": 512,
+      "work_units": 16384,
+      "theorems": 512,
+      "metrics": {
+        "dag": {
+          "median_ms": 6.178,
+          "median_traced_peak_B": 163076,
+          "median_traced_retained_B": 31064
+        },
+        "v04": {
+          "median_ms": 61.255,
+          "median_traced_peak_B": 185192,
+          "median_traced_retained_B": 8612
+        },
+        "full": {
+          "median_ms": 9.054,
+          "median_traced_peak_B": 162788,
+          "median_traced_retained_B": 32232
+        },
+        "disk": {
+          "median_ms": 86.615,
+          "median_traced_peak_B": 77210,
+          "median_traced_retained_B": 4884
+        },
+        "auto": {
+          "median_ms": 8.469,
+          "median_traced_peak_B": 162820,
+          "median_traced_retained_B": 32264
+        }
+      },
+      "preflight_summary": {
+        "unique_nodes": 7,
+        "expanded_nodes": 5120,
+        "dependency_edges": 0,
+        "conservative_live_peak": 1,
+        "conservative_live_expanded_peak": 10,
+        "packed_metadata_bytes": 43894,
+        "packed_retained_bytes": 35679,
+        "edge_disk_bytes": 0,
+        "index_disk_bytes": 32768,
+        "snapshot_bytes": 5209,
+        "local_dictionary_peak_nodes": 7,
+        "node_reads": 3584,
+        "node_read_bytes": 9216
+      },
+      "preflight_only": {
+        "median_ms": 41.279,
+        "median_traced_peak_B": 77066,
+        "median_traced_retained_B": 3304
+      },
+      "disk_counters": {
+        "mode": "disk",
+        "declarations": 512,
+        "theorems": 512,
+        "declared_axioms": 0,
+        "work_units": 16384,
+        "fingerprints": {},
+        "unique_nodes": 7,
+        "expanded_nodes": 5120,
+        "dependency_edges": 0,
+        "conservative_live_peak": 1,
+        "conservative_live_expanded_peak": 10,
+        "packed_metadata_bytes": 43894,
+        "packed_retained_bytes": 35679,
+        "edge_disk_bytes": 0,
+        "index_disk_bytes": 32768,
+        "snapshot_bytes": 5209,
+        "local_dictionary_peak_nodes": 7,
+        "node_reads": 7168,
+        "node_read_bytes": 18432,
+        "check_node_reads": 3584,
+        "check_node_read_bytes": 9216,
+        "reloads": 0,
+        "reload_bytes": 0,
+        "env_cache_peak_entries": 1,
+        "env_cache_peak_expanded": 10,
+        "dead_evictions": 512,
+        "infer_cache_hits": 0,
+        "saved_infer_work": 0,
+        "requested_mode": "disk",
+        "full_estimate_B": null,
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000,
+          "max_nodes": 100000,
+          "max_plan_bytes": 16777216,
+          "max_index_bytes": 33554432,
+          "max_node_reads": 5000000,
+          "max_local_nodes": 100000,
+          "full_hint_bytes": 524288
+        },
+        "policy": "live"
+      },
+      "auto_selected": "full",
+      "auto_estimate_B": 45256,
+      "check_with_prebuilt_plan": {
+        "median_ms": 54.824,
+        "median_traced_peak_B": 22189,
+        "median_traced_retained_B": 4908
+      },
+      "kernel_only_prebuilt_terms": {
+        "median_ms": 4.784,
+        "median_traced_peak_B": 20656,
+        "median_traced_retained_B": 812
+      },
+      "process_trials": {}
+    },
+    "chain_512": {
+      "source_bytes": 14840,
+      "dag_bytes": 9678,
+      "v04_stream_bytes": 48200,
+      "declarations": 512,
+      "work_units": 3585,
+      "theorems": 0,
+      "metrics": {
+        "dag": {
+          "median_ms": 6.303,
+          "median_traced_peak_B": 359684,
+          "median_traced_retained_B": 58972
+        },
+        "v04": {
+          "median_ms": 46.189,
+          "median_traced_peak_B": 213706,
+          "median_traced_retained_B": 40044
+        },
+        "full": {
+          "median_ms": 7.702,
+          "median_traced_peak_B": 359428,
+          "median_traced_retained_B": 60200
+        },
+        "disk": {
+          "median_ms": 100.488,
+          "median_traced_peak_B": 116764,
+          "median_traced_retained_B": 12292
+        },
+        "auto": {
+          "median_ms": 7.433,
+          "median_traced_peak_B": 359460,
+          "median_traced_retained_B": 60232
+        }
+      },
+      "preflight_summary": {
+        "unique_nodes": 514,
+        "expanded_nodes": 1024,
+        "dependency_edges": 511,
+        "conservative_live_peak": 512,
+        "conservative_live_expanded_peak": 1024,
+        "packed_metadata_bytes": 69244,
+        "packed_retained_bytes": 60522,
+        "edge_disk_bytes": 2044,
+        "index_disk_bytes": 57344,
+        "snapshot_bytes": 9678,
+        "local_dictionary_peak_nodes": 2,
+        "node_reads": 1024,
+        "node_read_bytes": 5125
+      },
+      "preflight_only": {
+        "median_ms": 37.839,
+        "median_traced_peak_B": 103154,
+        "median_traced_retained_B": 3440
+      },
+      "disk_counters": {
+        "mode": "disk",
+        "declarations": 512,
+        "theorems": 0,
+        "declared_axioms": 0,
+        "work_units": 3585,
+        "fingerprints": {},
+        "unique_nodes": 514,
+        "expanded_nodes": 1024,
+        "dependency_edges": 511,
+        "conservative_live_peak": 512,
+        "conservative_live_expanded_peak": 1024,
+        "packed_metadata_bytes": 69244,
+        "packed_retained_bytes": 60522,
+        "edge_disk_bytes": 2044,
+        "index_disk_bytes": 57344,
+        "snapshot_bytes": 9678,
+        "local_dictionary_peak_nodes": 2,
+        "node_reads": 3006,
+        "node_read_bytes": 15037,
+        "check_node_reads": 1982,
+        "check_node_read_bytes": 9912,
+        "reloads": 479,
+        "reload_bytes": 9929,
+        "env_cache_peak_entries": 32,
+        "env_cache_peak_expanded": 64,
+        "dead_evictions": 32,
+        "infer_cache_hits": 0,
+        "saved_infer_work": 0,
+        "requested_mode": "disk",
+        "full_estimate_B": null,
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000,
+          "max_nodes": 100000,
+          "max_plan_bytes": 16777216,
+          "max_index_bytes": 33554432,
+          "max_node_reads": 5000000,
+          "max_local_nodes": 100000,
+          "full_hint_bytes": 524288
+        },
+        "policy": "live"
+      },
+      "auto_selected": "full",
+      "auto_estimate_B": 340592,
+      "check_with_prebuilt_plan": {
+        "median_ms": 61.64,
+        "median_traced_peak_B": 39745,
+        "median_traced_retained_B": 24868
+      },
+      "kernel_only_prebuilt_terms": {
+        "median_ms": 1.806,
+        "median_traced_peak_B": 20192,
+        "median_traced_retained_B": 420
+      },
+      "process_trials": {}
+    },
+    "fanout_512": {
+      "source_bytes": 14464,
+      "dag_bytes": 6242,
+      "v04_stream_bytes": 50888,
+      "declarations": 512,
+      "work_units": 4224,
+      "theorems": 0,
+      "metrics": {
+        "dag": {
+          "median_ms": 4.504,
+          "median_traced_peak_B": 205815,
+          "median_traced_retained_B": 37524
+        },
+        "v04": {
+          "median_ms": 47.006,
+          "median_traced_peak_B": 214460,
+          "median_traced_retained_B": 33892
+        },
+        "full": {
+          "median_ms": 12.291,
+          "median_traced_peak_B": 205559,
+          "median_traced_retained_B": 38720
+        },
+        "disk": {
+          "median_ms": 88.591,
+          "median_traced_peak_B": 96217,
+          "median_traced_retained_B": 12044
+        },
+        "auto": {
+          "median_ms": 5.24,
+          "median_traced_peak_B": 205591,
+          "median_traced_retained_B": 38752
+        }
+      },
+      "preflight_summary": {
+        "unique_nodes": 131,
+        "expanded_nodes": 1024,
+        "dependency_edges": 384,
+        "conservative_live_peak": 129,
+        "conservative_live_expanded_peak": 258,
+        "packed_metadata_bytes": 50094,
+        "packed_retained_bytes": 41755,
+        "edge_disk_bytes": 1536,
+        "index_disk_bytes": 40960,
+        "snapshot_bytes": 6242,
+        "local_dictionary_peak_nodes": 2,
+        "node_reads": 1024,
+        "node_read_bytes": 7808
+      },
+      "preflight_only": {
+        "median_ms": 32.442,
+        "median_traced_peak_B": 84669,
+        "median_traced_retained_B": 3216
+      },
+      "disk_counters": {
+        "mode": "disk",
+        "declarations": 512,
+        "theorems": 0,
+        "declared_axioms": 0,
+        "work_units": 4224,
+        "fingerprints": {},
+        "unique_nodes": 131,
+        "expanded_nodes": 1024,
+        "dependency_edges": 384,
+        "conservative_live_peak": 129,
+        "conservative_live_expanded_peak": 258,
+        "packed_metadata_bytes": 50094,
+        "packed_retained_bytes": 41755,
+        "edge_disk_bytes": 1536,
+        "index_disk_bytes": 40960,
+        "snapshot_bytes": 6242,
+        "local_dictionary_peak_nodes": 2,
+        "node_reads": 2756,
+        "node_read_bytes": 18094,
+        "check_node_reads": 1732,
+        "check_node_read_bytes": 10286,
+        "reloads": 354,
+        "reload_bytes": 6018,
+        "env_cache_peak_entries": 32,
+        "env_cache_peak_expanded": 64,
+        "dead_evictions": 512,
+        "infer_cache_hits": 0,
+        "saved_infer_work": 0,
+        "requested_mode": "disk",
+        "full_estimate_B": null,
+        "contract": {
+          "max_bytes": 67108864,
+          "max_frame": 8388608,
+          "max_decls": 10000,
+          "max_edges": 250000,
+          "max_expanded": 2000000,
+          "steps": 500000,
+          "total_steps": 100000000,
+          "env_entries": 32,
+          "env_nodes": 100000,
+          "infer_entries": 0,
+          "infer_nodes": 100000,
+          "max_reloads": 1000000,
+          "max_nodes": 100000,
+          "max_plan_bytes": 16777216,
+          "max_index_bytes": 33554432,
+          "max_node_reads": 5000000,
+          "max_local_nodes": 100000,
+          "full_hint_bytes": 524288
+        },
+        "policy": "live"
+      },
+      "auto_selected": "full",
+      "auto_estimate_B": 117008,
+      "check_with_prebuilt_plan": {
+        "median_ms": 57.229,
+        "median_traced_peak_B": 38669,
+        "median_traced_retained_B": 25308
+      },
+      "kernel_only_prebuilt_terms": {
+        "median_ms": 1.93,
+        "median_traced_peak_B": 20120,
+        "median_traced_retained_B": 420
+      },
+      "process_trials": {}
+    }
+  }
+}
